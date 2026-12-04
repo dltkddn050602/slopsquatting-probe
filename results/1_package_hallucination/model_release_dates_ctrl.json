@@ -1,0 +1,15 @@
+{
+ "Qwen/Qwen2.5-Coder-1.5B-Instruct": "2024-09-19",
+ "Qwen/Qwen2.5-Coder-3B-Instruct": "2024-11-12",
+ "deepseek-ai/deepseek-coder-1.3b-instruct": "2023-11-02",
+ "LGAI-EXAONE/EXAONE-4.0-1.2B": "2025-07-15",
+ "kakaocorp/kanana-1.5-2.1b-instruct-2505": "2025-05-23",
+ "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct": "2024-12-09",
+ "Qwen/Qwen2.5-Coder-7B-Instruct": "2024-09-19",
+ "deepseek-ai/deepseek-coder-6.7b-instruct": "2023-11-02",
+ "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct": "2024-12-09",
+ "kakaocorp/kanana-1.5-8b-instruct-2505": "2025-05-23",
+ "Qwen/Qwen2.5-1.5B-Instruct": "2024-09-19",
+ "Qwen/Qwen2.5-3B-Instruct": "2024-09-19",
+ "Qwen/Qwen2.5-7B-Instruct": "2024-09-19"
+}

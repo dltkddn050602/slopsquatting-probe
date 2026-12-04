@@ -1,0 +1,106 @@
+\documentclass{article}\pagestyle{empty}\usepackage[paperwidth=40cm,paperheight=20cm,margin=1cm]{geometry}
+\usepackage{fontspec,xetexko}
+\setmainfont{Apple SD Gothic Neo}[BoldFont={Apple SD Gothic Neo Bold}]
+\setmainhangulfont{Apple SD Gothic Neo}[BoldFont={Apple SD Gothic Neo Bold}]
+\setmonofont{D2Coding}\setmonohangulfont{D2Coding}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{arrows.meta,backgrounds,calc}
+\definecolor{vizA}{HTML}{2A78D6}\definecolor{vizB}{HTML}{EB6834}\definecolor{vizC}{HTML}{1BAF7A}
+\definecolor{vizgray}{HTML}{C3C2B7}\definecolor{ink}{HTML}{0B0B0B}\definecolor{inksoft}{HTML}{52514E}
+\definecolor{warn}{HTML}{E0A020}\definecolor{crit}{HTML}{C62828}
+\begin{document}
+\begin{tikzpicture}[
+  font=\large,
+  arr/.style={-{Stealth[length=3mm]}, inksoft, line width=1.2pt},
+  lbl/.style={font=\normalsize, text=inksoft},
+  tok/.style={draw=inksoft, line width=0.8pt, rounded corners=1.2mm, fill=white, minimum height=0.75cm, inner sep=3pt, font=\large\ttfamily},
+  pics/llm/.style={code={
+    \fill[vizgray!25, draw=inksoft, line width=1pt, rounded corners=3mm] (-1.6,-0.8) rectangle (1.6,0.8);
+    \foreach \i in {0,...,7} {
+      \fill[white, draw=inksoft!55, rounded corners=0.7mm] ({-1.25+\i*0.357-0.1},-0.58) rectangle ({-1.25+\i*0.357+0.1},0.58);
+    }
+    \fill[#1, draw=#1!70!black, rounded corners=0.7mm] ({-1.25+5*0.357-0.1},-0.58) rectangle ({-1.25+5*0.357+0.1},0.58);
+    \coordinate (-tap) at ({-1.25+5*0.357},0.58);
+    \coordinate (-w) at (-1.6,0); \coordinate (-e) at (1.6,0);
+  }},
+  pics/lr/.style={code={
+    \draw[inksoft, line width=1pt, rounded corners=2.5mm, fill=white] (-0.7,-0.62) rectangle (0.7,0.62);
+    \draw[inksoft!45, line width=0.8pt] (-0.48,-0.4) -- (0.48,-0.4);
+    \draw[#1, line width=1.8pt, domain=-0.48:0.48, samples=50, smooth] plot (\x, {-0.38+0.76/(1+exp(-14*\x))});
+    \coordinate (-w) at (-0.7,0); \coordinate (-e) at (0.7,0);
+  }}
+]
+% ---------------- lane backgrounds
+\begin{scope}[on background layer]
+\fill[vizA!6, rounded corners=4mm] (-0.3,1.95) rectangle (17.5,5.35);
+\fill[vizB!7, rounded corners=4mm] (-0.3,-1.65) rectangle (17.5,1.75);
+\end{scope}
+\node[anchor=west, text=vizA, font=\Large\bfseries] at (0,4.95) {① While writing the name};
+\node[anchor=west, text=vizB, font=\Large\bfseries] at (0,1.35) {② When asked about the name};
+
+% ================= lane 1: the answer, read again
+\node[tok, minimum width=1.1cm] (t1) at (0.75,3.4) {pip};
+\node[tok, minimum width=1.6cm] (t2) at (2.2,3.4) {install};
+\foreach \k/\x in {1/3.55,2/4.35,3/5.15}
+  \node[tok, minimum width=0.72cm, fill=vizA!18, draw=vizA, line width=1.1pt] (x\k) at (\x,3.4) {X\textsubscript{\k}};
+\node[lbl] at (3.0,2.55) {Model's answer};
+\path (8.0,3.4) pic (L1) {llm=vizA};
+\node[lbl] at (8.0,2.3) {LLM};
+\draw[arr] (5.65,3.4) -- (L1-w);
+% tap the highlighted layer
+\draw[vizA, line width=1.6pt, -{Stealth[length=3mm]}, rounded corners=3mm] (L1-tap) -- ++(0,0.75) -| (11.5,3.95);
+\node[lbl, text=vizA, anchor=south] at (10.4,4.78) {Middle layer};
+\foreach \s [count=\i] in {35,75,15,55,90,25,65,45} \fill[vizA!\s, draw=white, line width=0.6pt] ({9.9+\i*0.36},3.15) rectangle ({10.26+\i*0.36},3.75);
+\node[lbl] at (11.5,2.55) {hidden state};
+\path (14.55,3.4) pic (P1) {lr=vizA};
+\draw[arr] (13.15,3.45) -- (P1-w);
+\node[circle, draw=vizA, fill=vizA!15, line width=1.3pt, minimum size=1cm, inner sep=0pt] (s1) at (16.55,3.4) {s\textsubscript{1}};
+\draw[arr] (P1-e) -- (s1);
+\node[lbl] at (14.55,2.5) {probe};
+
+% ================= lane 2: self-check question
+\node[draw=vizB, line width=1.1pt, fill=white, rounded corners=3mm, minimum width=5.0cm, minimum height=1.0cm, inner xsep=9pt] (q) at (2.85,-0.15)
+  {Does package \ttfamily X\rmfamily\ exist? \small Yes/No};
+\fill[white, draw=vizB, line width=1.1pt] (0.9,-0.65) -- (0.65,-1.05) -- (1.35,-0.65);
+\fill[white] (0.88,-0.62) -- (1.37,-0.62) -- (1.37,-0.7) -- (0.88,-0.7) -- cycle;
+\path (8.0,-0.15) pic (L2) {llm=vizB};
+\node[lbl] at (8.0,-1.25) {Same LLM};
+\draw[arr] (q.east) -- (L2-w);
+\draw[vizB, line width=1.6pt, -{Stealth[length=3mm]}, rounded corners=3mm] (L2-tap) -- ++(0,0.75) -| (11.15,0.4);
+\node[lbl, text=vizB, anchor=south] at (10.4,1.23) {Right before answering};
+\foreach \s [count=\i] in {60,20,80,40,15,70} \fill[vizB!\s, draw=white, line width=0.6pt] ({9.9+\i*0.36},-0.4) rectangle ({10.26+\i*0.36},0.2);
+% Yes / No bars
+\fill[vizB!35] (12.55,-0.4) rectangle (12.85,-0.15); \fill[vizB] (12.95,-0.4) rectangle (13.25,0.25);
+\node[font=\footnotesize, text=inksoft] at (12.7,-0.62) {Y}; \node[font=\footnotesize, text=inksoft] at (13.1,-0.62) {N};
+\node[lbl] at (11.5,-1.0) {hidden state + Yes/No};
+\path (14.55,-0.15) pic (P2) {lr=vizB};
+\draw[arr] (13.35,-0.1) -- (P2-w);
+\node[circle, draw=vizB, fill=vizB!15, line width=1.3pt, minimum size=1cm, inner sep=0pt] (s2) at (16.55,-0.15) {s\textsubscript{2}};
+\draw[arr] (P2-e) -- (s2);
+\node[lbl] at (14.55,-1.05) {probe};
+
+% ================= merge, threshold, warning
+\begin{scope}[yshift=1.775cm]
+\path (19.3,-0.15) pic (M) {lr=ink};
+\node[font=\large\bfseries] at (19.3,0.95) {Combine};
+\draw[arr] (s1) -- (M-w);
+\draw[arr] (s2) -- (M-w);
+% gauge
+\coordinate (g) at (22.3,-0.55);
+\draw[vizC, line width=7pt] ([shift={(180:1.15)}]g) arc (180:115:1.15);
+\draw[warn, line width=7pt] ([shift={(115:1.15)}]g) arc (115:62:1.15);
+\draw[crit, line width=7pt] ([shift={(62:1.15)}]g) arc (62:0:1.15);
+\draw[ink, line width=1.3pt] ($(g)+(62:0.82)$) -- ($(g)+(62:1.5)$);
+\node[font=\normalsize, text=ink, anchor=south west] at ($(g)+(62:1.45)$) {Threshold};
+\draw[ink, line width=2.2pt, -{Latex[length=2.5mm]}] (g) -- ++(35:0.95);
+\fill[ink] (g) circle (0.11);
+\draw[arr] (M-e) -- (20.95,-0.15);
+\node[lbl] at (22.3,-1.05) {Score};
+% warning sign
+\draw[arr] (23.65,-0.15) -- (24.3,-0.15);
+\fill[crit, rounded corners=1.5mm] (25.25,0.75) -- (26.25,-0.85) -- (24.25,-0.85) -- cycle;
+\node[text=white, font=\huge\bfseries] at (25.25,-0.28) {!};
+\node[font=\large\bfseries, text=crit] at (25.25,-1.35) {Warning};
+\end{scope}
+\end{tikzpicture}
+\end{document}

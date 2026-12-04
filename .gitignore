@@ -1,0 +1,7 @@
+# Files that list package names, including unregistered (made-up) ones. Never commit them.
+*LOCAL_ONLY*
+runs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store

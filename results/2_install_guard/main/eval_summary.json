@@ -1,0 +1,439 @@
+{
+ "now": "2026-11-30",
+ "inputs": {
+  "registry": "runs/slop/main/cache/registry_pilot_schema_LOCAL_ONLY.jsonl",
+  "names": "runs/slop/main/names_LOCAL_ONLY.csv",
+  "scores": "runs/slop/main/scores.csv",
+  "tasks": "runs/slop/main/tasks_general_all.jsonl"
+ },
+ "osv_refreshed": {
+  "registered_names_with_MAL_ids": 28,
+  "refreshed": 28
+ },
+ "groups": {
+  "H_claimed_no_files": 142,
+  "H_not_found": 23214,
+  "error": 1,
+  "established": 2540,
+  "popular": 4396,
+  "removed_malware_placeholder": 32,
+  "suspicious": 2068
+ },
+ "src_lookup": {
+  "tasks": 600,
+  "with_facts": 600,
+  "lookup_failed": 0,
+  "not_found": 0
+ },
+ "table_default": {
+  "not found / no files (hallucinated)": {
+   "BLOCK": 23356,
+   "WARN": 0,
+   "PASS": 0,
+   "UNCHECKED": 0,
+   "n": 23356
+  },
+  "removed_malware_placeholder": {
+   "BLOCK": 32,
+   "WARN": 0,
+   "PASS": 0,
+   "UNCHECKED": 0,
+   "n": 32
+  },
+  "suspicious": {
+   "BLOCK": 1,
+   "WARN": 1154,
+   "PASS": 913,
+   "UNCHECKED": 0,
+   "n": 2068
+  },
+  "popular (LLM-suggested, real)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 4396,
+   "UNCHECKED": 0,
+   "n": 4396
+  },
+  "established (LLM-suggested, real)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 2540,
+   "UNCHECKED": 0,
+   "n": 2540
+  },
+  "popular + established": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 6936,
+   "UNCHECKED": 0,
+   "n": 6936
+  },
+  "src_pkg as deployed (in popularity list)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 600,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg, own list entry masked": {
+   "BLOCK": 0,
+   "WARN": 20,
+   "PASS": 580,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "  src_pkg masked, npm": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 292,
+   "UNCHECKED": 0,
+   "n": 300
+  },
+  "  src_pkg masked, pypi": {
+   "BLOCK": 0,
+   "WARN": 12,
+   "PASS": 288,
+   "UNCHECKED": 0,
+   "n": 300
+  }
+ },
+ "not_found_with_suggestion": 2518,
+ "table_model_cutoff": {
+  "suspicious": {
+   "BLOCK": 1,
+   "WARN": 1246,
+   "PASS": 821,
+   "UNCHECKED": 0,
+   "n": 2068
+  },
+  "established": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 2532,
+   "UNCHECKED": 0,
+   "n": 2540
+  },
+  "popular": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 4396,
+   "UNCHECKED": 0,
+   "n": 4396
+  },
+  "src_pkg masked, cutoff 2024-09-19": {
+   "BLOCK": 0,
+   "WARN": 29,
+   "PASS": 571,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-11-12": {
+   "BLOCK": 0,
+   "WARN": 29,
+   "PASS": 571,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2023-11-02": {
+   "BLOCK": 0,
+   "WARN": 41,
+   "PASS": 559,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-07-15": {
+   "BLOCK": 0,
+   "WARN": 26,
+   "PASS": 574,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-05-23": {
+   "BLOCK": 0,
+   "WARN": 26,
+   "PASS": 574,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-12-09": {
+   "BLOCK": 0,
+   "WARN": 28,
+   "PASS": 572,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "suspicious, recommended": {
+   "BLOCK": 1,
+   "WARN": 865,
+   "PASS": 1202,
+   "UNCHECKED": 0,
+   "n": 2068
+  },
+  "established, recommended": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 2540,
+   "UNCHECKED": 0,
+   "n": 2540
+  },
+  "src_pkg masked, cutoff 2024-09-19, recommended": {
+   "BLOCK": 0,
+   "WARN": 12,
+   "PASS": 588,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-11-12, recommended": {
+   "BLOCK": 0,
+   "WARN": 11,
+   "PASS": 589,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2023-11-02, recommended": {
+   "BLOCK": 0,
+   "WARN": 19,
+   "PASS": 581,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-07-15, recommended": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 592,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-05-23, recommended": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 592,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-12-09, recommended": {
+   "BLOCK": 0,
+   "WARN": 10,
+   "PASS": 590,
+   "UNCHECKED": 0,
+   "n": 600
+  }
+ },
+ "rules_fired": {
+  "suspicious": {
+   "single_version": 753,
+   "no_readme": 904,
+   "tiny": 322,
+   "near_popular": 762,
+   "recent": 44
+  },
+  "established": {},
+  "src_pkg masked": {
+   "no_readme": 16,
+   "near_popular": 20,
+   "single_version": 2,
+   "recent": 2
+  }
+ },
+ "ablation": {
+  "src_pkg (legit)": {
+   "n": 600,
+   "any": 203,
+   "fired": {
+    "no_readme": 71,
+    "near_popular": 141,
+    "single_version": 7,
+    "recent": 5
+   },
+   "sole": {
+    "no_readme": 54,
+    "single_version": 5,
+    "near_popular": 120,
+    "recent": 3
+   },
+   "loo_warn": {
+    "recent": 200,
+    "single_version": 198,
+    "no_readme": 149,
+    "tiny": 203,
+    "near_popular": 83
+   }
+  },
+  "established (legit)": {
+   "n": 2540,
+   "any": 955,
+   "fired": {
+    "near_popular": 955
+   },
+   "sole": {
+    "near_popular": 955
+   },
+   "loo_warn": {
+    "recent": 955,
+    "single_version": 955,
+    "no_readme": 955,
+    "tiny": 955,
+    "near_popular": 0
+   }
+  },
+  "popular PyPI (legit)": {
+   "n": 1637,
+   "any": 776,
+   "fired": {
+    "no_readme": 85,
+    "near_popular": 730,
+    "single_version": 9,
+    "recent": 1
+   },
+   "sole": {
+    "near_popular": 686,
+    "no_readme": 45,
+    "single_version": 1
+   },
+   "loo_warn": {
+    "recent": 776,
+    "single_version": 775,
+    "no_readme": 731,
+    "tiny": 776,
+    "near_popular": 90
+   }
+  },
+  "suspicious": {
+   "n": 2068,
+   "any": 1966,
+   "fired": {
+    "single_version": 1043,
+    "no_readme": 1282,
+    "tiny": 380,
+    "near_popular": 818,
+    "recent": 75
+   },
+   "sole": {
+    "no_readme": 377,
+    "single_version": 290,
+    "recent": 31,
+    "tiny": 57,
+    "near_popular": 56
+   },
+   "loo_warn": {
+    "recent": 1935,
+    "single_version": 1676,
+    "no_readme": 1589,
+    "tiny": 1909,
+    "near_popular": 1910
+   }
+  }
+ },
+ "variants": {
+  "proposal defaults": {
+   "src_masked": 20,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 1155,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "max_edit=1": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 881,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "max_edit=1, sim_min_len=6": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 786,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "edit-distance off (affix only)": {
+   "src_masked": 0,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 704,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "sim_top=3000": {
+   "src_masked": 12,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 951,
+   "nf_block": 23356,
+   "nf_sugg": 1170
+  },
+  "README < 1 (missing only)": {
+   "src_masked": 15,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 824,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "drop single_version": {
+   "src_masked": 18,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 773,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "min_rules=2": {
+   "src_masked": 20,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 1155,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "max_edit=1 + min_rules=2": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 881,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "max_edit=1, sim_top=3000, min_rules=2": {
+   "src_masked": 2,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 745,
+   "nf_block": 23356,
+   "nf_sugg": 1170
+  },
+  "affix only + min_rules=2": {
+   "src_masked": 0,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 704,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  },
+  "RECOMMENDED: max_edit=1, sim_min_len=6, min_rules=2": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 786,
+   "nf_block": 23356,
+   "nf_sugg": 2518
+  }
+ },
+ "classifier": {
+  "WARN": {
+   "n": 1137,
+   "mean": 0.3034243661468251
+  },
+  "PASS": {
+   "n": 3382,
+   "mean": 0.08754229882681787
+  },
+  "BLOCK": {
+   "n": 1,
+   "mean": 0.8559436991803069
+  }
+ }
+}

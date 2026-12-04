@@ -1,0 +1,31 @@
+\input{pre}
+\begin{tikzpicture}[font=\footnotesize, >={Stealth[length=2.2mm]},
+  box/.style={draw=#1, fill=#1!7, rounded corners=1.5mm, text width=3.5cm, align=center, inner sep=4pt, minimum height=1.35cm, text=ink},
+  lab/.style={text=inksoft, font=\scriptsize, align=center}]
+% user lane
+\node[box=vizA] (A) at (0,2.6) {\textbf{개발자·코딩 에이전트}\\[1pt]“주민등록번호를 검증하는\\코드를 짜줘”};
+\node[box=vizA] (B) at (4.6,2.6) {\textbf{코딩 LLM}\\[1pt]존재하지 않는\\패키지를 추천};
+\node[box=vizA] (C) at (11.8,2.6) {\textbf{설치 명령 실행}\\[1pt]\texttt{pip install}\\\texttt{<지어낸 이름>}};
+\node[box=vizA] (D) at (16.4,2.6) {\textbf{install script 실행}\\[1pt]클라우드 키·배포 토큰\\탈취, 다른 패키지 감염};
+% attacker lane
+\node[box=vizB] (E) at (4.6,0) {\textbf{공격자}\\[1pt]같은 질문을 반복해\\자주 나오는 가짜 이름 수집};
+\node[box=vizB] (F) at (11.8,0) {\textbf{npm·PyPI}\\[1pt]그 이름으로\\악성 패키지를 먼저 등록};
+% guard
+\node[draw=vizC, fill=vizC!12, line width=0.9pt, rounded corners=1.5mm, minimum width=1.6cm, minimum height=2.05cm, text width=1.5cm, align=center, inner sep=2pt, text=ink, font=\scriptsize] (G) at (7.95,2.6) {\textbf{설치 전}\\\textbf{검사기}\\(7장)};
+% arrows user lane
+\draw[->, vizA, line width=0.9pt] (A) -- node[lab, above=1pt] {질문} (B);
+\draw[->, vizA, line width=0.9pt] (B) -- (G);
+\draw[->, vizA, line width=0.9pt] (G) -- node[lab, above=1pt] {통과 시} (C);
+\draw[->, vizA, line width=0.9pt] (C) -- node[lab, above=1pt] {설치} (D);
+% attacker arrows
+\draw[->, vizB, line width=0.9pt, dashed] (E) -- node[lab, right=1pt, align=left] {같은 모델에\\같은 질문} (B);
+\draw[->, vizB, line width=0.9pt] (E) -- node[lab, above=1pt] {반복되는 이름 등록} (F);
+\draw[->, vizB, line width=0.9pt] (F) -- node[lab, right=1pt, align=left] {설치하면 공격자의\\패키지를 받음} (C);
+% step numbers
+\foreach \n/\p in {1/A,2/B,4/C,5/D,3/E} {\node[circle, fill=ink, text=white, inner sep=1pt, font=\scriptsize\bfseries] at ($(\p.north west)+(0.05,-0.05)$) {\n};}
+% legend
+\fill[vizA] (0,-1.55) rectangle (0.3,-1.35); \node[anchor=west, text=ink] at (0.35,-1.45) {사용자 쪽 흐름};
+\fill[vizB] (2.6,-1.55) rectangle (2.9,-1.35); \node[anchor=west, text=ink] at (2.95,-1.45) {공격자 쪽 흐름};
+\fill[vizC] (5.2,-1.55) rectangle (5.5,-1.35); \node[anchor=west, text=ink] at (5.55,-1.45) {이 연구의 방어 위치};
+\end{tikzpicture}
+\end{document}

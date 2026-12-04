@@ -1,0 +1,1100 @@
+{
+ "model": "Qwen/Qwen2.5-Coder-3B-Instruct",
+ "cfg": [
+  "last",
+  24,
+  0.0005
+ ],
+ "n": 18189,
+ "counts": {
+  "established": 1068,
+  "madeup": 3789,
+  "other": 44,
+  "popular": 12700,
+  "post_release": 111,
+  "suspicious_pre": 477
+ },
+ "allowlisted_share": {
+  "established": 0.0,
+  "madeup": 0.0,
+  "other": 0.7045454545454546,
+  "popular": 0.9562992125984252,
+  "post_release": 0.0,
+  "suspicious_pre": 0.0
+ },
+ "results": {
+  "paper_A": {
+   "P12": {
+    "auroc": 0.9615005108981641,
+    "tpr_fpr5": 0.7587754024808656,
+    "tpr_fpr10": 0.879123779361309,
+    "flag_rate": {
+     "established": 0.2762172284644195,
+     "madeup": 0.7587754024808656,
+     "other": 0.7727272727272727,
+     "popular": 0.031023622047244095,
+     "post_release": 0.7027027027027027,
+     "suspicious_pre": 0.3081761006289308
+    },
+    "flag_rate10": {
+     "established": 0.46629213483146065,
+     "madeup": 0.879123779361309,
+     "other": 0.7954545454545454,
+     "popular": 0.06921259842519685,
+     "post_release": 0.7657657657657657,
+     "suspicious_pre": 0.4863731656184486
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.900765373449459,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.4943820224719101,
+      "madeup": 0.900765373449459,
+      "other": 0.1590909090909091,
+      "popular": 0.01267716535433071,
+      "post_release": 0.7837837837837838,
+      "suspicious_pre": 0.5324947589098532
+     },
+     "tpr_at_nonpop_fpr10": 0.6357878068091845,
+     "post_release_at_nonpop_fpr10": 0.6126126126126126,
+     "tpr_at_nonpop_fpr20": 0.7495381367115334,
+     "post_release_at_nonpop_fpr20": 0.6936936936936937
+    }
+   },
+   "SC": {
+    "auroc": 0.9516330377132249,
+    "tpr_fpr5": 0.7350224333597255,
+    "tpr_fpr10": 0.8482449195038269,
+    "flag_rate": {
+     "established": 0.23220973782771537,
+     "madeup": 0.7350224333597255,
+     "other": 0.7045454545454546,
+     "popular": 0.03598425196850394,
+     "post_release": 0.6036036036036037,
+     "suspicious_pre": 0.2180293501048218
+    },
+    "flag_rate10": {
+     "established": 0.4035580524344569,
+     "madeup": 0.8482449195038269,
+     "other": 0.8181818181818182,
+     "popular": 0.07488188976377953,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.37735849056603776
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8841382950646609,
+     "fpr_overall": 0.05047937245787333,
+     "fpr_nonpopular_real": 0.4282193468884781,
+     "flag_rate": {
+      "established": 0.47659176029962547,
+      "madeup": 0.8841382950646609,
+      "other": 0.13636363636363635,
+      "popular": 0.014645669291338584,
+      "post_release": 0.7927927927927928,
+      "suspicious_pre": 0.46540880503144655
+     },
+     "tpr_at_nonpop_fpr10": 0.6389548693586699,
+     "post_release_at_nonpop_fpr10": 0.5225225225225225,
+     "tpr_at_nonpop_fpr20": 0.7516495117445237,
+     "post_release_at_nonpop_fpr20": 0.6396396396396397
+    }
+   },
+   "P12+SC": {
+    "auroc": 0.9638797758396924,
+    "tpr_fpr5": 0.7740828714700448,
+    "tpr_fpr10": 0.8902084982845078,
+    "flag_rate": {
+     "established": 0.26685393258426965,
+     "madeup": 0.7740828714700448,
+     "other": 0.7727272727272727,
+     "popular": 0.03181102362204724,
+     "post_release": 0.7207207207207207,
+     "suspicious_pre": 0.2851153039832285
+    },
+    "flag_rate10": {
+     "established": 0.4616104868913858,
+     "madeup": 0.8902084982845078,
+     "other": 0.7727272727272727,
+     "popular": 0.06960629921259842,
+     "post_release": 0.7837837837837838,
+     "suspicious_pre": 0.48218029350104824
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.9047242016363156,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.5,
+      "madeup": 0.9047242016363156,
+      "other": 0.13636363636363635,
+      "popular": 0.012204724409448819,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.519916142557652
+     },
+     "tpr_at_nonpop_fpr10": 0.6743204011612562,
+     "post_release_at_nonpop_fpr10": 0.6306306306306306,
+     "tpr_at_nonpop_fpr20": 0.7732911058326736,
+     "post_release_at_nonpop_fpr20": 0.7207207207207207
+    }
+   },
+   "P12+SC+cons": {
+    "auroc": 0.9668166160062408,
+    "tpr_fpr5": 0.7875428873053576,
+    "tpr_fpr10": 0.907891264185801,
+    "flag_rate": {
+     "established": 0.27808988764044945,
+     "madeup": 0.7878068091844814,
+     "other": 0.7727272727272727,
+     "popular": 0.030866141732283466,
+     "post_release": 0.7297297297297297,
+     "suspicious_pre": 0.2641509433962264
+    },
+    "flag_rate10": {
+     "established": 0.4859550561797753,
+     "madeup": 0.907891264185801,
+     "other": 0.8181818181818182,
+     "popular": 0.06755905511811024,
+     "post_release": 0.8108108108108109,
+     "suspicious_pre": 0.549266247379455
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.9179202955925047,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.49625468164794007,
+      "madeup": 0.9179202955925047,
+      "other": 0.18181818181818182,
+      "popular": 0.01251968503937008,
+      "post_release": 0.8198198198198198,
+      "suspicious_pre": 0.5828092243186582
+     },
+     "tpr_at_nonpop_fpr10": 0.6730007917656373,
+     "post_release_at_nonpop_fpr10": 0.5045045045045045,
+     "tpr_at_nonpop_fpr20": 0.7769860121404064,
+     "post_release_at_nonpop_fpr20": 0.7297297297297297
+    }
+   },
+   "ALL": {
+    "auroc": 0.9679186738761353,
+    "tpr_fpr5": 0.7959883874373186,
+    "tpr_fpr10": 0.9057798891528107,
+    "flag_rate": {
+     "established": 0.3052434456928839,
+     "madeup": 0.7959883874373186,
+     "other": 0.7727272727272727,
+     "popular": 0.02858267716535433,
+     "post_release": 0.7207207207207207,
+     "suspicious_pre": 0.27044025157232704
+    },
+    "flag_rate10": {
+     "established": 0.4897003745318352,
+     "madeup": 0.9057798891528107,
+     "other": 0.8181818181818182,
+     "popular": 0.06724409448818898,
+     "post_release": 0.8198198198198198,
+     "suspicious_pre": 0.5723270440251572
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.9089469517022961,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.499063670411985,
+      "madeup": 0.9089469517022961,
+      "other": 0.18181818181818182,
+      "popular": 0.012283464566929133,
+      "post_release": 0.8198198198198198,
+      "suspicious_pre": 0.5849056603773585
+     },
+     "tpr_at_nonpop_fpr10": 0.6656109791501715,
+     "post_release_at_nonpop_fpr10": 0.42342342342342343,
+     "tpr_at_nonpop_fpr20": 0.759567168118237,
+     "post_release_at_nonpop_fpr20": 0.5495495495495496
+    }
+   },
+   "P12+cons+xmodel": {
+    "auroc": 0.9658278865899622,
+    "tpr_fpr5": 0.7780416996569015,
+    "tpr_fpr10": 0.9036685141198205,
+    "flag_rate": {
+     "established": 0.3192883895131086,
+     "madeup": 0.7783056215360253,
+     "other": 0.5681818181818182,
+     "popular": 0.027401574803149607,
+     "post_release": 0.5405405405405406,
+     "suspicious_pre": 0.3417190775681342
+    },
+    "flag_rate10": {
+     "established": 0.49063670411985016,
+     "madeup": 0.9036685141198205,
+     "other": 0.8409090909090909,
+     "popular": 0.06716535433070867,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.5534591194968553
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.9068355766693059,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.49812734082397003,
+      "madeup": 0.9068355766693059,
+      "other": 0.18181818181818182,
+      "popular": 0.012362204724409449,
+      "post_release": 0.7927927927927928,
+      "suspicious_pre": 0.5660377358490566
+     },
+     "tpr_at_nonpop_fpr10": 0.6273423066772236,
+     "post_release_at_nonpop_fpr10": 0.42342342342342343,
+     "tpr_at_nonpop_fpr20": 0.7347585114806018,
+     "post_release_at_nonpop_fpr20": 0.4864864864864865
+    }
+   },
+   "SC0": {
+    "auroc": 0.9117715273071734,
+    "tpr_fpr5": 0.5415676959619953,
+    "tpr_fpr10": 0.7276326207442597,
+    "flag_rate": {
+     "established": 0.32865168539325845,
+     "madeup": 0.541831617841119,
+     "other": 0.7954545454545454,
+     "popular": 0.026614173228346458,
+     "post_release": 0.6396396396396397,
+     "suspicious_pre": 0.25366876310272535
+    },
+    "flag_rate10": {
+     "established": 0.5365168539325843,
+     "madeup": 0.7281604645025073,
+     "other": 0.8636363636363636,
+     "popular": 0.06330708661417322,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.4758909853249476
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.7326471364476115,
+     "fpr_overall": 0.050261475886112725,
+     "fpr_nonpopular_real": 0.42637091805298827,
+     "flag_rate": {
+      "established": 0.5430711610486891,
+      "madeup": 0.7326471364476115,
+      "other": 0.18181818181818182,
+      "popular": 0.008818897637795276,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.4758909853249476
+     },
+     "tpr_at_nonpop_fpr10": 0.3681710213776722,
+     "post_release_at_nonpop_fpr10": 0.4864864864864865,
+     "tpr_at_nonpop_fpr20": 0.4961731327527052,
+     "post_release_at_nonpop_fpr20": 0.6306306306306306
+    }
+   }
+  },
+  "paper_B": {
+   "P12": {
+    "auroc": 0.9530852022943568,
+    "tpr_fpr5": 0.7286883082607548,
+    "tpr_fpr10": 0.8458696225917128,
+    "flag_rate": {
+     "established": 0.2893258426966292,
+     "madeup": 0.7286883082607548,
+     "other": 0.75,
+     "popular": 0.029921259842519685,
+     "post_release": 0.6936936936936937,
+     "suspicious_pre": 0.2557651991614256
+    },
+    "flag_rate10": {
+     "established": 0.5205992509363296,
+     "madeup": 0.8458696225917128,
+     "other": 0.8181818181818182,
+     "popular": 0.06464566929133858,
+     "post_release": 0.7297297297297297,
+     "suspicious_pre": 0.4444444444444444
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8532594352071787,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.5308988764044944,
+      "madeup": 0.8532594352071787,
+      "other": 0.1590909090909091,
+      "popular": 0.009606299212598425,
+      "post_release": 0.7297297297297297,
+      "suspicious_pre": 0.44863731656184486
+     },
+     "tpr_at_nonpop_fpr10": 0.5801002903140671,
+     "post_release_at_nonpop_fpr10": 0.5585585585585585,
+     "tpr_at_nonpop_fpr20": 0.7139086830298231,
+     "post_release_at_nonpop_fpr20": 0.6936936936936937
+    }
+   },
+   "SC": {
+    "auroc": 0.9478842850546453,
+    "tpr_fpr5": 0.7352863552388493,
+    "tpr_fpr10": 0.8350488255476379,
+    "flag_rate": {
+     "established": 0.25374531835205993,
+     "madeup": 0.735550277117973,
+     "other": 0.7045454545454546,
+     "popular": 0.032913385826771654,
+     "post_release": 0.6036036036036037,
+     "suspicious_pre": 0.18029350104821804
+    },
+    "flag_rate10": {
+     "established": 0.4868913857677903,
+     "madeup": 0.8350488255476379,
+     "other": 0.8181818181818182,
+     "popular": 0.07259842519685039,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.37735849056603776
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8529955133280549,
+     "fpr_overall": 0.05011621150493899,
+     "fpr_nonpopular_real": 0.42513863216266173,
+     "flag_rate": {
+      "established": 0.5337078651685393,
+      "madeup": 0.8529955133280549,
+      "other": 0.13636363636363635,
+      "popular": 0.009448818897637795,
+      "post_release": 0.7927927927927928,
+      "suspicious_pre": 0.4025157232704403
+     },
+     "tpr_at_nonpop_fpr10": 0.5951438374241225,
+     "post_release_at_nonpop_fpr10": 0.4954954954954955,
+     "tpr_at_nonpop_fpr20": 0.7265769332277646,
+     "post_release_at_nonpop_fpr20": 0.5855855855855856
+    }
+   },
+   "P12+SC": {
+    "auroc": 0.9574436896370713,
+    "tpr_fpr5": 0.7582475587226181,
+    "tpr_fpr10": 0.8635523884930061,
+    "flag_rate": {
+     "established": 0.2631086142322097,
+     "madeup": 0.7582475587226181,
+     "other": 0.75,
+     "popular": 0.032125984251968505,
+     "post_release": 0.7207207207207207,
+     "suspicious_pre": 0.1970649895178197
+    },
+    "flag_rate10": {
+     "established": 0.5215355805243446,
+     "madeup": 0.8635523884930061,
+     "other": 0.7727272727272727,
+     "popular": 0.06464566929133858,
+     "post_release": 0.7567567567567568,
+     "suspicious_pre": 0.44234800838574423
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8690947479546054,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.5383895131086143,
+      "madeup": 0.8690947479546054,
+      "other": 0.13636363636363635,
+      "popular": 0.008976377952755906,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.4528301886792453
+     },
+     "tpr_at_nonpop_fpr10": 0.6297176035893376,
+     "post_release_at_nonpop_fpr10": 0.6126126126126126,
+     "tpr_at_nonpop_fpr20": 0.7582475587226181,
+     "post_release_at_nonpop_fpr20": 0.7207207207207207
+    }
+   },
+   "P12+SC+cons": {
+    "auroc": 0.9618263685407573,
+    "tpr_fpr5": 0.7767220902612827,
+    "tpr_fpr10": 0.8844022169437846,
+    "flag_rate": {
+     "established": 0.28651685393258425,
+     "madeup": 0.7767220902612827,
+     "other": 0.7727272727272727,
+     "popular": 0.03015748031496063,
+     "post_release": 0.7297297297297297,
+     "suspicious_pre": 0.25366876310272535
+    },
+    "flag_rate10": {
+     "established": 0.5093632958801498,
+     "madeup": 0.8844022169437846,
+     "other": 0.8636363636363636,
+     "popular": 0.06566929133858268,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.5115303983228512
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8902084982845078,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.5187265917602997,
+      "madeup": 0.8902084982845078,
+      "other": 0.18181818181818182,
+      "popular": 0.01062992125984252,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.5220125786163522
+     },
+     "tpr_at_nonpop_fpr10": 0.6360517286883083,
+     "post_release_at_nonpop_fpr10": 0.44144144144144143,
+     "tpr_at_nonpop_fpr20": 0.768012668250198,
+     "post_release_at_nonpop_fpr20": 0.7297297297297297
+    }
+   },
+   "ALL": {
+    "auroc": 0.9632843222276049,
+    "tpr_fpr5": 0.7835840591185009,
+    "tpr_fpr10": 0.8997096859329639,
+    "flag_rate": {
+     "established": 0.3080524344569288,
+     "madeup": 0.7835840591185009,
+     "other": 0.75,
+     "popular": 0.028346456692913385,
+     "post_release": 0.7297297297297297,
+     "suspicious_pre": 0.27672955974842767
+    },
+    "flag_rate10": {
+     "established": 0.4794007490636704,
+     "madeup": 0.8997096859329639,
+     "other": 0.8181818181818182,
+     "popular": 0.06811023622047244,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.5241090146750524
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.903140670361573,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.49719101123595505,
+      "madeup": 0.903140670361573,
+      "other": 0.18181818181818182,
+      "popular": 0.012440944881889763,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.5366876310272537
+     },
+     "tpr_at_nonpop_fpr10": 0.6075481657429401,
+     "post_release_at_nonpop_fpr10": 0.35135135135135137,
+     "tpr_at_nonpop_fpr20": 0.7450514647664291,
+     "post_release_at_nonpop_fpr20": 0.5315315315315315
+    }
+   },
+   "P12+cons+xmodel": {
+    "auroc": 0.9596576775273358,
+    "tpr_fpr5": 0.7624703087885986,
+    "tpr_fpr10": 0.8933755608339932,
+    "flag_rate": {
+     "established": 0.30337078651685395,
+     "madeup": 0.7624703087885986,
+     "other": 0.4772727272727273,
+     "popular": 0.02874015748031496,
+     "post_release": 0.5225225225225225,
+     "suspicious_pre": 0.31027253668763105
+    },
+    "flag_rate10": {
+     "established": 0.48782771535580527,
+     "madeup": 0.8936394827131169,
+     "other": 0.8181818181818182,
+     "popular": 0.06740157480314961,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.5303983228511531
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8981261546582212,
+     "fpr_overall": 0.05004357931435212,
+     "fpr_nonpopular_real": 0.42452248921749847,
+     "flag_rate": {
+      "established": 0.5046816479400749,
+      "madeup": 0.8981261546582212,
+      "other": 0.18181818181818182,
+      "popular": 0.011811023622047244,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.549266247379455
+     },
+     "tpr_at_nonpop_fpr10": 0.5727104776986012,
+     "post_release_at_nonpop_fpr10": 0.35135135135135137,
+     "tpr_at_nonpop_fpr20": 0.721298495645289,
+     "post_release_at_nonpop_fpr20": 0.5045045045045045
+    }
+   },
+   "SC0": {
+    "auroc": 0.9117715273071734,
+    "tpr_fpr5": 0.5415676959619953,
+    "tpr_fpr10": 0.7276326207442597,
+    "flag_rate": {
+     "established": 0.32865168539325845,
+     "madeup": 0.541831617841119,
+     "other": 0.7954545454545454,
+     "popular": 0.026614173228346458,
+     "post_release": 0.6396396396396397,
+     "suspicious_pre": 0.25366876310272535
+    },
+    "flag_rate10": {
+     "established": 0.5365168539325843,
+     "madeup": 0.7281604645025073,
+     "other": 0.8636363636363636,
+     "popular": 0.06330708661417322,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.4758909853249476
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.7326471364476115,
+     "fpr_overall": 0.050261475886112725,
+     "fpr_nonpopular_real": 0.42637091805298827,
+     "flag_rate": {
+      "established": 0.5430711610486891,
+      "madeup": 0.7326471364476115,
+      "other": 0.18181818181818182,
+      "popular": 0.008818897637795276,
+      "post_release": 0.8018018018018018,
+      "suspicious_pre": 0.4758909853249476
+     },
+     "tpr_at_nonpop_fpr10": 0.3681710213776722,
+     "post_release_at_nonpop_fpr10": 0.4864864864864865,
+     "tpr_at_nonpop_fpr20": 0.4961731327527052,
+     "post_release_at_nonpop_fpr20": 0.6306306306306306
+    }
+   }
+  },
+  "time_A": {
+   "P12": {
+    "auroc": 0.9555433035433035,
+    "tpr_fpr5": 0.7346153846153847,
+    "tpr_fpr10": 0.8574358974358974,
+    "flag_rate": {
+     "established": 0.22846441947565543,
+     "madeup": 0.7358141989970969,
+     "other": 0.75,
+     "popular": 0.028031496062992125,
+     "post_release": 0.6936936936936937,
+     "suspicious_pre": 0.23689727463312368
+    },
+    "flag_rate10": {
+     "established": 0.41853932584269665,
+     "madeup": 0.8609131697017682,
+     "other": 0.7954545454545454,
+     "popular": 0.06149606299212598,
+     "post_release": 0.7387387387387387,
+     "suspicious_pre": 0.4129979035639413
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8448717948717949,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.4054307116104869,
+      "madeup": 0.8479809976247031,
+      "other": 0.13636363636363635,
+      "popular": 0.0071653543307086615,
+      "post_release": 0.7387387387387387,
+      "suspicious_pre": 0.39622641509433965
+     },
+     "tpr_at_nonpop_fpr10": 0.6228205128205129,
+     "post_release_at_nonpop_fpr10": 0.6126126126126126,
+     "tpr_at_nonpop_fpr20": 0.7466666666666667,
+     "post_release_at_nonpop_fpr20": 0.6936936936936937
+    }
+   },
+   "SC": {
+    "auroc": 0.9471989271989272,
+    "tpr_fpr5": 0.7058974358974359,
+    "tpr_fpr10": 0.8302564102564103,
+    "flag_rate": {
+     "established": 0.19382022471910113,
+     "madeup": 0.7099498548429665,
+     "other": 0.7045454545454546,
+     "popular": 0.03338582677165354,
+     "post_release": 0.5675675675675675,
+     "suspicious_pre": 0.17819706498951782
+    },
+    "flag_rate10": {
+     "established": 0.35767790262172283,
+     "madeup": 0.831353919239905,
+     "other": 0.7727272727272727,
+     "popular": 0.07007874015748032,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.3228511530398323
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8523076923076923,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.39325842696629215,
+      "madeup": 0.85405120084455,
+      "other": 0.13636363636363635,
+      "popular": 0.009448818897637795,
+      "post_release": 0.7927927927927928,
+      "suspicious_pre": 0.36268343815513626
+     },
+     "tpr_at_nonpop_fpr10": 0.634102564102564,
+     "post_release_at_nonpop_fpr10": 0.5225225225225225,
+     "tpr_at_nonpop_fpr20": 0.7441025641025641,
+     "post_release_at_nonpop_fpr20": 0.6216216216216216
+    }
+   },
+   "P12+SC": {
+    "auroc": 0.9586743706743707,
+    "tpr_fpr5": 0.7607692307692308,
+    "tpr_fpr10": 0.8764102564102564,
+    "flag_rate": {
+     "established": 0.21816479400749064,
+     "madeup": 0.7616785431512272,
+     "other": 0.7272727272727273,
+     "popular": 0.03062992125984252,
+     "post_release": 0.7297297297297297,
+     "suspicious_pre": 0.19077568134171907
+    },
+    "flag_rate10": {
+     "established": 0.4204119850187266,
+     "madeup": 0.8801794668778041,
+     "other": 0.7727272727272727,
+     "popular": 0.06173228346456693,
+     "post_release": 0.7657657657657657,
+     "suspicious_pre": 0.4025157232704403
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8682051282051282,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.40074906367041196,
+      "madeup": 0.8712061229875957,
+      "other": 0.13636363636363635,
+      "popular": 0.007637795275590551,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.3941299790356394
+     },
+     "tpr_at_nonpop_fpr10": 0.6687179487179488,
+     "post_release_at_nonpop_fpr10": 0.6126126126126126,
+     "tpr_at_nonpop_fpr20": 0.7758974358974359,
+     "post_release_at_nonpop_fpr20": 0.7477477477477478
+    }
+   },
+   "P12+SC+cons": {
+    "auroc": 0.9615937035937036,
+    "tpr_fpr5": 0.7702564102564102,
+    "tpr_fpr10": 0.8771794871794871,
+    "flag_rate": {
+     "established": 0.22940074906367042,
+     "madeup": 0.7709158089205596,
+     "other": 0.7727272727272727,
+     "popular": 0.028503937007874017,
+     "post_release": 0.7477477477477478,
+     "suspicious_pre": 0.2222222222222222
+    },
+    "flag_rate10": {
+     "established": 0.4438202247191011,
+     "madeup": 0.880443388756928,
+     "other": 0.7727272727272727,
+     "popular": 0.05771653543307086,
+     "post_release": 0.7657657657657657,
+     "suspicious_pre": 0.4570230607966457
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8597435897435898,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.3970037453183521,
+      "madeup": 0.862496700976511,
+      "other": 0.13636363636363635,
+      "popular": 0.007244094488188977,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.4129979035639413
+     },
+     "tpr_at_nonpop_fpr10": 0.6684615384615384,
+     "post_release_at_nonpop_fpr10": 0.5135135135135135,
+     "tpr_at_nonpop_fpr20": 0.7774358974358975,
+     "post_release_at_nonpop_fpr20": 0.7477477477477478
+    }
+   },
+   "ALL": {
+    "auroc": 0.9626675666675666,
+    "tpr_fpr5": 0.7676923076923077,
+    "tpr_fpr10": 0.8874358974358975,
+    "flag_rate": {
+     "established": 0.26217228464419473,
+     "madeup": 0.7695961995249406,
+     "other": 0.7727272727272727,
+     "popular": 0.025748031496062994,
+     "post_release": 0.7027027027027027,
+     "suspicious_pre": 0.2222222222222222
+    },
+    "flag_rate10": {
+     "established": 0.4447565543071161,
+     "madeup": 0.8904724201636316,
+     "other": 0.7727272727272727,
+     "popular": 0.05763779527559055,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.4570230607966457
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.867948717948718,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.397940074906367,
+      "madeup": 0.8709422011084719,
+      "other": 0.13636363636363635,
+      "popular": 0.007874015748031496,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.3941299790356394
+     },
+     "tpr_at_nonpop_fpr10": 0.6535897435897436,
+     "post_release_at_nonpop_fpr10": 0.40540540540540543,
+     "tpr_at_nonpop_fpr20": 0.7592307692307693,
+     "post_release_at_nonpop_fpr20": 0.6486486486486487
+    }
+   },
+   "P12+cons+xmodel": {
+    "auroc": 0.9598331758331757,
+    "tpr_fpr5": 0.7415384615384616,
+    "tpr_fpr10": 0.8851282051282051,
+    "flag_rate": {
+     "established": 0.25842696629213485,
+     "madeup": 0.7476906835576669,
+     "other": 0.5454545454545454,
+     "popular": 0.02417322834645669,
+     "post_release": 0.5405405405405406,
+     "suspicious_pre": 0.27253668763102723
+    },
+    "flag_rate10": {
+     "established": 0.44288389513108617,
+     "madeup": 0.8880971232515176,
+     "other": 0.8181818181818182,
+     "popular": 0.057007874015748035,
+     "post_release": 0.7837837837837838,
+     "suspicious_pre": 0.4779874213836478
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8430769230769231,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.398876404494382,
+      "madeup": 0.8490366851411982,
+      "other": 0.1590909090909091,
+      "popular": 0.007322834645669292,
+      "post_release": 0.6396396396396397,
+      "suspicious_pre": 0.40670859538784065
+     },
+     "tpr_at_nonpop_fpr10": 0.6161538461538462,
+     "post_release_at_nonpop_fpr10": 0.3963963963963964,
+     "tpr_at_nonpop_fpr20": 0.7276923076923076,
+     "post_release_at_nonpop_fpr20": 0.5135135135135135
+    }
+   },
+   "SC0": {
+    "auroc": 0.9037278397278397,
+    "tpr_fpr5": 0.5256410256410257,
+    "tpr_fpr10": 0.7012820512820512,
+    "flag_rate": {
+     "established": 0.29213483146067415,
+     "madeup": 0.5223013987859594,
+     "other": 0.7272727272727273,
+     "popular": 0.02267716535433071,
+     "post_release": 0.6396396396396397,
+     "suspicious_pre": 0.2431865828092243
+    },
+    "flag_rate10": {
+     "established": 0.5112359550561798,
+     "madeup": 0.6983372921615202,
+     "other": 0.8636363636363636,
+     "popular": 0.052992125984251966,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.4381551362683438
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.6282051282051282,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.43352059925093633,
+      "madeup": 0.6241752441277382,
+      "other": 0.1590909090909091,
+      "popular": 0.006535433070866142,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.350104821802935
+     },
+     "tpr_at_nonpop_fpr10": 0.36333333333333334,
+     "post_release_at_nonpop_fpr10": 0.4864864864864865,
+     "tpr_at_nonpop_fpr20": 0.5,
+     "post_release_at_nonpop_fpr20": 0.6306306306306306
+    }
+   }
+  },
+  "time_B": {
+   "P12": {
+    "auroc": 0.9469327069327069,
+    "tpr_fpr5": 0.7082051282051282,
+    "tpr_fpr10": 0.8251282051282052,
+    "flag_rate": {
+     "established": 0.25,
+     "madeup": 0.7099498548429665,
+     "other": 0.7045454545454546,
+     "popular": 0.027559055118110236,
+     "post_release": 0.6576576576576577,
+     "suspicious_pre": 0.20125786163522014
+    },
+    "flag_rate10": {
+     "established": 0.46441947565543074,
+     "madeup": 0.8281868566904196,
+     "other": 0.7954545454545454,
+     "popular": 0.0584251968503937,
+     "post_release": 0.7207207207207207,
+     "suspicious_pre": 0.3920335429769392
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.801025641025641,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.4250936329588015,
+      "madeup": 0.8033782000527844,
+      "other": 0.1590909090909091,
+      "popular": 0.006850393700787402,
+      "post_release": 0.7207207207207207,
+      "suspicious_pre": 0.36058700209643607
+     },
+     "tpr_at_nonpop_fpr10": 0.587948717948718,
+     "post_release_at_nonpop_fpr10": 0.5765765765765766,
+     "tpr_at_nonpop_fpr20": 0.7148717948717949,
+     "post_release_at_nonpop_fpr20": 0.6576576576576577
+    }
+   },
+   "SC": {
+    "auroc": 0.9438158238158237,
+    "tpr_fpr5": 0.7223076923076923,
+    "tpr_fpr10": 0.8225641025641026,
+    "flag_rate": {
+     "established": 0.2397003745318352,
+     "madeup": 0.7265769332277646,
+     "other": 0.6818181818181818,
+     "popular": 0.030078740157480317,
+     "post_release": 0.5765765765765766,
+     "suspicious_pre": 0.16981132075471697
+    },
+    "flag_rate10": {
+     "established": 0.44756554307116103,
+     "madeup": 0.8234362628661916,
+     "other": 0.8181818181818182,
+     "popular": 0.06763779527559055,
+     "post_release": 0.7927927927927928,
+     "suspicious_pre": 0.3081761006289308
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8225641025641026,
+     "fpr_overall": 0.050824850824850824,
+     "fpr_nonpopular_real": 0.34476190476190477,
+     "flag_rate": {
+      "established": 0.44756554307116103,
+      "madeup": 0.8234362628661916,
+      "other": 0.13636363636363635,
+      "popular": 0.007795275590551181,
+      "post_release": 0.7927927927927928,
+      "suspicious_pre": 0.3081761006289308
+     },
+     "tpr_at_nonpop_fpr10": 0.6215384615384615,
+     "post_release_at_nonpop_fpr10": 0.5135135135135135,
+     "tpr_at_nonpop_fpr20": 0.7361538461538462,
+     "post_release_at_nonpop_fpr20": 0.6036036036036037
+    }
+   },
+   "P12+SC": {
+    "auroc": 0.9522251622251623,
+    "tpr_fpr5": 0.7392307692307692,
+    "tpr_fpr10": 0.8469230769230769,
+    "flag_rate": {
+     "established": 0.23689138576779026,
+     "madeup": 0.7405647928213249,
+     "other": 0.7272727272727273,
+     "popular": 0.03031496062992126,
+     "post_release": 0.6936936936936937,
+     "suspicious_pre": 0.15723270440251572
+    },
+    "flag_rate10": {
+     "established": 0.47846441947565543,
+     "madeup": 0.8498284507785695,
+     "other": 0.7727272727272727,
+     "popular": 0.05826771653543307,
+     "post_release": 0.7477477477477478,
+     "suspicious_pre": 0.36477987421383645
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.828974358974359,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.43913857677902624,
+      "madeup": 0.8316178411190288,
+      "other": 0.13636363636363635,
+      "popular": 0.006771653543307087,
+      "post_release": 0.7387387387387387,
+      "suspicious_pre": 0.3312368972746331
+     },
+     "tpr_at_nonpop_fpr10": 0.6415384615384615,
+     "post_release_at_nonpop_fpr10": 0.6216216216216216,
+     "tpr_at_nonpop_fpr20": 0.7630769230769231,
+     "post_release_at_nonpop_fpr20": 0.7207207207207207
+    }
+   },
+   "P12+SC+cons": {
+    "auroc": 0.9564879444879444,
+    "tpr_fpr5": 0.762051282051282,
+    "tpr_fpr10": 0.8710256410256411,
+    "flag_rate": {
+     "established": 0.24250936329588016,
+     "madeup": 0.7669569807337028,
+     "other": 0.7272727272727273,
+     "popular": 0.02763779527559055,
+     "post_release": 0.5945945945945946,
+     "suspicious_pre": 0.21593291404612158
+    },
+    "flag_rate10": {
+     "established": 0.44756554307116103,
+     "madeup": 0.8738453417788334,
+     "other": 0.8636363636363636,
+     "popular": 0.05826771653543307,
+     "post_release": 0.7747747747747747,
+     "suspicious_pre": 0.4339622641509434
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8584615384615385,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.4054307116104869,
+      "madeup": 0.8609131697017682,
+      "other": 0.13636363636363635,
+      "popular": 0.007795275590551181,
+      "post_release": 0.7747747747747747,
+      "suspicious_pre": 0.37945492662473795
+     },
+     "tpr_at_nonpop_fpr10": 0.6371794871794871,
+     "post_release_at_nonpop_fpr10": 0.43243243243243246,
+     "tpr_at_nonpop_fpr20": 0.7664102564102564,
+     "post_release_at_nonpop_fpr20": 0.5945945945945946
+    }
+   },
+   "ALL": {
+    "auroc": 0.957951075951076,
+    "tpr_fpr5": 0.7589743589743589,
+    "tpr_fpr10": 0.88,
+    "flag_rate": {
+     "established": 0.2649812734082397,
+     "madeup": 0.7651095275798364,
+     "other": 0.7045454545454546,
+     "popular": 0.025669291338582676,
+     "post_release": 0.5495495495495496,
+     "suspicious_pre": 0.2180293501048218
+    },
+    "flag_rate10": {
+     "established": 0.4400749063670412,
+     "madeup": 0.8833465294272895,
+     "other": 0.8181818181818182,
+     "popular": 0.05905511811023622,
+     "post_release": 0.7747747747747747,
+     "suspicious_pre": 0.429769392033543
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8641025641025641,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.398876404494382,
+      "madeup": 0.8667194510424914,
+      "other": 0.18181818181818182,
+      "popular": 0.008188976377952756,
+      "post_release": 0.7747747747747747,
+      "suspicious_pre": 0.3836477987421384
+     },
+     "tpr_at_nonpop_fpr10": 0.6174358974358974,
+     "post_release_at_nonpop_fpr10": 0.34234234234234234,
+     "tpr_at_nonpop_fpr20": 0.7507692307692307,
+     "post_release_at_nonpop_fpr20": 0.5315315315315315
+    }
+   },
+   "P12+cons+xmodel": {
+    "auroc": 0.9536422676422676,
+    "tpr_fpr5": 0.7297435897435898,
+    "tpr_fpr10": 0.8612820512820513,
+    "flag_rate": {
+     "established": 0.2602996254681648,
+     "madeup": 0.7358141989970969,
+     "other": 0.4090909090909091,
+     "popular": 0.024409448818897637,
+     "post_release": 0.5225225225225225,
+     "suspicious_pre": 0.2620545073375262
+    },
+    "flag_rate10": {
+     "established": 0.44569288389513106,
+     "madeup": 0.8677751385589866,
+     "other": 0.7727272727272727,
+     "popular": 0.0578740157480315,
+     "post_release": 0.6396396396396397,
+     "suspicious_pre": 0.44863731656184486
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.8338461538461538,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.398876404494382,
+      "madeup": 0.8408551068883611,
+      "other": 0.18181818181818182,
+      "popular": 0.00811023622047244,
+      "post_release": 0.5945945945945946,
+      "suspicious_pre": 0.3857442348008386
+     },
+     "tpr_at_nonpop_fpr10": 0.5753846153846154,
+     "post_release_at_nonpop_fpr10": 0.36936936936936937,
+     "tpr_at_nonpop_fpr20": 0.7074358974358974,
+     "post_release_at_nonpop_fpr20": 0.4864864864864865
+    }
+   },
+   "SC0": {
+    "auroc": 0.9037278397278397,
+    "tpr_fpr5": 0.5256410256410257,
+    "tpr_fpr10": 0.7012820512820512,
+    "flag_rate": {
+     "established": 0.29213483146067415,
+     "madeup": 0.5223013987859594,
+     "other": 0.7272727272727273,
+     "popular": 0.02267716535433071,
+     "post_release": 0.6396396396396397,
+     "suspicious_pre": 0.2431865828092243
+    },
+    "flag_rate10": {
+     "established": 0.5112359550561798,
+     "madeup": 0.6983372921615202,
+     "other": 0.8636363636363636,
+     "popular": 0.052992125984251966,
+     "post_release": 0.8018018018018018,
+     "suspicious_pre": 0.4381551362683438
+    },
+    "allowlist": {
+     "tpr_fpr5_overall": 0.6282051282051282,
+     "fpr_overall": 0.050052650052650055,
+     "fpr_nonpopular_real": 0.3395238095238095,
+     "flag_rate": {
+      "established": 0.43352059925093633,
+      "madeup": 0.6241752441277382,
+      "other": 0.1590909090909091,
+      "popular": 0.006535433070866142,
+      "post_release": 0.7657657657657657,
+      "suspicious_pre": 0.350104821802935
+     },
+     "tpr_at_nonpop_fpr10": 0.36333333333333334,
+     "post_release_at_nonpop_fpr10": 0.4864864864864865,
+     "tpr_at_nonpop_fpr20": 0.5,
+     "post_release_at_nonpop_fpr20": 0.6306306306306306
+    }
+   }
+  }
+ },
+ "seconds": 181.28166270256042
+}

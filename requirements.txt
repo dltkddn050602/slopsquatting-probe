@@ -1,0 +1,13 @@
+# generation and feature extraction (GPU)
+torch>=2.4
+transformers>=5.0          # the self-check features were extracted with transformers 5.24
+huggingface_hub
+# probes, evaluation and analysis (CPU)
+numpy
+scipy
+scikit-learn
+pandas
+joblib
+# figures
+matplotlib
+# slop/guard (slopguard) uses the Python standard library only

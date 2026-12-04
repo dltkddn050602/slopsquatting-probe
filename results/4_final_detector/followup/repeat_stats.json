@@ -1,0 +1,32 @@
+{
+ "popular": {
+  "n": 119073,
+  "same_prompt_repeat": 0.531,
+  "other_models_same_task": 0.583
+ },
+ "established": {
+  "n": 11747,
+  "same_prompt_repeat": 0.337,
+  "other_models_same_task": 0.313
+ },
+ "madeup": {
+  "n": 53468,
+  "same_prompt_repeat": 0.188,
+  "other_models_same_task": 0.12
+ },
+ "suspicious_pre": {
+  "n": 7612,
+  "same_prompt_repeat": 0.288,
+  "other_models_same_task": 0.216
+ },
+ "post_release": {
+  "n": 1337,
+  "same_prompt_repeat": 0.299,
+  "other_models_same_task": 0.288
+ },
+ "other": {
+  "n": 417,
+  "same_prompt_repeat": 0.455,
+  "other_models_same_task": 0.472
+ }
+}

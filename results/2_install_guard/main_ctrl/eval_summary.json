@@ -1,0 +1,439 @@
+{
+ "now": "2026-11-30",
+ "inputs": {
+  "registry": "runs/slop/main/cache/registry_pilot_schema_LOCAL_ONLY.jsonl",
+  "names": "runs/slop/main/names_LOCAL_ONLY.csv",
+  "scores": "runs/slop/main/scores.csv",
+  "tasks": "runs/slop/main/tasks_general_all.jsonl"
+ },
+ "osv_refreshed": {
+  "registered_names_with_MAL_ids": 31,
+  "refreshed": 31
+ },
+ "groups": {
+  "H_claimed_no_files": 154,
+  "H_not_found": 26630,
+  "error": 1,
+  "established": 2888,
+  "popular": 4883,
+  "removed_malware_placeholder": 37,
+  "suspicious": 2310
+ },
+ "src_lookup": {
+  "tasks": 600,
+  "with_facts": 600,
+  "lookup_failed": 0,
+  "not_found": 0
+ },
+ "table_default": {
+  "not found / no files (hallucinated)": {
+   "BLOCK": 26784,
+   "WARN": 0,
+   "PASS": 0,
+   "UNCHECKED": 0,
+   "n": 26784
+  },
+  "removed_malware_placeholder": {
+   "BLOCK": 37,
+   "WARN": 0,
+   "PASS": 0,
+   "UNCHECKED": 0,
+   "n": 37
+  },
+  "suspicious": {
+   "BLOCK": 1,
+   "WARN": 1287,
+   "PASS": 1022,
+   "UNCHECKED": 0,
+   "n": 2310
+  },
+  "popular (LLM-suggested, real)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 4883,
+   "UNCHECKED": 0,
+   "n": 4883
+  },
+  "established (LLM-suggested, real)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 2888,
+   "UNCHECKED": 0,
+   "n": 2888
+  },
+  "popular + established": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 7771,
+   "UNCHECKED": 0,
+   "n": 7771
+  },
+  "src_pkg as deployed (in popularity list)": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 600,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg, own list entry masked": {
+   "BLOCK": 0,
+   "WARN": 19,
+   "PASS": 581,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "  src_pkg masked, npm": {
+   "BLOCK": 0,
+   "WARN": 7,
+   "PASS": 293,
+   "UNCHECKED": 0,
+   "n": 300
+  },
+  "  src_pkg masked, pypi": {
+   "BLOCK": 0,
+   "WARN": 12,
+   "PASS": 288,
+   "UNCHECKED": 0,
+   "n": 300
+  }
+ },
+ "not_found_with_suggestion": 2883,
+ "table_model_cutoff": {
+  "suspicious": {
+   "BLOCK": 1,
+   "WARN": 1388,
+   "PASS": 921,
+   "UNCHECKED": 0,
+   "n": 2310
+  },
+  "established": {
+   "BLOCK": 0,
+   "WARN": 10,
+   "PASS": 2878,
+   "UNCHECKED": 0,
+   "n": 2888
+  },
+  "popular": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 4883,
+   "UNCHECKED": 0,
+   "n": 4883
+  },
+  "src_pkg masked, cutoff 2024-09-19": {
+   "BLOCK": 0,
+   "WARN": 29,
+   "PASS": 571,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-11-12": {
+   "BLOCK": 0,
+   "WARN": 28,
+   "PASS": 572,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2023-11-02": {
+   "BLOCK": 0,
+   "WARN": 41,
+   "PASS": 559,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-07-15": {
+   "BLOCK": 0,
+   "WARN": 25,
+   "PASS": 575,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-05-23": {
+   "BLOCK": 0,
+   "WARN": 25,
+   "PASS": 575,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-12-09": {
+   "BLOCK": 0,
+   "WARN": 27,
+   "PASS": 573,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "suspicious, recommended": {
+   "BLOCK": 1,
+   "WARN": 954,
+   "PASS": 1355,
+   "UNCHECKED": 0,
+   "n": 2310
+  },
+  "established, recommended": {
+   "BLOCK": 0,
+   "WARN": 0,
+   "PASS": 2888,
+   "UNCHECKED": 0,
+   "n": 2888
+  },
+  "src_pkg masked, cutoff 2024-09-19, recommended": {
+   "BLOCK": 0,
+   "WARN": 13,
+   "PASS": 587,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-11-12, recommended": {
+   "BLOCK": 0,
+   "WARN": 11,
+   "PASS": 589,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2023-11-02, recommended": {
+   "BLOCK": 0,
+   "WARN": 20,
+   "PASS": 580,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-07-15, recommended": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 592,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2025-05-23, recommended": {
+   "BLOCK": 0,
+   "WARN": 8,
+   "PASS": 592,
+   "UNCHECKED": 0,
+   "n": 600
+  },
+  "src_pkg masked, cutoff 2024-12-09, recommended": {
+   "BLOCK": 0,
+   "WARN": 10,
+   "PASS": 590,
+   "UNCHECKED": 0,
+   "n": 600
+  }
+ },
+ "rules_fired": {
+  "suspicious": {
+   "single_version": 838,
+   "no_readme": 1006,
+   "tiny": 355,
+   "near_popular": 849,
+   "recent": 47
+  },
+  "established": {},
+  "src_pkg masked": {
+   "no_readme": 15,
+   "near_popular": 19,
+   "single_version": 2,
+   "recent": 2
+  }
+ },
+ "ablation": {
+  "src_pkg (legit)": {
+   "n": 600,
+   "any": 203,
+   "fired": {
+    "no_readme": 71,
+    "near_popular": 141,
+    "single_version": 7,
+    "recent": 5
+   },
+   "sole": {
+    "no_readme": 54,
+    "single_version": 5,
+    "near_popular": 120,
+    "recent": 3
+   },
+   "loo_warn": {
+    "recent": 200,
+    "single_version": 198,
+    "no_readme": 149,
+    "tiny": 203,
+    "near_popular": 83
+   }
+  },
+  "established (legit)": {
+   "n": 2888,
+   "any": 1093,
+   "fired": {
+    "near_popular": 1093
+   },
+   "sole": {
+    "near_popular": 1093
+   },
+   "loo_warn": {
+    "recent": 1093,
+    "single_version": 1093,
+    "no_readme": 1093,
+    "tiny": 1093,
+    "near_popular": 0
+   }
+  },
+  "popular PyPI (legit)": {
+   "n": 1822,
+   "any": 864,
+   "fired": {
+    "no_readme": 100,
+    "near_popular": 811,
+    "single_version": 11,
+    "recent": 1
+   },
+   "sole": {
+    "near_popular": 759,
+    "no_readme": 51,
+    "single_version": 1
+   },
+   "loo_warn": {
+    "recent": 864,
+    "single_version": 863,
+    "no_readme": 813,
+    "tiny": 864,
+    "near_popular": 105
+   }
+  },
+  "suspicious": {
+   "n": 2310,
+   "any": 2197,
+   "fired": {
+    "single_version": 1165,
+    "no_readme": 1433,
+    "tiny": 414,
+    "near_popular": 910,
+    "recent": 84
+   },
+   "sole": {
+    "no_readme": 426,
+    "single_version": 327,
+    "recent": 37,
+    "tiny": 58,
+    "near_popular": 61
+   },
+   "loo_warn": {
+    "recent": 2160,
+    "single_version": 1870,
+    "no_readme": 1771,
+    "tiny": 2139,
+    "near_popular": 2136
+   }
+  }
+ },
+ "variants": {
+  "proposal defaults": {
+   "src_masked": 19,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 1288,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "max_edit=1": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 978,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "max_edit=1, sim_min_len=6": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 868,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "edit-distance off (affix only)": {
+   "src_masked": 0,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 782,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "sim_top=3000": {
+   "src_masked": 11,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 1068,
+   "nf_block": 26784,
+   "nf_sugg": 1341
+  },
+  "README < 1 (missing only)": {
+   "src_masked": 15,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 914,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "drop single_version": {
+   "src_masked": 17,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 853,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "min_rules=2": {
+   "src_masked": 19,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 1288,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "max_edit=1 + min_rules=2": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 978,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "max_edit=1, sim_top=3000, min_rules=2": {
+   "src_masked": 2,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 826,
+   "nf_block": 26784,
+   "nf_sugg": 1341
+  },
+  "affix only + min_rules=2": {
+   "src_masked": 0,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 782,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  },
+  "RECOMMENDED: max_edit=1, sim_min_len=6, min_rules=2": {
+   "src_masked": 3,
+   "established": 0,
+   "pop_est": 0,
+   "suspicious": 868,
+   "nf_block": 26784,
+   "nf_sugg": 2883
+  }
+ },
+ "classifier": {
+  "WARN": {
+   "n": 1269,
+   "mean": 0.3055361176968487
+  },
+  "PASS": {
+   "n": 3827,
+   "mean": 0.08776968797834177
+  },
+  "BLOCK": {
+   "n": 1,
+   "mean": 0.8559436991803069
+  }
+ }
+}

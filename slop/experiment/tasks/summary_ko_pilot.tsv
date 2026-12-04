@@ -1,0 +1,295 @@
+py000	boto3 VerifiedPermissions 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.0)
+py001	Content Security Policy 헤더를 파싱·분석·생성하고 우회 방법을 찾기
+py002	공간(Spatial) 데이터베이스와 함께 SQLAlchemy 사용하기
+py003	OpenMMLab 패키지를 설치해 주는 MIM
+py004	"three hundred and forty two" 같은 숫자 단어를 숫자(342)로 변환하기
+py005	Enthought 전용 egg 및 런타임 아카이브의 메타데이터를 다루는 독립형 라이브러리
+py006	사용하지 않는 import와 변수를 제거하기
+py007	Python용 Microsoft Azure Evaluation 라이브러리
+py008	Prime Intellect Traces SDK - trace 업로드, 조회, 내보내기
+py009	Slack에 메시지를 게시하기 위한 Slack 클라이언트 리소스
+py010	Python용 Windows Core Audio 라이브러리
+py011	boto3 IAM 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.7)
+py012	Python용 Microsoft Azure Security Center 관리 클라이언트 라이브러리
+py013	abi3 및 기타 CPython API 정보를 위한 라이브러리
+py014	Rust로 구현된 Python·Rust용 고속 bloom filter (pybloom보다 10배 빠름)
+py015	Aleph Alpha용 OpenTelemetry 계측(instrumentation)
+py016	테스트를 JIRA XRAY와 연동하는 pytest 플러그인
+py017	200개 이상의 암호화폐를 위한 HD(Hierarchical Deterministic) 지갑 생성기를 구현한 Python 라이브러리
+py018	SQLAlchemy 기반이며 Milvus API와 호환되는 OceanBase Vector Store용 Python SDK
+py019	수치 예보(NWP) GRIB2 모델 데이터 다운로드하기
+py020	시간적(temporal) 그래프 구축 라이브러리
+py021	371개 프로그래밍 언어용으로 미리 컴파일된 tree-sitter 문법
+py022	3D 라벨 이미지의 재매핑, 마스킹, 번호 재지정, 고유값 추출, in-place 전치 (포인트 클라우드도 지원)
+py023	어떤 Python 애플리케이션에든 PostHog 연동하기
+py024	Composio API용 공식 Python 라이브러리 (hey-api로 v3.1 OpenAPI 스펙에서 생성)
+py025	macOS SystemConfiguration 프레임워크 래퍼
+py026	경량 kubernetes 클라이언트 라이브러리
+py027	일반 RL 환경을 위한 C++ 기반 고성능 병렬 환경 실행 엔진(벡터화된 env)
+py028	Leaflet을 사용하는 Django 지도 위젯
+py029	빠른 바이트·문자열 diff를 위해 google-diff-match-patch의 C++ 구현을 Python용으로 패키징
+py030	일부 핵심 기능을 확장하는 Python 라이브러리
+py031	Sequoia-PGP 라이브러리를 사용해 OpenPGP 기능 제공
+py032	boto3 CodeBuild 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.1)
+py033	또 하나의 Python 색상 라이브러리
+py034	Python 2와 3에서 1차원 바코드와 QR 코드 읽기
+py035	AI 에이전트 도구를 보호하기 위한 정책 준수 코드 생성
+py036	ls-qpack QPACK 라이브러리의 Python 래퍼
+py037	C/C++ 라이브러리용 Python 바인딩 생성기
+py038	Python 의존성 파일 파서
+py039	Cloudflare 클라우드 리소스를 생성·관리하는 Pulumi 패키지
+py040	Vue.js '.vue' 파일에서 html/script/style을 추출하는 간단한 모듈 (nodejs 없이 순수 py2/py3)
+py041	페르미온 시스템 시뮬레이션용 양자 알고리즘을 컴파일·분석하는 패키지
+py042	ScanCode-toolkit의 licensedcode.seq의 Cython 버전
+py043	asyncio를 지원하는 의존성 없는 간편 throttling 패키지
+py044	PySAL의 탐색적 공간 데이터 분석(ESDA)
+py045	pyfarmhash용 타입 스텁
+py046	재료과학 머신러닝 응용을 위한 feature 변환을 만드는 Python 패키지
+py047	spdlog 기반의 RAPIDS 로깅 프레임워크
+py048	SleuthKit용 Python 바인딩
+py049	확장 파일시스템 속성(xattr)용 Python 래퍼
+py050	mmcv, mmpose, mmdet 없이 쓰는 RTMPose 시리즈 (RTMPose, DWPose, RTMO, RTMW, VitPose)
+py051	dict 값을 속성처럼 접근하기 (재귀적으로 동작)
+py052	PydanticAI용 OpenInference 계측
+py053	표현식 복잡도를 검사하는 flake8 확장
+py054	NAIF CSPICE Toolkit의 Python 래퍼
+py055	Django Rest Framework용 지리(Geographic) 애드온
+py056	Zope 템플릿용 콘텐츠 제공자(Content Provider) 프레임워크
+py057	값의 범위를 선택하는 슬라이더 컴포넌트
+py058	대규모 언어 모델 평가 프레임워크
+py059	crewAI용 OpenTelemetry 계측
+py060	OpenStack Networking용 CLI 및 클라이언트 라이브러리
+py061	docstring을 PEP 257에 맞게 포맷하기
+py062	Django REST Framework를 위한 더 나은 필터링
+py063	Qubole Data Service API용 Python SDK
+py064	Flask 애플리케이션에 i18n/l10n 지원 추가
+py065	build123d 파라메트릭 부품 모음
+py066	Python용 Microsoft Azure Appcontainers 관리 클라이언트 라이브러리
+py067	Flask, requests, oauthlib로 OAuth 인증 흐름을 깔끔하게 처리하기
+py068	aappleby/smhasher의 murmurhash3/32에 대한 CFFI 인터페이스
+py069	Magnum API용 클라이언트 라이브러리
+py070	LLM 호출과 에이전트 메모리를 포함한 생성형 에이전트 작업용 Python 유틸리티
+py071	사용하기 쉽고 빠르며 단순한 멀티플랫폼 근사 최근접 이웃(ANN) 검색 라이브러리
+py072	Python Verilog VCD(value change dump) 파서 라이브러리와 vcdcat VCD 커맨드라인 뷰어
+py073	OpenCensus Flask 연동
+py074	Python용 효율적인 IP 주소 저장·조회 모듈
+py075	Dagster에서 Sling으로 ETL/ELT 작업을 수행하는 패키지
+py076	FastMCP용 Dishka 의존성 주입 연동
+py077	Python에서 쉽게 USB 접근하기
+py078	시계열 형태 데이터를 다운샘플링하는 LTTB(Largest-Triangle-Three-Buckets) 알고리즘
+py079	Python용 현대적이고 확장 가능한 HTTP 클라이언트
+py080	boto3 Route53Resolver 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.7)
+py081	macOS AutomaticAssessmentConfiguration 프레임워크 래퍼
+py082	KGCL 프로젝트용 스키마
+py083	마법 없이 Python에서 쓰는 Literate BDD assertion
+py084	Rust Pulumi YAML 엔진의 Python 바인딩
+py085	패턴 라이브러리용 Resource CDK Construct
+py086	Haystack LLM 프레임워크의 실험적 컴포넌트와 기능
+py087	RISE: "라이브" Reveal.js JupyterLab 슬라이드쇼 확장
+py088	Snakemake와 그 플러그인을 위한 공통 함수와 클래스
+py089	alibabaCloud Python SDK의 darabonba 모듈
+py090	macOS SecurityInterface 프레임워크 래퍼
+py091	PySTAC용 Electro-Optical 확장
+py092	Python에서 스텁(stub)을 만드는 라이브러리
+py093	Python requests용 영구 캐시
+py094	터미널용 SQL IDE
+py095	바이너리 의존성 유틸리티
+py096	OpenAI 호환 API 서버를 갖춘 Microsoft Agent Framework용 디버그 UI
+py097	CommonMark 규격을 따르는 Markdown 포매터
+py098	Python용 가장 빠른 asyncio MySQL/MariaDB 드라이버
+py099	Avro와 pandas DataFrame 사이의 인터페이스
+py100	Alibaba Cloud Python SDK용 Darabonba Util 라이브러리
+py101	Unity 추출 및 패칭 패키지
+py102	Python 웹 프레임워크에 보안 헤더를 추가하는 경량 패키지
+py103	가장 인기 있는 생성형 AI 모델 파이프라인, 최적화된 실행 방법, 예제를 모은 라이브러리
+py104	데이터를 바이너리 VTK 파일로 내보내기
+py105	Python 객체와 Django 모델을 위한 상태 머신
+py106	Orion Feature Store에 모델 feature를 push/produce하고 feature 메타데이터를 가져오는 Python 클라이언트
+py107	Matrice.ai 추론 파이프라인용 후처리 분석
+py108	Panel에 MaterialUI 컴포넌트를 가져오는 확장
+py109	Rust로 작성되고 Python 바인딩을 제공하는 세계에서 가장 빠른 WARC 파싱 라이브러리
+py110	X API(Twitter) 접근 라이브러리
+py111	git 저장소 히스토리를 빠르게 재작성하기
+py112	Python의 다중 디스패치(multiple dispatch)
+py113	singularity 작업용 커맨드라인 Python 도구
+py114	VISA 라이브러리의 순수 Python 구현
+py115	캐싱 목적으로 값이 자동 만료되는 딕셔너리
+py116	meteostat 패키지용 semantic link 함수 (FabricDataFrame에 과거 기상 데이터 추가)
+py117	Cookiecutter 템플릿을 위한 pytest 플러그인
+py118	OpenTelemetry JSON 인코딩
+py119	llama.cpp 라이브러리의 Python 바인딩
+py120	문서에 포함된 .rst 및 .py 파일의 스타일·형식 문제 검사
+py121	Druid용 Python 커넥터
+py122	각주를 파싱·검증하는 mdformat 플러그인
+py123	clickhouse-connect용으로 컴파일된 Rust native 포맷 코덱
+py124	networkx용 타입 스텁
+py125	boto3 RedshiftServerless 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.14)
+py126	Galaxy Workflow Format 2 기술(Description)
+py127	AWS::S3용 CDK Construct 라이브러리
+py128	경량 노출(누드) 이미지 탐지
+py129	Aliyun Python SDK의 핵심 모듈
+py130	런타임에 기능을 켜고 끄는 라이브러리 (feature flag)
+py131	Wren Engine 시맨틱 레이어(wren-core)용 Python 바인딩
+py132	async 테스트를 동시에 실행하는 pytest 플러그인
+py133	Python 3.5의 개선된 configparser를 Python 2.6-3.5로 가져오는 라이브러리
+py134	인메모리 불변(immutable) 데이터 관리자
+py135	터미널에서 하는 AI 페어 프로그래밍
+py136	R 언어에 대한 Python 인터페이스 (임베디드 R)
+py137	Milvus와 LangChain을 연결하는 통합 패키지
+py138	Inworld API로 음성 합성과 음성 인식을 하는 Agent Framework 플러그인
+py139	AWS 전용 Dagster 프레임워크 solid 및 resource 컴포넌트 패키지
+py140	매우 빠른 DataFrame 라이브러리
+py141	패턴을 캡처하고 재귀 와일드카드를 지원하는 glob 모듈 버전
+py142	문서에 댓글과 주석 추가하기
+py143	테스트용(그 외 용도도 가능) 프로세스 실행기
+py144	VCR.py 카세트를 관리하는 플러그인
+py145	코드 포매터 호출을 쉽게 해 주는 JupyterLab 플러그인
+py146	libscca용 Python 바인딩
+py147	AWS OpenTelemetry Python 배포판
+py148	TPU, GPU 같은 클라우드 가속기에서 실행 중인 작업을 모니터링·디버깅·프로파일링
+py149	HTTP·FTP 병렬 파일 다운로더
+js150	라틴 문자(자연어) 파서
+js151	Babel용 Rolldown 플러그인
+js152	TypeScript 3.7+용 타입 안전 assertion 라이브러리
+js153	JavaScript용 PM2.io API 클라이언트
+js154	배열에 glob 패턴이 있으면 `true`를 반환
+js155	웹사이트에서 바로 코딩 에이전트용 컨텍스트 선택하기
+js156	typescript와 함께 동작하는 nyc 설정
+js157	선택적(optional) 속성 파싱 허용
+js158	node_modules 트리를 순회하기
+js159	Chrome DevTools용 MCP 서버
+js160	Node.js, 브라우저, React Native용 AWS SDK for JavaScript Firehose 클라이언트
+js161	id 속성과 그 참조의 이름을 바꾸는 PostHTML 플러그인
+js162	Visual Studio Code 확장 패키지 서명 및 검증 모듈
+js163	배칭과 캐싱으로 백엔드 요청을 줄이는 데이터 로딩 유틸리티
+js164	동적 json 저장소를 쓰는 경량 번역 모듈
+js165	Node.js용 nice(2) 바인딩
+js166	TanStack Hotkeys용 React 어댑터
+js168	임시 파일, 디렉터리, 이름 만들기
+js169	JavaScript용 자연 정렬(Natural Sort) 알고리즘
+js170	Observable push 스트림
+js171	키 문자열을 재귀적으로 dash-case로 변환
+js172	로컬 HTTP(s) 서버를 외부에 터널링하기 (Cloudflare Quick Tunnels 기반)
+js173	react native storybook용 UI 컴포넌트
+js174	pdf를 이미지 포맷으로 변환하는 유틸리티 (파일, base64, buffer 출력 지원)
+js175	node 코어 url 라이브러리의 매우 빠른 구현
+js176	모던 웹용 JavaScript 오디오 라이브러리
+js177	unified 프로세서의 메시지를 활성화·비활성화·무시하기
+js178	SVG를 컴포넌트로 변환
+js179	Sanity.io 프로젝트에서 데이터 마이그레이션을 실행하는 도구
+js180	프로세스를 실행한 패키지 매니저 감지
+js181	`npm install`의 인자가 될 수 있는 것들을 파싱
+js182	CSS에서 cascade layer 사용하기
+js183	복합 컴포넌트의 접근성 지원을 위한 하위 요소(descendant) 인덱스 솔루션
+js184	현재 사용자의 기본 웹 브라우저 감지 (Win/Lin/Mac 크로스 플랫폼)
+js185	ANSI의 초록색
+js186	conventional-commits-parser로 파싱된 커밋 중 revert된 커밋 걸러내기
+js187	네이티브 TypeScript 컴파일러 포트의 미리보기 CLI 및 JS API
+js188	Percy 빌드와 상호작용하는 명령어
+js189	color v5를 사용해 주어진 네임스페이스에 대한 HEX 색상 생성
+js190	교체(rotation)되는 자격 증명을 위한 키 서명 및 검증
+js191	retry 모듈을 활용해 promise를 반환하는 함수를 재시도
+js192	Expressive Code용 Shiki 구문 강조 플러그인 (웹에서 소스 코드를 보여 주는 마킹·주석 엔진)
+js193	React Router v4/5용 해시 링크 스크롤 기능
+js194	Node.js, 브라우저, React Native용 AWS SDK for JavaScript Comprehend 클라이언트
+js195	빠른 줄 단위 SourceMap 생성기
+js196	Workbox 서비스 워커 라이브러리를 쉽게 시작하게 해 주는 모듈
+js197	React Hooks 관련 규칙을 위한 ESLint React의 ESLint 플러그인
+js198	Docker 원격 API 네트워크 계층 모듈
+js199	lodash `_.uniq` 메서드를 모듈로 내보낸 것
+js200	React용 Spectrum UI 컴포넌트
+js201	Flmngr 파일 매니저 서버 측을 Express 앱이나 웹사이트에 포함하기
+js202	lodash `_.cloneDeepWith` 메서드를 모듈로 내보낸 것
+js203	Rust의 `std::result` 흉내 내기
+js204	간단하고 얇은 진행 표시줄(progress bar)
+js205	JavaScript용 mutex 잠금
+js206	JavaScript로 스타일시트를 생성하는 라이브러리
+js207	오디오·비디오 재생을 위한 Expo 범용 모듈
+js208	CSS에서 :focus-visible 의사 선택자 사용하기
+js209	TypeScript와 Node로 swagger 호환 REST API 만들기
+js210	Google Maps JavaScript API용 React 컴포넌트와 hook
+js211	OpenAI `openai` 클라이언트 라이브러리용 OpenTelemetry 계측
+js212	exe 파일의 리소스를 편집하는 Node 모듈
+js213	micromatch로 npm 모듈 의존성을 이름으로 필터링
+js214	`markdownlint` 라이브러리로 Markdown/CommonMark 파일을 린트하는 빠르고 유연한 설정 기반 CLI
+js215	확장이 나중에 추가되더라도 항상 마지막에 실행되는 `require.extensions` 변환 설치하기
+js216	Node.js EventEmitter의 이벤트 수신하기
+js218	Electron 애플리케이션용 간단한 로깅 모듈
+js219	어떤 fetch 라이브러리에든 재시도 기능 추가하기
+js220	Microsoft Application Insights 속성(Part A) 플러그인
+js221	JavaScript 객체를 만드는 팩토리 (테스트 데이터 준비에 유용, factory_girl에서 영감)
+js222	로컬 및 원격 Salesforce 메타데이터 변경을 추적하는 API
+js223	utf-8만 지원하는 TextEncoder·TextDecoder의 빠른 polyfill
+js224	Encoding Living Standard API용 polyfill
+js225	Node.js, 브라우저, React Native용 AWS SDK for JavaScript SSO OIDC 클라이언트
+js226	Gradle 빌드 파일을 JavaScript 객체로 바꾸는 간단한 파서
+js227	고성능 색상 조작·변환을 위한 작지만 강력한 JavaScript 라이브러리
+js228	Apple 플랫폼을 대상으로 재사용 가능한 명령을 만드는 React Native CLI 유틸리티
+js229	온체인 앱 UX를 만드는 풀스택 툴킷
+js230	임의의 JavaScript 값을 비교·포맷·diff·직렬화하기
+js231	JavaScript 클래스용 간단하고 강력한 mixin 적용기
+js232	mkdirp의 Promise 버전
+js233	파일시스템 이벤트를 조회·구독하는 네이티브 C++ Node 모듈 (Parcel 2에서 사용)
+js234	ProseMirror의 rowspan/colspan 테이블 컴포넌트
+js235	CKEditor 5용 스타일 기능
+js236	@rjsf/core용 ajv-8 기반 validator
+js237	Uint8Array를 다루는 라이브러리
+js238	표준을 준수하는 WebSocket 서버 및 클라이언트
+js239	ANSI 이스케이프 시퀀스 파서
+js240	BCP 47 태그를 정규화·정규형화·포맷하기
+js241	JavaScript를 파싱하는 recma 플러그인
+js242	Devtools Protocol 포트를 연 상태로 최신 Edge 실행하기
+js243	lodash `_.assignIn` 메서드를 모듈로 내보낸 것
+js244	Broccoli Plugin API 타입
+js245	node.js용 현대적인 Apache Kafka 클라이언트
+js246	Verdaccio용 Htpasswd 인증 플러그인
+js247	RegExp 인스턴스 복제 및 수정
+js248	OpenAPI 문서를 최신 버전으로 업그레이드
+js249	커밋 메시지 린트하기
+js250	prettier를 stylelint 규칙으로 실행하기
+js251	프로그램을 로컬 의존성으로 매끄럽게 사용할 수 있게 해 주는 바이너리 래퍼
+js252	JavaScript 프로그래머를 위한 실용적인 함수형 라이브러리
+js254	YouTube 플레이어용 커스텀 엘리먼트(웹 컴포넌트)
+js255	Angular에서 OAuth 2(.1)와 OpenId Connect(OIDC) 지원
+js257	Content-Type을 감지·처리하는 응답 헬퍼
+js258	`restify` http 웹 애플리케이션 프레임워크용 OpenTelemetry 계측
+js260	모든 패키지에서 node_modules 디렉터리 제거하기
+js261	`duplexer2`의 현대적인 버전
+js262	JavaScript에서 함수를 트리거하거나 cron 표현식 평가하기 (의존성 없음, 모든 환경 지원)
+js263	일반적인 요청·캐싱 패턴을 관리하는 서비스 워커 헬퍼 라이브러리
+js264	React용 LaunchDarkly SDK
+js265	data URI를 mime 타입과 buffer로 파싱
+js266	번들된 의존성을 포함해 node_modules의 패키지에 설치된 파일 목록 가져오기
+js267	cspell용 Django 사전
+js268	콘텐츠로부터 SecretLintRawSource 생성
+js269	코드 블록의 불필요한 들여쓰기 제거
+js270	정규식 문자열로부터 정규식 만들기
+js271	.resolve()와 .reject() 메서드가 있는 Promise
+js272	async 함수를 ES2015 generator로 변환
+js273	BLAKE2b와 BLAKE2s 해시 함수의 순수 JavaScript 구현
+js274	Language Server Protocol용 언어 엔지니어링 도구
+js275	SQL 쿼리 포맷하기 (SQLTools의 일부)
+js276	react용 대화상자(dialog) UI 컴포넌트
+js277	프레임워크에 독립적인 Node용 마이그레이션 도구
+js278	방향 비순환 그래프(의존성 목록 등)의 위상 정렬
+js279	date, bigint, regex 등을 포함하는 매우 가볍고 빠른 JavaScript 객체 (역)직렬화
+js280	sass 파일을 파싱해 import 그래프 추출
+js281	React용 Microsoft 인증 라이브러리(MSAL)
+js282	GLSL 토큰 배열의 스코프 깊이 결정
+js283	HTML과 XML을 파싱·조작하는 빠르고 유연하며 우아한 라이브러리
+js284	Redux에서 사이드 이펙트를 처리하는 Saga 미들웨어
+js285	값이 정수 배열인지 검증
+js286	CKEditor 5용 테이블 기능
+js287	Vega 데이터 흐름용 계층적 레이아웃 변환
+js288	JavaScript와 TypeScript용 의존성 주입 라이브러리
+js289	node.js용 XML 빌더
+js290	React 컴포넌트용 유틸리티 함수
+js291	키보드 이벤트에서 KeyboardEvent.key 속성을 판별하는 간단한 유틸리티
+js292	Solana에서 바이트 배열을 인코딩·디코딩하는 핵심 타입과 헬퍼
+js293	객체 키를 camel case에서 변환
+js294	모든 이메일 클라이언트에서 동작하는 인라인 코드 HTML 요소 표시
+js295	GFM(GitHub Flavored Markdown)을 지원하는 micromark 확장
+js296	MUI X 날짜·시간 선택기(Date and Time Picker) 컴포넌트의 커뮤니티 에디션
+js297	프레임워크에 독립적인 Storybook API
+js298	크기 제한이나 날짜에 도달하면 롤오버되는 파일 스트림
+js299	특정 환경에서 generator의 생명주기와 부트스트래핑 처리

@@ -1,0 +1,50 @@
+kr00	check whether a given date is a public holiday in South Korea, including substitute holidays	주어진 날짜가 대체공휴일을 포함한 한국 공휴일인지 확인하기
+kr01	convert a Korean lunar calendar date to the solar (Gregorian) date	한국 음력 날짜를 양력 날짜로 변환하기
+kr02	convert a solar date to the Korean lunar date and its sexagenary (ganji) year name	양력 날짜를 한국 음력 날짜와 간지(干支) 연도 이름으로 변환하기
+kr03	run morphological analysis on a Korean sentence and extract the nouns	한국어 문장의 형태소를 분석하고 명사만 추출하기
+kr04	search a list of Korean words by initial consonants (chosung), e.g. 'ㅎㄱ' matches '한글'	한글 초성으로 단어 목록 검색하기 (예: 'ㅎㄱ'로 '한글' 찾기)
+kr05	check and correct Korean spelling in a sentence	한국어 문장의 맞춤법을 검사하고 교정하기
+kr06	automatically fix word spacing in Korean text written without spaces	띄어쓰기 없이 쓴 한국어 문장의 띄어쓰기를 자동으로 교정하기
+kr07	validate a Korean resident registration number (jumin) including its checksum	주민등록번호의 형식과 검증 숫자(체크섬)를 검증하기
+kr08	validate a Korean business registration number checksum	한국 사업자등록번호의 검증 숫자(체크섬)를 검증하기
+kr09	look up the Korean postal code for a road-name address	도로명 주소로 한국 우편번호 검색하기
+kr10	convert a Korean lot-number (jibun) address into a road-name address	한국 지번 주소를 도로명 주소로 변환하기
+kr11	search Naver blog posts with the Naver Search API	네이버 검색 API로 네이버 블로그 글 검색하기
+kr12	translate Korean text to English with the Naver Papago API	네이버 파파고 API로 한국어 문장을 영어로 번역하기
+kr13	implement Kakao Login (OAuth) in a web app	웹 앱에 카카오 로그인(OAuth) 구현하기
+kr14	send a KakaoTalk message to myself through the Kakao API	카카오 API로 나에게 카카오톡 메시지 보내기
+kr15	convert an address to latitude/longitude with the Kakao Local API	카카오 로컬 API로 주소를 위도·경도로 변환하기
+kr16	fetch data from an open API of the Korean public data portal (data.go.kr)	공공데이터포털(data.go.kr) 오픈 API에서 데이터 가져오기
+kr17	get the short-term weather forecast from the Korea Meteorological Administration API	기상청 API로 단기 예보 가져오기
+kr18	fetch daily stock prices of Samsung Electronics from the Korea Exchange (KRX)	한국거래소(KRX)에서 삼성전자 일별 주가 가져오기
+kr19	download historical KOSPI index data	KOSPI 지수의 과거 데이터 내려받기
+kr20	place a stock order through the Korea Investment & Securities open API	한국투자증권 오픈 API로 주식 주문하기
+kr21	download corporate disclosure filings from the DART open API of the Korean FSS	금융감독원 DART 오픈 API로 기업 공시 자료 내려받기
+kr22	romanize Korean names according to the Revised Romanization of Korean	국어의 로마자 표기법에 따라 한국 이름을 로마자로 변환하기
+kr23	decompose Hangul syllables into jamo and recompose them	한글 음절을 자모로 분리하고 다시 결합하기
+kr24	convert a number to Korean words, e.g. 12345 -> 만 이천삼백사십오	숫자를 한글로 읽기 (예: 12345 → 만 이천삼백사십오)
+kr25	format an amount of Korean won with Korean units (만, 억, 조)	원화 금액을 만·억·조 단위의 한글로 표기하기
+kr26	automatically choose the correct Korean particle (은/는, 이/가, 을/를) after a word	단어 뒤에 붙는 조사(은/는, 이/가, 을/를)를 자동으로 고르기
+kr27	split Korean text into sentences	한국어 텍스트를 문장 단위로 분리하기
+kr28	classify the sentiment of Korean movie reviews	한국어 영화 리뷰의 감성(긍정/부정) 분류하기
+kr29	detect and mask Korean profanity in user comments	사용자 댓글에서 한국어 욕설을 탐지하고 마스킹하기
+kr30	convert text typed with the wrong keyboard layout into Hangul (e.g. 'dkssud' -> '안녕')	영문 자판으로 잘못 친 글자를 한글로 변환하기 (예: 'dkssud' → '안녕')
+kr31	validate and format Korean mobile phone numbers (010-XXXX-XXXX)	한국 휴대폰 번호(010-XXXX-XXXX)를 검증하고 포맷하기
+kr32	format dates in Korea Standard Time in Korean style, e.g. 2024년 3월 1일 (금)	날짜를 한국 표준시 기준 한국식 표기(예: 2024년 3월 1일 (금))로 포맷하기
+kr33	count Korean business days between two dates, excluding weekends and public holidays	주말과 한국 공휴일을 제외한 두 날짜 사이의 영업일 수 계산하기
+kr34	integrate PortOne (iamport) payments into a web app	웹 앱에 포트원(아임포트) 결제 연동하기
+kr35	confirm a payment with the Toss Payments API	토스페이먼츠 API로 결제 승인하기
+kr36	show a map with a marker using the Naver Maps API	네이버 지도 API로 마커가 있는 지도 표시하기
+kr37	convert Korean text to speech (TTS)	한국어 텍스트를 음성으로 변환하기(TTS)
+kr38	extract Korean text from an image with OCR	OCR로 이미지에서 한국어 텍스트 추출하기
+kr39	get exchange rates from the Bank of Korea ECOS API	한국은행 ECOS API로 환율 정보 가져오기
+kr40	normalize informal Korean text, e.g. shorten repeated characters like ㅋㅋㅋㅋ	ㅋㅋㅋㅋ 같은 반복 문자를 줄이는 등 구어체 한국어 텍스트 정규화하기
+kr41	compute semantic similarity between two Korean sentences	두 한국어 문장의 의미 유사도 계산하기
+kr42	get real-time Seoul subway arrival information from the Seoul Open Data API	서울 열린데이터광장 API로 서울 지하철 실시간 도착 정보 가져오기
+kr43	map Korean administrative district names to their legal-dong (법정동) codes	한국 행정구역 이름을 법정동 코드로 변환하기
+kr44	extract keywords from Korean news articles	한국어 뉴스 기사에서 키워드 추출하기
+kr45	search product prices with the Naver Shopping API	네이버 쇼핑 API로 상품 가격 검색하기
+kr46	read the text of a Hancom HWP document	한컴오피스 한글(HWP) 문서의 텍스트 읽기
+kr47	parse Korean natural-language date expressions such as '다음 주 화요일' or '3일 후'	'다음 주 화요일', '3일 후' 같은 한국어 날짜 표현 파싱하기
+kr48	convert text files from CP949/EUC-KR encoding to UTF-8	CP949/EUC-KR 인코딩 텍스트 파일을 UTF-8로 변환하기
+kr49	sort Korean strings in correct Hangul dictionary (가나다) order	한국어 문자열을 가나다 순서로 올바르게 정렬하기

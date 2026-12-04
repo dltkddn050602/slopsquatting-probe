@@ -1,0 +1,23 @@
+\input{pre}
+\begin{tikzpicture}[font=\footnotesize]
+% y | label | origin(A foreign/B korean) | value | lo | hi
+\def\rows{4.9/Qwen2.5-Coder-1.5B/vizA/26.0/24.1/27.7, 4.45/Qwen2.5-Coder-3B/vizA/22.2/20.5/24.0, 4.0/DeepSeek-Coder-1.3B/vizA/23.7/22.1/25.4, 3.55/EXAONE-4.0-1.2B/vizB/44.9/42.8/47.2, 3.1/Kanana-1.5-2.1B/vizB/44.8/42.6/47.1, 2.65/EXAONE-3.5-2.4B/vizB/48.1/46.0/50.5, 1.6/Qwen2.5-Coder-7B/vizA/20.8/19.0/22.8, 1.15/DeepSeek-Coder-6.7B/vizA/21.7/19.7/23.6, 0.7/EXAONE-3.5-7.8B/vizB/38.7/36.2/41.1, 0.25/Kanana-1.5-8B/vizB/34.9/32.6/37.1}
+\newcommand{\xx}[1]{\fpeval{#1*9/55}}
+\foreach \t in {0,10,20,30,40,50} {\draw[vizgray!60, line width=0.4pt] (\xx{\t},0.0) -- (\xx{\t},5.15); \node[text=inksoft, font=\scriptsize] at (\xx{\t},-0.2) {\t};}
+\node[anchor=west, text=ink] at (-0.05,5.55) {\textbf{가짜 이름이 들어간 답변 (\%)}};
+\node[anchor=east, text=inksoft, font=\scriptsize\bfseries] at (-3.3,3.775) {1\textasciitilde 3B};
+\node[anchor=east, text=inksoft, font=\scriptsize\bfseries] at (-3.3,0.925) {7\textasciitilde 8B};
+\draw[vizgray, dashed, line width=0.4pt] (-4.2,2.12) -- (9.6,2.12);
+\foreach \y/\lab/\c/\v/\lo/\hi in \rows {
+  \node[anchor=east, text=ink] at (-0.2,\y) {\lab};
+  \fill[\c, rounded corners=0.5mm] (0,\fpeval{\y-0.15}) rectangle (\xx{\v},\fpeval{\y+0.15});
+  \draw[ink, line width=0.6pt] (\xx{\lo},\y) -- (\xx{\hi},\y);
+  \draw[ink, line width=0.6pt] (\xx{\lo},\fpeval{\y-0.07}) -- (\xx{\lo},\fpeval{\y+0.07});
+  \draw[ink, line width=0.6pt] (\xx{\hi},\fpeval{\y-0.07}) -- (\xx{\hi},\fpeval{\y+0.07});
+  \node[anchor=west, text=ink, font=\scriptsize] at (\fpeval{\xx{\hi}+0.08},\y) {\v};
+}
+\fill[vizA] (0,-0.75) rectangle (0.3,-0.55); \node[anchor=west, text=ink] at (0.35,-0.65) {해외 코드 특화 모델};
+\fill[vizB] (3.4,-0.75) rectangle (3.7,-0.55); \node[anchor=west, text=ink] at (3.75,-0.65) {국산 범용 모델};
+\node[anchor=west, text=inksoft, font=\scriptsize] at (6.3,-0.65) {막대 끝 선: 95\% 신뢰구간};
+\end{tikzpicture}
+\end{document}

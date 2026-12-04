@@ -1,0 +1,13 @@
+Qwen/Qwen2.5-Coder-1.5B-Instruct 2e1fd397ee46e1388853d2af2c993145b0f1098a
+deepseek-ai/deepseek-coder-1.3b-instruct e063262dac8366fc1f28a4da0ff3c50ea66259ca
+LGAI-EXAONE/EXAONE-4.0-1.2B 3abf2810673c7c0778df64a73c2d52eab32d91c4
+Qwen/Qwen2.5-1.5B-Instruct 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+kakaocorp/kanana-1.5-2.1b-instruct-2505 7df4bc35ccd610e451809d7106e1c3cf82bfd44c
+Qwen/Qwen2.5-Coder-3B-Instruct 488639f1ff808d1d3d0ba301aef8c11461451ec5
+Qwen/Qwen2.5-3B-Instruct aa8e72537993ba99e69dfaafa59ed015b17504d1
+LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct ccce25bd39c141fe053e0bc75818a8f5fe962802
+Qwen/Qwen2.5-Coder-7B-Instruct c03e6d358207e414f1eca0bb1891e29f1db0e242
+Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+deepseek-ai/deepseek-coder-6.7b-instruct e5d64addd26a6a1db0f9b863abf6ee3141936807
+kakaocorp/kanana-1.5-8b-instruct-2505 c963a5f4f6496c749f94064a20b33028b0db9f19
+LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct 553ea250b9a5317231459279d5847d6cf955b9aa

@@ -1,0 +1,300 @@
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mypy-boto3-verifiedpermissions", "rank": 6305, "summary_en": "Type annotations for boto3 VerifiedPermissions 1.44.0 service generated with mypy-boto3-builder 8.12.0", "tid": "py000"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "csp-toolkit", "rank": 3471, "summary_en": "Parse, analyze, generate, and find bypasses in Content Security Policy headers", "tid": "py001"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "geoalchemy2", "rank": 1791, "summary_en": "Using SQLAlchemy with Spatial Databases", "tid": "py002"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "openmim", "rank": 9779, "summary_en": "MIM Installs OpenMMLab packages", "tid": "py003"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "word2number", "rank": 2542, "summary_en": "Convert number words eg. three hundred and forty two to numbers (342)", "tid": "py004"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "okonomiyaki", "rank": 6991, "summary_en": "Self-contained library to deal with metadata in Enthought-specific egg and runtime archives", "tid": "py005"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "autoflake", "rank": 1950, "summary_en": "Removes unused imports and unused variables", "tid": "py006"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "azure-ai-evaluation", "rank": 9313, "summary_en": "Microsoft Azure Evaluation Library for Python", "tid": "py007"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "prime-traces", "rank": 4517, "summary_en": "Prime Intellect Traces SDK - Upload, query and export traces", "tid": "py008"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "dagster-slack", "rank": 2408, "summary_en": "A Slack client resource for posting to Slack", "tid": "py009"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pycaw", "rank": 8104, "summary_en": "Python Core Audio Windows Library", "tid": "py010"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mypy-boto3-iam", "rank": 2144, "summary_en": "Type annotations for boto3 IAM 1.44.7 service generated with mypy-boto3-builder 8.12.0", "tid": "py011"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "azure-mgmt-security", "rank": 2486, "summary_en": "Microsoft Azure Security Center Management Client Library for Python", "tid": "py012"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "abi3info", "rank": 7955, "summary_en": "A library for abi3 and other CPython API information", "tid": "py013"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "fastbloom-rs", "rank": 14547, "summary_en": "Some fast bloom filter implemented by Rust for Python and Rust! 10x faster than pybloom!", "tid": "py014"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "opentelemetry-instrumentation-alephalpha", "rank": 3028, "summary_en": "OpenTelemetry Aleph Alpha instrumentation", "tid": "py015"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytest-jira-xray", "rank": 11332, "summary_en": "pytest plugin to integrate tests with JIRA XRAY", "tid": "py016"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "hdwallet", "rank": 11279, "summary_en": "Python-based library implementing a Hierarchical Deterministic (HD) Wallet generator for 200+ cryptocurrencies", "tid": "py017"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyobvector", "rank": 10551, "summary_en": "A python SDK for OceanBase Vector Store, based on SQLAlchemy, compatible with Milvus API", "tid": "py018"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "herbie-data", "rank": 10455, "summary_en": "Download numerical weather prediction GRIB2 model data", "tid": "py019"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "graphiti-core", "rank": 4622, "summary_en": "A temporal graph building library", "tid": "py020"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "tree-sitter-language-pack", "rank": 1763, "summary_en": "Pre-compiled tree-sitter grammars for 371 programming languages", "tid": "py021"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "fastremap", "rank": 7867, "summary_en": "Remap, mask, renumber, unique, and in-place transposition of 3D labeled images. Point cloud too", "tid": "py022"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "posthoganalytics", "rank": 3363, "summary_en": "Integrate PostHog into any python application", "tid": "py023"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "composio-client", "rank": 2929, "summary_en": "The official Python library for the Composio API, generated from the v3.1 OpenAPI spec with hey-api", "tid": "py024"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyobjc-framework-systemconfiguration", "rank": 10353, "summary_en": "Wrappers for the framework SystemConfiguration on macOS", "tid": "py025"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "lightkube", "rank": 6054, "summary_en": "Lightweight kubernetes client library", "tid": "py026"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "envpool", "rank": 14371, "summary_en": "\"C++-based high-performance parallel environment execution engine (vectorized env) for general RL environments.\"", "tid": "py027"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "django-leaflet", "rank": 12173, "summary_en": "A Django map widget using Leaflet", "tid": "py028"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "fast-diff-match-patch", "rank": 3961, "summary_en": "Packages the C++ implementation of google-diff-match-patch for Python for fast byte and string diffs", "tid": "py029"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "tendo", "rank": 10528, "summary_en": "A Python library that extends some core functionality", "tid": "py030"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pysequoia", "rank": 10358, "summary_en": "Provides OpenPGP facilities using Sequoia-PGP library", "tid": "py031"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mypy-boto3-codebuild", "rank": 4078, "summary_en": "Type annotations for boto3 CodeBuild 1.44.1 service generated with mypy-boto3-builder 8.12.0", "tid": "py032"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "colorzero", "rank": 7101, "summary_en": "Yet another Python color library", "tid": "py033"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyzbar", "rank": 2596, "summary_en": "Read one-dimensional barcodes and QR codes from Python 2 and 3", "tid": "py034"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "toolguard", "rank": 9974, "summary_en": "Policy adherence code generation for guarding AI agent tools", "tid": "py035"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pylsqpack", "rank": 2028, "summary_en": "Python wrapper for the ls-qpack QPACK library", "tid": "py036"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "sip", "rank": 10246, "summary_en": "A Python bindings generator for C/C++ libraries", "tid": "py037"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "dparse2", "rank": 11141, "summary_en": "A parser for Python dependency files", "tid": "py038"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pulumi-cloudflare", "rank": 4374, "summary_en": "A Pulumi package for creating and managing Cloudflare cloud resources", "tid": "py039"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "vbuild", "rank": 9133, "summary_en": "A simple module to extract html/script/style from a vuejs '.vue' file (can minimize/es2015 compliant js) ... just py2 or py3, NO nodejs !", "tid": "py040"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "openfermion", "rank": 12147, "summary_en": "Package to compile and analyze quantum algorithms for simulating fermionic systems", "tid": "py041"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "cyseq", "rank": 13734, "summary_en": "\"A Cython version of ScanCode-toolkit's licensedcode.seq\"", "tid": "py042"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "throttler", "rank": 6146, "summary_en": "Zero-dependency Python package for easy throttling with asyncio support", "tid": "py043"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "esda", "rank": 8628, "summary_en": "Exploratory Spatial Data Analysis in PySAL", "tid": "py044"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "types-pyfarmhash", "rank": 8424, "summary_en": "Typing stubs for pyfarmhash", "tid": "py045"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "dscribe", "rank": 6924, "summary_en": "A Python package for creating feature transformations in applications of machine learning to materials science", "tid": "py046"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "rapids-logger", "rank": 5911, "summary_en": "Logging framework for RAPIDS built around spdlog", "tid": "py047"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytsk3", "rank": 14015, "summary_en": "Python bindings for the SleuthKit", "tid": "py048"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "xattr", "rank": 3945, "summary_en": "Python wrapper for extended filesystem attributes", "tid": "py049"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "rtmlib", "rank": 13776, "summary_en": "RTMPose series (RTMPose, DWPose, RTMO, RTMW, VitPose) without mmcv, mmpose, mmdet etc", "tid": "py050"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "easydict", "rank": 2341, "summary_en": "Access dict values as attributes (works recursively)", "tid": "py051"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "openinference-instrumentation-pydantic-ai", "rank": 5919, "summary_en": "OpenInference PydanticAI Instrumentation", "tid": "py052"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "flake8-expression-complexity", "rank": 9604, "summary_en": "A flake8 extension that checks expressions complexity", "tid": "py053"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "spiceypy", "rank": 9111, "summary_en": "A Python Wrapper for the NAIF CSPICE Toolkit", "tid": "py054"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "djangorestframework-gis", "rank": 6627, "summary_en": "Geographic add-ons for Django Rest Framework", "tid": "py055"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "zope-contentprovider", "rank": 12951, "summary_en": "Content Provider Framework for Zope Templates", "tid": "py056"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "gradio-rangeslider", "rank": 8353, "summary_en": "🛝 Slider component for selecting a range of values", "tid": "py057"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "inspect-ai", "rank": 2199, "summary_en": "Framework for large language model evaluations", "tid": "py058"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "opentelemetry-instrumentation-crewai", "rank": 2934, "summary_en": "OpenTelemetry crewAI instrumentation", "tid": "py059"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "python-neutronclient", "rank": 7850, "summary_en": "CLI and Client Library for OpenStack Networking", "tid": "py060"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "docformatter", "rank": 3702, "summary_en": "Formats docstrings to follow PEP 257", "tid": "py061"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "djangorestframework-filters", "rank": 6604, "summary_en": "Better filtering for Django REST Framework", "tid": "py062"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "qds-sdk", "rank": 9011, "summary_en": "Python SDK for coding to the Qubole Data Service API", "tid": "py063"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "flask-babel", "rank": 1642, "summary_en": "Adds i18n/l10n support for Flask applications", "tid": "py064"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "bd-warehouse", "rank": 11948, "summary_en": "A build123d parametric part collection", "tid": "py065"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "azure-mgmt-appcontainers", "rank": 2271, "summary_en": "Microsoft Azure Appcontainers Management Client Library for Python", "tid": "py066"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "flask-dance", "rank": 10143, "summary_en": "Doing the OAuth dance with style using Flask, requests, and oauthlib", "tid": "py067"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mmh3cffi", "rank": 10388, "summary_en": "CFFI interface to murmurhash3/32 from aappleby/smhasher", "tid": "py068"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "python-magnumclient", "rank": 13928, "summary_en": "Client library for Magnum API", "tid": "py069"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "genagent", "rank": 6140, "summary_en": "Python utilities for generative agent tasks, including LLM interactions and agent memory", "tid": "py070"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "voyager", "rank": 12391, "summary_en": "Easy-to-use, fast, simple multi-platform approximate nearest-neighbor search library", "tid": "py071"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "vcdvcd", "rank": 14056, "summary_en": "Python Verilog value change dump (VCD) parser library + the nifty vcdcat VCD command line viewer", "tid": "py072"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "opencensus-ext-flask", "rank": 14762, "summary_en": "OpenCensus Flask Integration", "tid": "py073"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytricia", "rank": 8767, "summary_en": "An efficient IP address storage and lookup module for Python", "tid": "py074"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "dagster-sling", "rank": 12420, "summary_en": "Package for performing ETL/ELT tasks with Sling in Dagster", "tid": "py075"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "fastmcp-dishka", "rank": 11881, "summary_en": "Dishka dependency injection integration for FastMCP", "tid": "py076"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyusb", "rank": 2064, "summary_en": "Easy USB access for Python", "tid": "py077"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "lttb", "rank": 12979, "summary_en": "Largest-Triangle-Three-Buckets algorithm for downsampling time series-like data", "tid": "py078"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "zapros", "rank": 12493, "summary_en": "Modern and extensible HTTP client for Python", "tid": "py079"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mypy-boto3-route53resolver", "rank": 6072, "summary_en": "Type annotations for boto3 Route53Resolver 1.44.7 service generated with mypy-boto3-builder 8.12.0", "tid": "py080"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyobjc-framework-automaticassessmentconfiguration", "rank": 11602, "summary_en": "Wrappers for the framework AutomaticAssessmentConfiguration on macOS", "tid": "py081"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "kgcl-rdflib", "rank": 10469, "summary_en": "Schema for the KGCL project", "tid": "py082"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "ensure", "rank": 12161, "summary_en": "Literate BDD assertions in Python with no magic", "tid": "py083"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pulumi-rs-yaml", "rank": 14466, "summary_en": "Python bindings for the Rust Pulumi YAML engine", "tid": "py084"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "aws-solutions-constructs-resources", "rank": 12741, "summary_en": "Resource CDK Constructs for patterns library", "tid": "py085"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "haystack-experimental", "rank": 7320, "summary_en": "Experimental components and features for the Haystack LLM framework", "tid": "py086"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "jupyterlab-rise", "rank": 8564, "summary_en": "RISE: \"Live\" Reveal.js JupyterLab Slideshow extension", "tid": "py087"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "snakemake-interface-common", "rank": 6823, "summary_en": "Common functions and classes for Snakemake and its plugins", "tid": "py088"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "darabonba-core", "rank": 3753, "summary_en": "The darabonba module of alibabaCloud Python SDK", "tid": "py089"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyobjc-framework-securityinterface", "rank": 11009, "summary_en": "Wrappers for the framework SecurityInterface on macOS", "tid": "py090"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pystac-ext-eo", "rank": 2918, "summary_en": "Electro-Optical extension for PySTAC", "tid": "py091"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pretend", "rank": 9088, "summary_en": "A library for stubbing in Python", "tid": "py092"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "requests-cache", "rank": 1965, "summary_en": "A persistent cache for python requests", "tid": "py093"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "harlequin", "rank": 13586, "summary_en": "The SQL IDE for Your Terminal", "tid": "py094"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "bindep", "rank": 5056, "summary_en": "Binary dependency utility", "tid": "py095"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "agent-framework-devui", "rank": 7519, "summary_en": "Debug UI for Microsoft Agent Framework with OpenAI-compatible API server", "tid": "py096"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mdformat", "rank": 2320, "summary_en": "CommonMark compliant Markdown formatter", "tid": "py097"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "asyncmy", "rank": 3725, "summary_en": "The fastest asyncio MySQL/MariaDB driver for Python", "tid": "py098"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pandavro", "rank": 8359, "summary_en": "The interface between Avro and pandas DataFrame", "tid": "py099"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "alibabacloud-darabonba-encode-util", "rank": 7580, "summary_en": "Darabonba Util Library for Alibaba Cloud Python SDK", "tid": "py100"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "unitypy", "rank": 5552, "summary_en": "A Unity extraction and patching package", "tid": "py101"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "secure", "rank": 3243, "summary_en": "A lightweight package that adds security headers for Python web frameworks", "tid": "py102"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "openvino-genai", "rank": 14423, "summary_en": "Library of the most popular Generative AI model pipelines, optimized execution methods, and samples", "tid": "py103"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyevtk", "rank": 8053, "summary_en": "Export data as binary VTK files", "tid": "py104"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "django-fsm", "rank": 5561, "summary_en": "State machines for Python objects and Django models", "tid": "py105"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "orion-py-client", "rank": 7804, "summary_en": "Python Client for Orion Feature Store to push/produce Model Features and get features' metadata", "tid": "py106"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "matrice-analytics", "rank": 7233, "summary_en": "Post-processing analytics for Matrice.ai inference pipelines", "tid": "py107"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "panel-material-ui", "rank": 4780, "summary_en": "An extension to bring MaterialUI components to Panel", "tid": "py108"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "fastwarc", "rank": 3472, "summary_en": "The world's fastest WARC parsing library written in Rust with bindings for Python", "tid": "py109"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "tweepy", "rank": 2359, "summary_en": "Library for accessing the X API (Twitter)", "tid": "py110"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "git-filter-repo", "rank": 3887, "summary_en": "Quickly rewrite git repository history", "tid": "py111"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "plum-dispatch", "rank": 3478, "summary_en": "Multiple dispatch in Python", "tid": "py112"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "spython", "rank": 4800, "summary_en": "Command line python tool for working with singularity", "tid": "py113"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pyvisa-py", "rank": 4822, "summary_en": "Pure Python implementation of a VISA library", "tid": "py114"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "expiringdict", "rank": 1197, "summary_en": "Dictionary with auto-expiring values for caching purposes", "tid": "py115"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "semantic-link-functions-meteostat", "rank": 8945, "summary_en": "Semantic link functions for meteostat package. Enables enrichment of FabricDataFrame with historical weather data", "tid": "py116"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytest-cookies", "rank": 14616, "summary_en": "The pytest plugin for your Cookiecutter templates. 🍪", "tid": "py117"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "opentelemetry-exporter-otlp-json-common", "rank": 10652, "summary_en": "OpenTelemetry JSON encoding", "tid": "py118"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "llama-cpp-python", "rank": 5304, "summary_en": "Python bindings for the llama.cpp library", "tid": "py119"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "sphinx-lint", "rank": 5619, "summary_en": "Check for stylistic and formal issues in .rst and .py files included in the documentation", "tid": "py120"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pydruid", "rank": 3386, "summary_en": "A Python connector for Druid", "tid": "py121"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mdformat-footnote", "rank": 7049, "summary_en": "An mdformat plugin for parsing/validating footnotes", "tid": "py122"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "clickhouse-connect-core", "rank": 10278, "summary_en": "Compiled Rust native-format codec for clickhouse-connect", "tid": "py123"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "types-networkx", "rank": 3056, "summary_en": "Typing stubs for networkx", "tid": "py124"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mypy-boto3-redshift-serverless", "rank": 9445, "summary_en": "Type annotations for boto3 RedshiftServerless 1.44.14 service generated with mypy-boto3-builder 8.12.0", "tid": "py125"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "gxformat2", "rank": 11118, "summary_en": "Galaxy Workflow Format 2 Descriptions", "tid": "py126"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "aws-cdk-aws-s3", "rank": 11730, "summary_en": "The CDK Construct Library for AWS::S3", "tid": "py127"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "nudenet", "rank": 12078, "summary_en": "Lightweight Nudity Detection", "tid": "py128"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "aliyun-python-sdk-core", "rank": 1884, "summary_en": "The core module of Aliyun Python SDK", "tid": "py129"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "featuremanagement", "rank": 8481, "summary_en": "A library for enabling/disabling features at runtime", "tid": "py130"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "wren-core-py", "rank": 13779, "summary_en": "Python bindings for Wren Engine semantic layer (wren-core)", "tid": "py131"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytest-asyncio-concurrent", "rank": 12150, "summary_en": "Pytest plugin to execute python async tests concurrently", "tid": "py132"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "configparser2", "rank": 14072, "summary_en": "This library brings the updated configparser from Python 3.5 to Python 2.6-3.5", "tid": "py133"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "vineyard", "rank": 10163, "summary_en": "An in-memory immutable data manager", "tid": "py134"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "aider-chat", "rank": 7428, "summary_en": "Aider is AI pair programming in your terminal", "tid": "py135"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "rpy2", "rank": 7521, "summary_en": "Python interface to the R language (embedded R)", "tid": "py136"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "langchain-milvus", "rank": 7536, "summary_en": "An integration package connecting Milvus and LangChain", "tid": "py137"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "livekit-plugins-inworld", "rank": 11392, "summary_en": "Agent Framework plugin for voice synthesis and speech-to-text with Inworld's API", "tid": "py138"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "dagster-aws", "rank": 2019, "summary_en": "Package for AWS-specific Dagster framework solid and resource components", "tid": "py139"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "polars-runtime-64", "rank": 8219, "summary_en": "Blazingly fast DataFrame library", "tid": "py140"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "glob2", "rank": 3659, "summary_en": "Version of the glob module that can capture patterns and supports recursive wildcards", "tid": "py141"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "sphinx-comments", "rank": 10842, "summary_en": "Add comments and annotation to your documentation", "tid": "py142"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "mirakuru", "rank": 1861, "summary_en": "Process executor (not only) for tests", "tid": "py143"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "pytest-vcr", "rank": 2677, "summary_en": "Plugin for managing VCR.py cassettes", "tid": "py144"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "jupyterlab-code-formatter", "rank": 10286, "summary_en": "A JupyterLab plugin to facilitate invocation of code formatters", "tid": "py145"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "libscca-python", "rank": 9791, "summary_en": "Python bindings for libscca", "tid": "py146"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "aws-opentelemetry-distro", "rank": 2662, "summary_en": "AWS OpenTelemetry Python Distro", "tid": "py147"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "cloud-accelerator-diagnostics", "rank": 6957, "summary_en": "Monitor, debug and profile the jobs running on Cloud accelerators like TPUs and GPUs", "tid": "py148"}
+{"eco": "pypi", "lang": "python", "group": "general", "src_pkg": "parfive", "rank": 11055, "summary_en": "A HTTP and FTP parallel file downloader", "tid": "py149"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "parse-latin", "rank": 4889, "summary_en": "Latin-script (natural language) parser", "tid": "js150"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@rolldown/plugin-babel", "rank": 9068, "summary_en": "Rolldown plugin for Babel", "tid": "js151"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "typed-assert", "rank": 4366, "summary_en": "typesafe assertion library for TypeScript 3.7+", "tid": "js152"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@pm2/js-api", "rank": 6792, "summary_en": "PM2.io API Client for Javascript", "tid": "js153"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "has-glob", "rank": 9283, "summary_en": "Returns `true` if an array has a glob pattern", "tid": "js154"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "react-grab", "rank": 11750, "summary_en": "Select context for coding agents directly from your website", "tid": "js155"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@istanbuljs/nyc-config-typescript", "rank": 11515, "summary_en": "nyc configuration that works with typescript", "tid": "js156"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@babel/plugin-syntax-optional-chaining", "rank": 1034, "summary_en": "Allow parsing of optional properties", "tid": "js157"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "flora-colossus", "rank": 9228, "summary_en": "Walks your node_modules tree", "tid": "js158"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "chrome-devtools-mcp", "rank": 12258, "summary_en": "MCP server for Chrome DevTools", "tid": "js159"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@aws-sdk/client-firehose", "rank": 6903, "summary_en": "AWS SDK for JavaScript Firehose Client for Node.js, Browser and React Native", "tid": "js160"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "posthtml-rename-id", "rank": 14825, "summary_en": "PostHTML plugin to rename id attributes and it's references", "tid": "js161"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@vscode/vsce-sign", "rank": 12090, "summary_en": "Visual Studio Code extension package signing and verification module", "tid": "js162"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "dataloader", "rank": 2460, "summary_en": "A data loading utility to reduce requests to a backend via batching and caching", "tid": "js163"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "i18n", "rank": 12396, "summary_en": "lightweight translation module with dynamic json storage", "tid": "js164"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "nice-napi", "rank": 7661, "summary_en": "nice(2) bindings for Node.js", "tid": "js165"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@tanstack/react-hotkeys", "rank": 14525, "summary_en": "React adapter for TanStack Hotkeys", "tid": "js166"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@chakra-ui/react-use-callback-ref", "rank": 13289, "summary_en": "A Quick description of the component", "tid": "js167"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "temp-fs", "rank": 13971, "summary_en": "Temporary files, directories or names!", "tid": "js168"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "javascript-natural-sort", "rank": 4061, "summary_en": "Natural Sort algorithm for Javascript - Version 0.7 - Released under MIT license", "tid": "js169"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "zen-push", "rank": 14646, "summary_en": "An Observable push stream", "tid": "js170"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "dasherize", "rank": 11959, "summary_en": "recursively transform key strings to dash-case", "tid": "js171"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "untun", "rank": 6700, "summary_en": "Tunnel your local HTTP(s) server to the world! Powered by Cloudflare Quick Tunnels", "tid": "js172"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@storybook/react-native-ui", "rank": 14846, "summary_en": "ui components for react native storybook", "tid": "js173"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "pdf2pic", "rank": 13476, "summary_en": "A utility for converting pdf to image formats. Supports different outputs: directly to file, base64 or buffer", "tid": "js174"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@kamilkisiela/fast-url-parser", "rank": 7783, "summary_en": "Extremely fast implementation of node core url library", "tid": "js175"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "howler", "rank": 8949, "summary_en": "Javascript audio library for the modern web", "tid": "js176"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "unified-message-control", "rank": 13851, "summary_en": "Enable, disable, and ignore messages from unified processors", "tid": "js177"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@svgr/babel-plugin-transform-svg-component", "rank": 2462, "summary_en": "Transform SVG into component", "tid": "js178"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@sanity/migrate", "rank": 13530, "summary_en": "Tooling for running data migrations on Sanity.io projects", "tid": "js179"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "which-pm-runs", "rank": 3916, "summary_en": "Detects what package manager executes the process", "tid": "js180"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "npm-package-arg", "rank": 1466, "summary_en": "Parse the things that can be arguments to `npm install`", "tid": "js181"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@csstools/postcss-cascade-layers", "rank": 3590, "summary_en": "Use cascade layers in CSS", "tid": "js182"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@reach/descendants", "rank": 11172, "summary_en": "A descendant index solution for better accessibility support in compound components", "tid": "js183"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@aw-web-design/x-default-browser", "rank": 8988, "summary_en": "Detect default web browser of the current user, cross-platform (Win/Lin/Mac)", "tid": "js184"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "ansi-green", "rank": 14945, "summary_en": "The color green, in ansi", "tid": "js185"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "conventional-commits-filter", "rank": 3503, "summary_en": "Filter out reverted commits parsed by conventional-commits-parser", "tid": "js186"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@typescript/native-preview-win32-x64", "rank": 11537, "summary_en": "Preview CLI and JS API for the native TypeScript compiler port", "tid": "js187"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@percy/cli-build", "rank": 12337, "summary_en": "Commands for interacting with Percy builds", "tid": "js188"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@so-ric/colorspace", "rank": 3671, "summary_en": "Generate HEX colors for a given namespace using color v5", "tid": "js189"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "keygrip", "rank": 3246, "summary_en": "Key signing and verification for rotated credentials", "tid": "js190"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "promise-retry", "rank": 1361, "summary_en": "Retries a function that returns a promise, leveraging the power of the retry module", "tid": "js191"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@expressive-code/plugin-shiki", "rank": 14820, "summary_en": "Shiki syntax highlighting plugin for Expressive Code, a text marking & annotation engine for presenting source code on the web", "tid": "js192"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "react-router-hash-link", "rank": 13556, "summary_en": "Hash link scroll functionality for React Router v4/5", "tid": "js193"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@aws-sdk/client-comprehend", "rank": 12203, "summary_en": "AWS SDK for JavaScript Comprehend Client for Node.js, Browser and React Native", "tid": "js194"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "source-list-map", "rank": 2773, "summary_en": "Fast line to line SourceMap generator", "tid": "js195"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "workbox-sw", "rank": 3385, "summary_en": "This module makes it easy to get started with the Workbox service worker libraries", "tid": "js196"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "eslint-plugin-react-hooks-extra", "rank": 8438, "summary_en": "ESLint React's ESLint plugin for React Hooks related rules", "tid": "js197"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "docker-modem", "rank": 4333, "summary_en": "Docker remote API network layer module", "tid": "js198"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "lodash.uniq", "rank": 1473, "summary_en": "The lodash method `_.uniq` exported as a module", "tid": "js199"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@react-aria/menu", "rank": 5320, "summary_en": "Spectrum UI components in React", "tid": "js200"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@flmngr/flmngr-server-node-express", "rank": 4646, "summary_en": "Include Flmngr file manager server-side into your Express app or website", "tid": "js201"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "lodash.clonedeepwith", "rank": 6024, "summary_en": "The lodash method `_.cloneDeepWith` exported as a module", "tid": "js202"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "rust-result", "rank": 9606, "summary_en": "Mimic Rust's `std::result`", "tid": "js203"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "nprogress", "rank": 5122, "summary_en": "Simple slim progress bars", "tid": "js204"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "mutexify", "rank": 6585, "summary_en": "mutex lock for javascript", "tid": "js205"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "jss", "rank": 5447, "summary_en": "A lib for generating Style Sheets with JavaScript", "tid": "js206"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "expo-av", "rank": 10356, "summary_en": "Expo universal module for Audio and Video playback", "tid": "js207"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "postcss-focus-visible", "rank": 3247, "summary_en": "Use the :focus-visible pseudo-selector in CSS", "tid": "js208"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "tsoa", "rank": 13792, "summary_en": "Build swagger-compliant REST APIs using TypeScript and Node", "tid": "js209"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@vis.gl/react-google-maps", "rank": 8862, "summary_en": "React components and hooks for the Google Maps JavaScript API", "tid": "js210"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@opentelemetry/instrumentation-openai", "rank": 11040, "summary_en": "OpenTelemetry instrumentation for the `openai` OpenAI client library", "tid": "js211"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "rcedit", "rank": 9874, "summary_en": "Node module to edit resources of exe", "tid": "js212"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "matchdep", "rank": 8207, "summary_en": "Use micromatch to filter npm module dependencies by name", "tid": "js213"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "markdownlint-cli2", "rank": 9615, "summary_en": "A fast, flexible, configuration-based command-line interface for linting Markdown/CommonMark files with the `markdownlint` library", "tid": "js214"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "append-transform", "rank": 3242, "summary_en": "Install a transform to `require.extensions` that always runs last, even if additional extensions are added later", "tid": "js215"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "events-listener", "rank": 10140, "summary_en": "Listen to events from a Node.js EventEmitter", "tid": "js216"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@ucast/core", "rank": 9991, "summary_en": "git@github.com:stalniy/ucast.git", "tid": "js217"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "electron-log", "rank": 8548, "summary_en": "Just a simple logging module for your Electron application", "tid": "js218"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "fetch-retry", "rank": 4139, "summary_en": "Extend any fetch library with retry functionality", "tid": "js219"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@microsoft/applicationinsights-properties-js", "rank": 11485, "summary_en": "Microsoft Application Insights properties (Part A) plugin", "tid": "js220"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "rosie", "rank": 14419, "summary_en": "factory for building JavaScript objects, mostly useful for setting up test data. Inspired by factory_girl", "tid": "js221"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@salesforce/source-tracking", "rank": 14817, "summary_en": "API for tracking local and remote Salesforce metadata changes", "tid": "js222"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "fast-text-encoding", "rank": 3567, "summary_en": "Fast polyfill for TextEncoder and TextDecoder, only supports utf-8", "tid": "js223"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@sinonjs/text-encoding", "rank": 3954, "summary_en": "Polyfill for the Encoding Living Standard's API", "tid": "js224"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@aws-sdk/client-sso-oidc", "rank": 3425, "summary_en": "AWS SDK for JavaScript Sso Oidc Client for Node.js, Browser and React Native", "tid": "js225"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "gradle-to-js", "rank": 10571, "summary_en": "A quick & dirty Gradle build file to JavaScript object parser", "tid": "js226"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "colord", "rank": 2048, "summary_en": "👑 A tiny yet powerful JavaScript library for high-performance color manipulations and conversions", "tid": "js227"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@react-native-community/cli-platform-apple", "rank": 6584, "summary_en": "This package is part of the [React Native CLI](../../README.md). It contains utilities for building reusable commands targeting Apple platforms", "tid": "js228"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@reown/appkit-common", "rank": 9901, "summary_en": "The full stack toolkit to build onchain app UX", "tid": "js229"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "concordance", "rank": 9280, "summary_en": "Compare, format, diff and serialize any JavaScript value", "tid": "js230"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "mixwith", "rank": 14561, "summary_en": "A simple, powerful mixin applier for JavaScript classes", "tid": "js231"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "mkdirp-promise", "rank": 10638, "summary_en": "Promise version of mkdirp", "tid": "js232"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@parcel/watcher-linux-arm-glibc", "rank": 5750, "summary_en": "A native C++ Node module for querying and subscribing to filesystem events. Used by Parcel 2", "tid": "js233"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "prosemirror-tables", "rank": 2688, "summary_en": "ProseMirror's rowspan/colspan tables component", "tid": "js234"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@ckeditor/ckeditor5-style", "rank": 9717, "summary_en": "Style feature for CKEditor 5", "tid": "js235"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@rjsf/validator-ajv8", "rank": 8760, "summary_en": "The ajv-8 based validator for @rjsf/core", "tid": "js236"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "uint8array-tools", "rank": 10666, "summary_en": "A library for dealing with Uint8Arrays", "tid": "js237"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "faye-websocket", "rank": 1471, "summary_en": "Standards-compliant WebSocket server and client", "tid": "js238"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "ansi-sequence-parser", "rank": 8603, "summary_en": "A parser for ANSI escape sequences", "tid": "js239"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "bcp-47-normalize", "rank": 9678, "summary_en": "Normalize, canonicalize, and format BCP 47 tags", "tid": "js240"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "recma-parse", "rank": 4411, "summary_en": "recma plugin to parse JavaScript", "tid": "js241"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "chromium-edge-launcher", "rank": 5754, "summary_en": "Launch latest Edge with the Devtools Protocol port open", "tid": "js242"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "lodash.assignin", "rank": 8763, "summary_en": "The lodash method `_.assignIn` exported as a module", "tid": "js243"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "broccoli-node-api", "rank": 10165, "summary_en": "Broccoli Plugin API Types", "tid": "js244"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "kafkajs", "rank": 5247, "summary_en": "A modern Apache Kafka client for node.js", "tid": "js245"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "verdaccio-htpasswd", "rank": 9986, "summary_en": "Htpasswd Authentication Plugin for Verdaccio", "tid": "js246"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "clone-regexp", "rank": 5451, "summary_en": "Clone and modify a RegExp instance", "tid": "js247"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@scalar/openapi-upgrader", "rank": 8681, "summary_en": "Upgrade OpenAPI documents to the latest and greatest version", "tid": "js248"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@commitlint/parse", "rank": 3347, "summary_en": "Lint your commit messages", "tid": "js249"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "stylelint-prettier", "rank": 8582, "summary_en": "Runs prettier as an stylelint rule", "tid": "js250"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@xhmikosr/bin-wrapper", "rank": 6416, "summary_en": "Binary wrapper that makes your programs seamlessly available as local dependencies", "tid": "js251"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "ramda", "rank": 2235, "summary_en": "A practical functional library for JavaScript programmers", "tid": "js252"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "utila", "rank": 2248, "summary_en": "notareplacementforunderscore", "tid": "js253"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "youtube-video-element", "rank": 12552, "summary_en": "Custom element (web component) for the YouTube player", "tid": "js254"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "angular-oauth2-oidc", "rank": 14554, "summary_en": "Support for OAuth 2(.1) and OpenId Connect (OIDC) in Angular", "tid": "js255"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@commitlint/rules", "rank": 3100, "summary_en": "Lint your commit messages", "tid": "js256"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@polka/send-type", "rank": 14434, "summary_en": "A response helper that detects & handles Content-Types", "tid": "js257"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@opentelemetry/instrumentation-restify", "rank": 3647, "summary_en": "OpenTelemetry instrumentation for `restify` http web application framework", "tid": "js258"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@chakra-ui/react-use-animation-state", "rank": 13379, "summary_en": "A Quick description of the component", "tid": "js259"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@lerna/clean", "rank": 12388, "summary_en": "Remove the node_modules directory from all packages", "tid": "js260"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "duplexer3", "rank": 3448, "summary_en": "Modern version of `duplexer2`", "tid": "js261"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "croner", "rank": 5340, "summary_en": "Trigger functions and/or evaluate cron expressions in JavaScript. No dependencies. Most features. All environments", "tid": "js262"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "workbox-recipes", "rank": 3349, "summary_en": "A service worker helper library to manage common request and caching patterns", "tid": "js263"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "launchdarkly-react-client-sdk", "rank": 9028, "summary_en": "LaunchDarkly SDK for React", "tid": "js264"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "parse-data-uri", "rank": 13910, "summary_en": "parse a data uri into mime type and buffer", "tid": "js265"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@npmcli/installed-package-contents", "rank": 2625, "summary_en": "Get the list of files installed in a package in node_modules, including bundled dependencies", "tid": "js266"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@cspell/dict-django", "rank": 7827, "summary_en": "Django dictionary for cspell", "tid": "js267"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@secretlint/source-creator", "rank": 9364, "summary_en": "Create SecretLintRawSource from content", "tid": "js268"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "de-indent", "rank": 3764, "summary_en": "remove extra indent from a block of code", "tid": "js269"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@stdlib/utils-regexp-from-string", "rank": 13194, "summary_en": "Create a regular expression from a regular expression string", "tid": "js270"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@josephg/resolvable", "rank": 8399, "summary_en": "Promise with .resolve() and .reject() methods", "tid": "js271"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "babel-plugin-transform-async-to-generator", "rank": 7920, "summary_en": "Turn async functions into ES2015 generators", "tid": "js272"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "blakejs", "rank": 6816, "summary_en": "Pure Javascript implementation of the BLAKE2b and BLAKE2s hash functions", "tid": "js273"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "langium", "rank": 8219, "summary_en": "A language engineering tool for the Language Server Protocol", "tid": "js274"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@sqltools/formatter", "rank": 4351, "summary_en": "Formats SQL queries. Part of SQLTools", "tid": "js275"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "rc-dialog", "rank": 7119, "summary_en": "dialog ui component for react", "tid": "js276"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "umzug", "rank": 6457, "summary_en": "Framework-agnostic migration tool for Node", "tid": "js277"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "toposort", "rank": 2587, "summary_en": "Topological sort of directed ascyclic graphs (like dependecy lists)", "tid": "js278"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "teleport-javascript", "rank": 10528, "summary_en": "A super light and fast JavaScript object (de)serialization that includes date, bigint, regex, etc", "tid": "js279"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "sass-graph", "rank": 8871, "summary_en": "Parse sass files and extract a graph of imports", "tid": "js280"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@azure/msal-react", "rank": 8553, "summary_en": "Microsoft Authentication Library for React", "tid": "js281"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "glsl-token-depth", "rank": 13136, "summary_en": "Determine the scope depth of an array of GLSL tokens", "tid": "js282"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "cheerio", "rank": 1305, "summary_en": "The fast, flexible & elegant library for parsing and manipulating HTML and XML", "tid": "js283"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "redux-saga", "rank": 7593, "summary_en": "Saga middleware for Redux to handle Side Effects", "tid": "js284"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "validate.io-integer-array", "rank": 6682, "summary_en": "Validates if a value is an integer array", "tid": "js285"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@ckeditor/ckeditor5-table", "rank": 9886, "summary_en": "Table feature for CKEditor 5", "tid": "js286"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "vega-hierarchy", "rank": 11748, "summary_en": "Hierarchical layout transforms for Vega dataflows", "tid": "js287"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "injection-js", "rank": 9796, "summary_en": "Dependency Injection library for JavaScript and TypeScript", "tid": "js288"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "xmlbuilder2", "rank": 2092, "summary_en": "An XML builder for node.js", "tid": "js289"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@mui/utils", "rank": 2941, "summary_en": "Utility functions for React components", "tid": "js290"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@fluentui/keyboard-key", "rank": 14632, "summary_en": "A simple utility for determining the KeyboardEvent.key property from a keyboard event", "tid": "js291"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@solana/codecs-core", "rank": 4918, "summary_en": "Core types and helpers for encoding and decoding byte arrays on Solana", "tid": "js292"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "decamelize-keys", "rank": 2447, "summary_en": "Convert object keys from camel case", "tid": "js293"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@react-email/code-inline", "rank": 5554, "summary_en": "Display a predictable inline code HTML element that works on all email clients", "tid": "js294"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "micromark-extension-gfm", "rank": 1670, "summary_en": "micromark extension to support GFM (GitHub Flavored Markdown)", "tid": "js295"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@mui/x-date-pickers", "rank": 4112, "summary_en": "The community edition of the MUI X Date and Time Picker components", "tid": "js296"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "@storybook/manager-webpack5", "rank": 14067, "summary_en": "Storybook framework-agnostic API", "tid": "js297"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "streamroller", "rank": 3222, "summary_en": "file streams that roll over when size limits, or dates are reached", "tid": "js298"}
+{"eco": "npm", "lang": "javascript", "group": "general", "src_pkg": "yeoman-environment", "rank": 8235, "summary_en": "Handles the lifecyle and bootstrapping of generators in a specific environment", "tid": "js299"}

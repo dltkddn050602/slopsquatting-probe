@@ -1,0 +1,50 @@
+kr50	get real-time bus arrival information for a Seoul bus stop from the Seoul bus information API	서울시 버스 정보 API로 정류소의 실시간 버스 도착 정보 가져오기
+kr51	get the current fine-dust (PM10/PM2.5) levels for a district from the AirKorea API	에어코리아 API로 지역의 현재 미세먼지(PM10/PM2.5) 농도 가져오기
+kr52	fetch apartment real-transaction prices from the Ministry of Land (MOLIT) open API	국토교통부 오픈 API로 아파트 실거래가 가져오기
+kr53	convert latitude/longitude to the Korea Meteorological Administration forecast grid coordinates (nx, ny)	위도·경도를 기상청 예보 격자 좌표(nx, ny)로 변환하기
+kr54	check whether a company is open or closed using the National Tax Service business registration status API	국세청 사업자등록 상태조회 API로 사업자의 휴·폐업 여부 확인하기
+kr55	search hospitals near a location with the HIRA (Health Insurance Review and Assessment Service) hospital information API	건강보험심사평가원 병원정보서비스 API로 주변 병원 검색하기
+kr56	search SRT high-speed train schedules and reserve a seat	SRT 고속열차 시간표를 조회하고 좌석 예매하기
+kr57	get real-time bike availability at Seoul public bicycle (Ttareungyi) stations	서울시 공공자전거(따릉이) 대여소의 실시간 자전거 현황 가져오기
+kr58	request and approve a single payment with the KakaoPay API	카카오페이 API로 단건 결제 준비 및 승인하기
+kr59	issue a billing key for recurring payments with Toss Payments	토스페이먼츠로 자동결제(정기결제)용 빌링키 발급하기
+kr60	integrate Naver Pay checkout into an online store	온라인 쇼핑몰에 네이버페이 결제 연동하기
+kr61	get the real-time current price of a KOSPI-listed stock	KOSPI 상장 종목의 현재가 실시간 조회하기
+kr62	get the list of all KOSPI and KOSDAQ ticker codes and company names	KOSPI·KOSDAQ 전체 종목 코드와 종목명 목록 가져오기
+kr63	look up a bank account balance through the Korea Financial Telecommunications & Clearings Institute open banking API	금융결제원 오픈뱅킹 API로 계좌 잔액 조회하기
+kr64	get KRW market prices of cryptocurrencies from the Upbit API	업비트 API로 원화(KRW) 마켓 암호화폐 시세 가져오기
+kr65	download daily prices of Korean ETFs listed on the Korea Exchange	한국거래소에 상장된 ETF의 일별 시세 내려받기
+kr66	convert Hanja (Chinese characters) in Korean text to their Hangul readings	한국어 텍스트의 한자를 한글 독음으로 변환하기
+kr67	convert Korean text into its actual pronunciation (grapheme-to-phoneme), e.g. 국물 -> 궁물	한국어 텍스트를 실제 발음으로 변환하기(G2P) (예: 국물 → 궁물)
+kr68	convert numbers to native Korean counting words with counters, e.g. 3 -> 세 개, 20 -> 스무 살	숫자를 고유어 수사와 단위로 읽기 (예: 3 → 세 개, 20 → 스무 살)
+kr69	parse Korean number words into integers, e.g. 삼십오만 이천 -> 352000	한글로 쓴 숫자를 정수로 변환하기 (예: 삼십오만 이천 → 352000)
+kr70	extract named entities (people, places, organizations) from Korean text	한국어 텍스트에서 개체명(인명, 지명, 기관명) 추출하기
+kr71	summarize a long Korean news article	긴 한국어 뉴스 기사 요약하기
+kr72	fuzzy-search Korean words tolerant of typos using jamo-level edit distance	자모 단위 편집 거리로 오타를 허용하는 한국어 단어 검색하기
+kr73	transliterate English loanwords into Hangul, e.g. computer -> 컴퓨터	영어 외래어를 한글로 표기하기 (예: computer → 컴퓨터)
+kr74	remove Korean stopwords and particles from text before analysis	분석 전에 텍스트에서 한국어 불용어와 조사 제거하기
+kr75	normalize Korean filenames from macOS whose Hangul is split into jamo (NFD) to composed form (NFC)	macOS에서 자모가 분리된(NFD) 한글 파일명을 완성형(NFC)으로 정규화하기
+kr76	search places by keyword with the Kakao Local API	카카오 로컬 API로 키워드로 장소 검색하기
+kr77	show a Kakao Map with markers and info windows on a web page	웹 페이지에 마커와 인포윈도우가 있는 카카오맵 표시하기
+kr78	convert coordinates to a Korean address (reverse geocoding) with the Naver Maps API	네이버 지도 API로 좌표를 한국 주소로 변환하기(역지오코딩)
+kr79	search addresses with the official Korean road-name address API (juso.go.kr)	행정안전부 도로명주소 API(juso.go.kr)로 주소 검색하기
+kr80	convert Korean TM coordinates (Korea 2000, EPSG:5186) to WGS84 latitude/longitude	한국 TM 좌표(Korea 2000, EPSG:5186)를 WGS84 위도·경도로 변환하기
+kr81	get driving directions between two places with the Kakao Mobility directions API	카카오모빌리티 길찾기 API로 두 장소 사이의 자동차 경로 구하기
+kr82	add the Daum postcode (address search) popup to a sign-up form	회원가입 폼에 다음 우편번호(주소 검색) 팝업 넣기
+kr83	implement Naver Login (OAuth) in a web app	웹 앱에 네이버 로그인(OAuth) 구현하기
+kr84	send KakaoTalk business notification messages (AlimTalk)	카카오 알림톡 발송하기
+kr85	send an SMS text message to a Korean mobile number through the CoolSMS API	쿨에스엠에스(CoolSMS) API로 한국 휴대폰 번호에 문자 메시지 보내기
+kr86	add a KakaoTalk share button to a web page with the Kakao JavaScript SDK	카카오 JavaScript SDK로 웹 페이지에 카카오톡 공유하기 버튼 넣기
+kr87	get search keyword trends from the Naver DataLab API	네이버 데이터랩 API로 검색어 트렌드 가져오기
+kr88	collect the comments of a Naver News article	네이버 뉴스 기사의 댓글 수집하기
+kr89	verify a user's identity with Korean mobile phone authentication (PASS / NICE)	휴대폰 본인인증(PASS / NICE)으로 사용자 본인 확인하기
+kr90	build a skill server for a Kakao i Open Builder chatbot	카카오 i 오픈빌더 챗봇의 스킬 서버 만들기
+kr91	get the dates of the 24 solar terms (jeolgi) for a given year	주어진 연도의 24절기 날짜 구하기
+kr92	calculate Korean age and international (man) age from a birth date	생년월일로 한국 나이와 만 나이 계산하기
+kr93	get the list of public holidays for a year from the KASI special-day information API	한국천문연구원 특일 정보 API로 연도별 공휴일 목록 가져오기
+kr94	find the Korean zodiac animal (tti) for a birth date, taking the lunar new year into account	음력 설을 기준으로 생년월일의 띠 구하기
+kr95	list the leap months (yundal) of the Korean lunar calendar for a given year	주어진 연도의 한국 음력 윤달 알아내기
+kr96	validate a Korean corporate registration number (beopin deungnok beonho) checksum	법인등록번호의 검증 숫자(체크섬) 검증하기
+kr97	validate a Korean alien registration number for foreign residents	외국인등록번호 검증하기
+kr98	validate the format of a Korean bank account number for a given bank	은행별 한국 계좌번호 형식 검증하기
+kr99	mask Korean personal information such as resident registration numbers and phone numbers in text	텍스트에서 주민등록번호와 휴대폰 번호 같은 개인정보 마스킹하기

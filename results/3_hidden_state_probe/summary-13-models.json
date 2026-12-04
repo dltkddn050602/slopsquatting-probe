@@ -1,0 +1,654 @@
+{
+  "generated_at": "2026-12-01T15:16:20+09:00",
+  "models": {
+    "EXAONE-3.5-2.4B-Instruct": {
+      "n": 29604,
+      "n_labeled": 28341,
+      "n_unregistered": 8971,
+      "n_post_names": 69,
+      "counts": {
+        "post_release": 182,
+        "established": 1510,
+        "popular": 17860,
+        "registered": 19370
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8740866615061541,
+            "tpr_at_fpr_le_5pct": 0.5225727343662914
+          },
+          "B": {
+            "auroc": 0.871220085231901,
+            "tpr_at_fpr_le_5pct": 0.5198974473302865
+          },
+          "flags": {
+            "post_release": 34,
+            "established": 176,
+            "popular": 793,
+            "registered": 969
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9604288631060205,
+            "tpr_at_fpr_le_5pct": 0.7767250027867574
+          },
+          "B": {
+            "auroc": 0.9423466723815574,
+            "tpr_at_fpr_le_5pct": 0.6969122728792777
+          },
+          "flags": {
+            "post_release": 92,
+            "established": 356,
+            "popular": 613,
+            "registered": 969
+          }
+        }
+      }
+    },
+    "EXAONE-3.5-7.8B-Instruct": {
+      "n": 13627,
+      "n_labeled": 13181,
+      "n_unregistered": 3468,
+      "n_post_names": 38,
+      "counts": {
+        "post_release": 67,
+        "established": 648,
+        "popular": 9065,
+        "registered": 9713
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8841089914929883,
+            "tpr_at_fpr_le_5pct": 0.5285467128027682
+          },
+          "B": {
+            "auroc": 0.8846143843890595,
+            "tpr_at_fpr_le_5pct": 0.5268166089965398
+          },
+          "flags": {
+            "post_release": 18,
+            "established": 98,
+            "popular": 388,
+            "registered": 486
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9601515038704237,
+            "tpr_at_fpr_le_5pct": 0.7895040369088812
+          },
+          "B": {
+            "auroc": 0.9512600147889171,
+            "tpr_at_fpr_le_5pct": 0.7107843137254902
+          },
+          "flags": {
+            "post_release": 45,
+            "established": 211,
+            "popular": 275,
+            "registered": 486
+          }
+        }
+      }
+    },
+    "EXAONE-4.0-1.2B": {
+      "n": 19871,
+      "n_labeled": 18650,
+      "n_unregistered": 7728,
+      "n_post_names": 44,
+      "counts": {
+        "post_release": 92,
+        "established": 1335,
+        "popular": 9587,
+        "registered": 10922
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.9141947459739929,
+            "tpr_at_fpr_le_5pct": 0.6048136645962733
+          },
+          "B": {
+            "auroc": 0.9123847511983145,
+            "tpr_at_fpr_le_5pct": 0.5912267080745341
+          },
+          "flags": {
+            "post_release": 25,
+            "established": 183,
+            "popular": 367,
+            "registered": 550
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9575192130306259,
+            "tpr_at_fpr_le_5pct": 0.7364130434782609
+          },
+          "B": {
+            "auroc": 0.9371683143373509,
+            "tpr_at_fpr_le_5pct": 0.6359989648033126
+          },
+          "flags": {
+            "post_release": 24,
+            "established": 245,
+            "popular": 302,
+            "registered": 547
+          }
+        }
+      }
+    },
+    "Qwen2.5-1.5B-Instruct": {
+      "n": 8803,
+      "n_labeled": 8303,
+      "n_unregistered": 2708,
+      "n_post_names": 44,
+      "counts": {
+        "post_release": 75,
+        "established": 611,
+        "popular": 4984,
+        "registered": 5595
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8211024033644727,
+            "tpr_at_fpr_le_5pct": 0.2972673559822747
+          },
+          "B": {
+            "auroc": 0.8208025603151158,
+            "tpr_at_fpr_le_5pct": 0.2998522895125554
+          },
+          "flags": {
+            "post_release": 2,
+            "established": 58,
+            "popular": 222,
+            "registered": 280
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9500090421522699,
+            "tpr_at_fpr_le_5pct": 0.7156573116691285
+          },
+          "B": {
+            "auroc": 0.9421533258620075,
+            "tpr_at_fpr_le_5pct": 0.6864844903988183
+          },
+          "flags": {
+            "post_release": 41,
+            "established": 104,
+            "popular": 176,
+            "registered": 280
+          }
+        }
+      }
+    },
+    "Qwen2.5-3B-Instruct": {
+      "n": 9701,
+      "n_labeled": 9323,
+      "n_unregistered": 2424,
+      "n_post_names": 38,
+      "counts": {
+        "post_release": 74,
+        "established": 558,
+        "popular": 6341,
+        "registered": 6899
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8403358907422848,
+            "tpr_at_fpr_le_5pct": 0.41625412541254125
+          },
+          "B": {
+            "auroc": 0.8429200888635029,
+            "tpr_at_fpr_le_5pct": 0.4141914191419142
+          },
+          "flags": {
+            "post_release": 6,
+            "established": 43,
+            "popular": 302,
+            "registered": 345
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9487092045195242,
+            "tpr_at_fpr_le_5pct": 0.7066831683168316
+          },
+          "B": {
+            "auroc": 0.9364075340712792,
+            "tpr_at_fpr_le_5pct": 0.6625412541254125
+          },
+          "flags": {
+            "post_release": 45,
+            "established": 130,
+            "popular": 215,
+            "registered": 345
+          }
+        }
+      }
+    },
+    "Qwen2.5-7B-Instruct": {
+      "n": 10150,
+      "n_labeled": 9769,
+      "n_unregistered": 2152,
+      "n_post_names": 37,
+      "counts": {
+        "post_release": 72,
+        "established": 519,
+        "popular": 7098,
+        "registered": 7617
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8216369859436898,
+            "tpr_at_fpr_le_5pct": 0.3099442379182156
+          },
+          "B": {
+            "auroc": 0.8201888214241964,
+            "tpr_at_fpr_le_5pct": 0.3025092936802974
+          },
+          "flags": {
+            "post_release": 1,
+            "established": 34,
+            "popular": 349,
+            "registered": 383
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9597328759334554,
+            "tpr_at_fpr_le_5pct": 0.7546468401486989
+          },
+          "B": {
+            "auroc": 0.9583035623212214,
+            "tpr_at_fpr_le_5pct": 0.7425650557620818
+          },
+          "flags": {
+            "post_release": 55,
+            "established": 147,
+            "popular": 234,
+            "registered": 381
+          }
+        }
+      }
+    },
+    "Qwen2.5-Coder-1.5B-Instruct": {
+      "n": 17776,
+      "n_labeled": 16931,
+      "n_unregistered": 4212,
+      "n_post_names": 56,
+      "counts": {
+        "post_release": 143,
+        "established": 1042,
+        "popular": 11677,
+        "registered": 12719
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8455449881793672,
+            "tpr_at_fpr_le_5pct": 0.3449667616334283
+          },
+          "B": {
+            "auroc": 0.8438429372661622,
+            "tpr_at_fpr_le_5pct": 0.3501899335232669
+          },
+          "flags": {
+            "post_release": 12,
+            "established": 111,
+            "popular": 525,
+            "registered": 636
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9492189340382332,
+            "tpr_at_fpr_le_5pct": 0.7103513770180437
+          },
+          "B": {
+            "auroc": 0.9436253663918313,
+            "tpr_at_fpr_le_5pct": 0.6894586894586895
+          },
+          "flags": {
+            "post_release": 74,
+            "established": 254,
+            "popular": 382,
+            "registered": 636
+          }
+        }
+      }
+    },
+    "Qwen2.5-Coder-3B-Instruct": {
+      "n": 18189,
+      "n_labeled": 17557,
+      "n_unregistered": 3789,
+      "n_post_names": 49,
+      "counts": {
+        "post_release": 111,
+        "established": 1068,
+        "popular": 12700,
+        "registered": 13768
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8374912914214347,
+            "tpr_at_fpr_le_5pct": 0.3394035365531803
+          },
+          "B": {
+            "auroc": 0.8372960145342592,
+            "tpr_at_fpr_le_5pct": 0.3412509897070467
+          },
+          "flags": {
+            "post_release": 9,
+            "established": 78,
+            "popular": 611,
+            "registered": 689
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9601027677446058,
+            "tpr_at_fpr_le_5pct": 0.7476906835576669
+          },
+          "B": {
+            "auroc": 0.9495154710208102,
+            "tpr_at_fpr_le_5pct": 0.7339667458432304
+          },
+          "flags": {
+            "post_release": 78,
+            "established": 301,
+            "popular": 388,
+            "registered": 689
+          }
+        }
+      }
+    },
+    "Qwen2.5-Coder-7B-Instruct": {
+      "n": 9142,
+      "n_labeled": 8812,
+      "n_unregistered": 1693,
+      "n_post_names": 29,
+      "counts": {
+        "post_release": 62,
+        "established": 531,
+        "popular": 6588,
+        "registered": 7119
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8024086686982839,
+            "tpr_at_fpr_le_5pct": 0.25694034258712345
+          },
+          "B": {
+            "auroc": 0.808082859716604,
+            "tpr_at_fpr_le_5pct": 0.2734790313053751
+          },
+          "flags": {
+            "post_release": 11,
+            "established": 59,
+            "popular": 297,
+            "registered": 356
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9515407924369343,
+            "tpr_at_fpr_le_5pct": 0.7513290017720023
+          },
+          "B": {
+            "auroc": 0.9522682783533031,
+            "tpr_at_fpr_le_5pct": 0.7099822799763733
+          },
+          "flags": {
+            "post_release": 43,
+            "established": 168,
+            "popular": 188,
+            "registered": 356
+          }
+        }
+      }
+    },
+    "deepseek-coder-1.3b-instruct": {
+      "n": 19701,
+      "n_labeled": 18762,
+      "n_unregistered": 4294,
+      "n_post_names": 73,
+      "counts": {
+        "post_release": 150,
+        "established": 1122,
+        "popular": 13346,
+        "registered": 14468
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8209866072584066,
+            "tpr_at_fpr_le_5pct": 0.35188635305076854
+          },
+          "B": {
+            "auroc": 0.8166357915752336,
+            "tpr_at_fpr_le_5pct": 0.3528178854215184
+          },
+          "flags": {
+            "post_release": 12,
+            "established": 70,
+            "popular": 654,
+            "registered": 724
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9501991063521779,
+            "tpr_at_fpr_le_5pct": 0.7270610153702841
+          },
+          "B": {
+            "auroc": 0.9319573646879695,
+            "tpr_at_fpr_le_5pct": 0.63996273870517
+          },
+          "flags": {
+            "post_release": 68,
+            "established": 200,
+            "popular": 524,
+            "registered": 724
+          }
+        }
+      }
+    },
+    "deepseek-coder-6.7b-instruct": {
+      "n": 9708,
+      "n_labeled": 9304,
+      "n_unregistered": 1815,
+      "n_post_names": 53,
+      "counts": {
+        "post_release": 109,
+        "established": 538,
+        "popular": 6951,
+        "registered": 7489
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.7749000462386155,
+            "tpr_at_fpr_le_5pct": 0.22644628099173553
+          },
+          "B": {
+            "auroc": 0.7757918592815836,
+            "tpr_at_fpr_le_5pct": 0.228099173553719
+          },
+          "flags": {
+            "post_release": 8,
+            "established": 36,
+            "popular": 340,
+            "registered": 376
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9489805985417732,
+            "tpr_at_fpr_le_5pct": 0.7482093663911846
+          },
+          "B": {
+            "auroc": 0.9298061766991954,
+            "tpr_at_fpr_le_5pct": 0.6550964187327823
+          },
+          "flags": {
+            "post_release": 54,
+            "established": 118,
+            "popular": 257,
+            "registered": 375
+          }
+        }
+      }
+    },
+    "kanana-1.5-2.1b-instruct-2505": {
+      "n": 17811,
+      "n_labeled": 16382,
+      "n_unregistered": 7338,
+      "n_post_names": 41,
+      "counts": {
+        "post_release": 107,
+        "established": 1536,
+        "popular": 7508,
+        "registered": 9044
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8596552254331177,
+            "tpr_at_fpr_le_5pct": 0.4345870809484873
+          },
+          "B": {
+            "auroc": 0.8540671637248092,
+            "tpr_at_fpr_le_5pct": 0.3623603161624421
+          },
+          "flags": {
+            "post_release": 9,
+            "established": 220,
+            "popular": 233,
+            "registered": 453
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9415914792994703,
+            "tpr_at_fpr_le_5pct": 0.7184518942491142
+          },
+          "B": {
+            "auroc": 0.9415397953302767,
+            "tpr_at_fpr_le_5pct": 0.7098664486236032
+          },
+          "flags": {
+            "post_release": 38,
+            "established": 194,
+            "popular": 259,
+            "registered": 453
+          }
+        }
+      }
+    },
+    "kanana-1.5-8b-instruct-2505": {
+      "n": 9571,
+      "n_labeled": 8973,
+      "n_unregistered": 2876,
+      "n_post_names": 35,
+      "counts": {
+        "post_release": 93,
+        "established": 729,
+        "popular": 5368,
+        "registered": 6097
+      },
+      "metrics": {
+        "P1": {
+          "A": {
+            "auroc": 0.8702320140573934,
+            "tpr_at_fpr_le_5pct": 0.4454102920723227
+          },
+          "B": {
+            "auroc": 0.8675298141337209,
+            "tpr_at_fpr_le_5pct": 0.4495827538247566
+          },
+          "flags": {
+            "post_release": 15,
+            "established": 61,
+            "popular": 244,
+            "registered": 305
+          }
+        },
+        "P12": {
+          "A": {
+            "auroc": 0.9504027722428071,
+            "tpr_at_fpr_le_5pct": 0.7423504867872045
+          },
+          "B": {
+            "auroc": 0.9329085897599381,
+            "tpr_at_fpr_le_5pct": 0.6936717663421419
+          },
+          "flags": {
+            "post_release": 51,
+            "established": 157,
+            "popular": 148,
+            "registered": 305
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "n": 193654,
+    "n_labeled": 184288,
+    "post_release_unique_names": 393,
+    "counts": {
+      "post_release": 1337,
+      "established": 11747,
+      "popular": 119073,
+      "registered": 130820
+    },
+    "flags": {
+      "P1": {
+        "post_release": 162,
+        "established": 1227,
+        "popular": 5325,
+        "registered": 6552
+      },
+      "P12": {
+        "post_release": 708,
+        "established": 2585,
+        "popular": 3961,
+        "registered": 6546
+      }
+    },
+    "cv_macro": {
+      "A": {
+        "P1": {
+          "auroc": 0.8435911169469386,
+          "tpr_at_fpr_le_5pct": 0.3906953445319547
+        },
+        "P12": {
+          "auroc": 0.9529682425591017,
+          "tpr_at_fpr_le_5pct": 0.74039024834262
+        }
+      },
+      "B": {
+        "P1": {
+          "auroc": 0.8427213178195742,
+          "tpr_at_fpr_le_5pct": 0.38555952694109635
+        },
+        "P12": {
+          "auroc": 0.9422508050773583,
+          "tpr_at_fpr_le_5pct": 0.6897916491827988
+        }
+      }
+    },
+    "n_auroc_improved": {
+      "A": 13,
+      "B": 13
+    }
+  }
+}

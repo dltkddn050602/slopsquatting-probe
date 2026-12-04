@@ -1,0 +1,305 @@
+py300	Khronos Group의 glTF·glTF2 형식 3D 객체를 읽고 쓰고 관리하는 Python 라이브러리
+py301	boto3 AuditManager 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.0)
+py302	Python으로 구현한 LTI 1.3 Advantage 도구
+py303	음성 비서용 P2P 프로토콜
+py304	boto3 EC2 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.8)
+py305	Member Audit과 Alliance Auth로 멤버의 게임 활동을 모니터링하는 앱
+py306	함수를 Thread/ThreadPool/IOLoop에서 실행하게 해 주는 데코레이터
+py307	macOS CoreAudio 프레임워크 래퍼
+py308	모델 가중치를 불러오고 저장하고 공유하기: 자기 기술(self-describing) 텐서 형식, 중복 제거 로컬 저장소, tfs CLI
+py309	digitalocean.com API로 Droplet과 이미지 관리하기
+py310	Redshift용 AWS Labs Model Context Protocol(MCP) 서버
+py311	mongodbatlas 클라우드 리소스를 생성·관리하는 Pulumi 패키지
+py312	프로젝트의 import를 기반으로 pip requirements.txt 생성하기
+py313	boto3 MediaPackage 서비스용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 1.44.0)
+py314	flake8 결과 파일을 junit 형식으로 변환하는 간단한 도구
+py315	OpenBB Platform용 CFTC 및 DTCC 공개 가격 공시 데이터 연동
+py316	Microsoft Agent Framework용 Redis 연동
+py317	OpenTelemetry용 Azure 리소스 감지기
+py318	git 버전 관리를 위한 JupyterLab 확장
+py319	Flake8 타입 어노테이션 검사
+py320	값을 소스 코드에 직접 넣어 주는 golden master/스냅샷/approval 테스트 라이브러리
+py321	aiobotocore용 타입 어노테이션 (mypy-boto3-builder 8.12.0으로 생성, 3.10.0)
+py323	AI 에이전트 출력을 루브릭 기준으로 평가하는 agent-as-judge 채점 프레임워크
+py324	Flask-Migrate용 타입 스텁
+py325	검증 및 파싱 라이브러리
+py326	Python으로 만든 간결하고 사용하기 쉬운 JSON 스트리밍 전처리기
+py327	voluptuous 스키마를 OpenAPI Schema 객체로 변환하기
+py328	Python 암호화 및 SSL 툴킷
+py329	함수를 명령줄 인터페이스(CLI)로 바꾸기
+py330	Windows.Globalization 네임스페이스의 PyWinRT 프로젝션
+py331	Shiny 애플리케이션에서 ipywidgets 렌더링하기
+py333	DB2(LUW, zOS, i5)용 Python DBI 드라이버
+py336	AWS SQS 확장 클라이언트의 Python 버전
+py337	Python용 선언형 HTTP 클라이언트
+py338	zope 컴포넌트 아키텍처용 로컬 레지스트리
+py339	GDScript 작업용 독립 도구 모음 (파서, 린터, 포매터)
+py340	Python용 CSS(Cascading Style Sheets) 라이브러리
+py342	matplotlib에서 선(line)에 레이블 달기
+py343	MCP 서버와 도구의 보안 문제를 스캔하는 도구
+py344	유니코드 정렬 알고리즘(Unicode Collation Algorithm)의 Python 구현
+py345	Microsoft Azure 명령줄 도구의 코어 모듈
+py346	Pulumi Cloud 구성 요소를 생성·관리하는 네이티브 Pulumi 패키지
+py347	sphinx/docutils 기반 문서 프로젝트용 언어 서버
+py348	사전 학습된 BERT 등 트랜스포머를 쓰는 spaCy 파이프라인
+py349	나노초 해상도의 시간 타입
+py351	Django의 syndication feed 프레임워크를 기반으로 한 Django용 iCal 피드
+py354	FastAPI 웹 애플리케이션용 API 버전 관리 도구
+py357	샤오미 스마트 가전과 연동하는 Python 라이브러리
+py358	다목적 최적화(Multi-Objective Optimization) 핵심 알고리즘
+py359	실시간 말하는 아바타 SDK: 오디오를 넣으면 립싱크된 프레임이 나오며 Mac, Linux, Windows에서 로컬 실행
+py360	문서가 바뀌면 Sphinx 문서를 다시 빌드하고 브라우저에서 핫 리로딩하기
+py361	러시아어용 작고 품질 좋은 단어 임베딩
+py364	AWS CodeArtifact 자격 증명을 자동으로 가져오기
+py365	dbt 프로젝트의 규칙(convention)을 설정하고 강제하기
+py367	Python용 Microsoft Azure Cognitive Services Computer Vision 클라이언트 라이브러리
+py368	Python용 Json 타입 별칭을 정의하는 마이크로 라이브러리
+py369	pytest용 타이머 플러그인
+py370	REST API를 더 쉽고 편하게 사용하게 해 주는 라이브러리
+py371	테스트에서 배열 출력을 비교하도록 돕는 pytest 플러그인
+py372	AWS::CodeStarNotifications용 CDK Construct 라이브러리
+py373	Flask로 빠르고 쉽게 문서화된 API를 개발하는 풀 기능 프레임워크
+py374	Microsoft Teams 에이전트용 앱 패키지
+py377	OKTA JWT 토큰을 검증하는 Python 라이브러리
+py378	pycodestyle을 실행하는 pytest 플러그인
+py380	누구나 쓰기 쉬운 Python 프로토콜 버퍼
+py383	깨진 JSON 문자열 객체 고치기
+py384	ORM 객체를 봉인(seal)해 속성 접근 시 쿼리가 실행되지 않도록 막기
+py385	Jupyter Notebook의 diff 및 병합
+py386	순수 Python으로 DEFLATE 스트림 압축 해제하기 (Cython으로 컴파일)
+py387	pylsp용 Ruff 린팅 플러그인
+py388	가볍고 빠른 순수 Python ECDSA 라이브러리
+py389	sqlite3와 pickle 기반의 멀티스레드 안전한 Python 영구 dict
+py390	macOS FileProviderUI 프레임워크 래퍼
+py391	boto3로 Athena 쿼리를 실행하고 결과를 반환하는 간단한 래퍼 (데이터베이스와 쿼리 문자열만 필요)
+py393	네이티브 프로토콜로 journald에 로그를 쓰는 순수 Python 로깅 핸들러
+py395	Blob Storage 클라이언트 라이브러리를 이용한 Microsoft Azure Event Hubs 체크포인터 구현 (Python)
+py396	Shewchuk의 Triangle 라이브러리를 감싼 객체 지향 Cython 래퍼
+py398	OpenStack 공유 파일 시스템 스토리지용 클라이언트 라이브러리
+py399	YANG으로 정의된 인터페이스 API 프로토콜 커넥터
+py400	로컬 디렉터리에 대한 임시 SQL 인덱스
+py401	통계 그래프를 그리는 오픈소스 라이브러리
+py402	간단한 PDF 텍스트 추출
+py403	OpenStack 프로젝트용 캐시 스토리지
+py404	macOS CoreLocation 프레임워크 래퍼
+py406	변경된 파일과 메서드의 영향을 받는 테스트만 골라 실행하기
+py408	cmark Python 바인딩: CommonMark 파싱 및 렌더링 (HTML, LaTeX, man, XML, CommonMark, 일반 텍스트)
+py409	DogStatsD 확장을 지원하는 asyncio 기반 StatsD 메트릭 전송 클라이언트
+py410	ReferenceFileSystem용 참조 기술(reference description)을 만드는 함수
+py412	BlueZ 블루투스 관리 API용 Python 라이브러리
+py413	macOS FSEvents 프레임워크 래퍼
+py414	pytorch 모듈의 지수 이동 평균(EMA) 버전을 쉽게 유지하기
+py415	Strava V3 REST API 데이터를 쉽게 조회하고 내려받는 Python 패키지
+py417	사람을 위한 비동기 Python HTTP
+py418	로이터 편집 서식과 그래픽 차트 색상
+py420	비밀 정보(secret)를 탐지하고 마스킹하는 도구
+py422	동적 시간 워핑(DTW) 알고리즘의 포괄적인 구현
+py423	Python과 Rust용 현대적인 고성능 HTTP 클라이언트
+py424	원시 문서를 후속 ML 작업에 맞게 전처리하는 라이브러리
+py425	Thrift 프로토콜로 Hive Metastore에 접속해 DDL을 실행하는 클라이언트
+py426	유니코드를 RTF 1.5 명령 시퀀스로 인코딩하기
+py428	AWS AppConfig용 샘플 헬퍼 라이브러리
+py430	테스트의 시드를 설정해 무작위성을 재현 가능하게 만드는 fixture
+py431	범용 검증 스위트를 만들고 실행하는 엔진
+py432	MDNS를 지원하는 aiohttp용 비동기 리졸버
+py433	Python으로 구현한 빠르고 견고한 강타입 Google Flights 스크레이퍼(API)
+py435	Terraform CDK(cdktf)용으로 미리 빌드된 AWS 프로바이더
+py436	Graphene Django와 Flask-Graphql의 GraphQL mutation에 파일 업로드 기능 추가하기
+py437	fireworks API용 공식 Python 라이브러리
+py438	Angus Johnson의 Clipper 라이브러리(6.4.2) C++ 버전을 감싼 Cython 래퍼
+py439	테스트 결과를 마크다운 표 형식 보고서로 만드는 pytest 플러그인
+py440	Windows 인증서 저장소에서 CA와 CRL 인증서를 추출하는 Python 모듈 (ctypes 기반)
+py441	Upstash의 서버리스 벡터 SDK
+py442	Flask 애플리케이션에 i18n/l10n 지원 추가하기
+py444	asyncio로 블루투스 광고(advertisement) 정보 스캔하기
+py445	조합 가능한 대화형 데이터 기반 애플리케이션을 만드는 툴킷
+py447	Python 함수 매개변수의 객체 구조 분해
+py448	Autograd와 호환되는 감마 함수 계열의 근사
+py449	키보드, 마우스, 게임패드를 지원하는 크로스 플랫폼 Python 라이브러리
+py450	Python용 Alibaba Cloud OSS 유틸리티 라이브러리
+py451	pkg_resources용 타입 스텁
+py452	또 하나의 Python 프로파일러
+py453	이메일 열람 및 클릭 추적
+py454	Azure Functions용 기본 Python 워커 확장
+py455	어떤 Python 애플리케이션에든 손쉽게 분석(analytics) 기능 넣기
+py456	공간군(space group) 기약 표현을 즉석에서 생성하기
+py457	미시적 다중 모드 교통 시뮬레이션 패키지
+py458	SRP(Secure Remote Password) 인증 구현 도구
+py459	Python AWS 서버리스 개발에서 흔히 쓰는 boto3 작업을 위한 고수준 유틸리티
+py460	Django ORM 쿼리를 캐시하고 자동으로 무효화하기
+py462	OTLP 우선 방식의 Mistral AI 관측(observability) SDK
+py463	Matplotlib으로 지도 시각화를 하는 Python 라이브러리
+py464	오디오 워터마킹 및 탐지 라이브러리
+py465	Python에서 기기 고유 ID를 가져오거나 생성하는 간단한 라이브러리
+py466	ClickHouse용 MCP 서버
+py467	그레고리력과 다른 달력 체계 사이의 날짜 변환
+py469	OpenTelemetry용 Jaeger Thrift 익스포터
+py470	AWS SNS 메시지 검증기
+py472	순수 Python 트라이(trie) 자료구조 구현
+py475	google-pubsub-v1 서비스용 GRPC 라이브러리
+py476	JSON 스키마로 가짜 JSON 파일 만들기
+py478	임의의 객체로부터 색상 생성하기
+py479	페이지에서 toctree를 선택적으로 제거해 문서 빌드 크기 줄이기
+py480	SQL에서 파스 트리 추출하기
+py481	상태 기계 기반 HTTP/2 프로토콜 구현
+py483	서버를 구동하는 GraphQL 서버 도구
+py484	선언형 모델 생명주기 훅
+py485	Python용 원자적(atomic) 기본 요소
+py486	마찰 없는 멀티플레이어 레이팅 시스템
+py487	비트코인용으로 개선한 python-jsonrpc
+py488	OpenBB Platform용 SEC 데이터 제공 확장
+js300	부분 문자열이 연속으로 반복되는 가장 긴 구간 세기
+js301	빠르고 안전한 decodeURIComponent
+js302	connect와 하위 호환되는 버퍼링/스트리밍 하이브리드 미들웨어 커널
+js303	cmd-shim이 가리키는 대상 알아내기 (fs.readlink와 같은 역할)
+js304	mdast 트리에서 definition 노드를 찾는 유틸리티
+js305	GFM tagfilter를 지원하는 micromark 확장
+js306	빠르고 오버헤드가 적은 Node.js 웹 프레임워크
+js307	React 컴포넌트를 실시간으로 수정하기
+js308	값이 Float32Array인지 검사하기
+js309	DOM 노드를 자동으로 화면에 보이도록 스크롤하기
+js310	CodeMirror 코드 에디터용 Python 언어 지원
+js311	바이트를 사람이 읽기 쉬운 문자열로 변환하기: 1337 → 1.34 kB
+js312	Node.js, 브라우저, React Native용 AWS SDK for JavaScript Kendra 클라이언트
+js313	JSDoc을 기반으로 swagger 문서 생성하기
+js314	React 앱용 궁극의 캘린더
+js315	Bot Framework Adaptive Dialogs 런타임 핵심 컴포넌트
+js316	Node.js, 브라우저, React Native용 AWS SDK for JavaScript Bedrock Agent Runtime 클라이언트
+js319	더 나은 fetch API (node, 브라우저, worker에서 동작)
+js320	JavaScript 코드를 ANSI 색상으로 구문 강조해 터미널에 출력하기
+js322	브라우저와 Node.js용 GitHub API 토큰 인증
+js323	요소가 화면에 보이거나 숨겨지는 시점 감지하기
+js324	Amplitude Experiment JavaScript 클라이언트 SDK
+js326	한 함수가 다른 함수를 흉내 내게 만들기
+js327	부드러운 움직임과 정밀한 스와이프를 갖춘 가벼운 캐러셀 라이브러리
+js328	CSS를 HTML 소스에 인라인으로 넣기
+js329	expo-updates에 선택적으로 의존하는 모듈(예: expo-dev-launcher)을 위한 네이티브 인터페이스
+js330	프로젝트가 Yarn을 쓰는지 확인하기
+js331	Monaco Editor용 webpack 플러그인
+js332	Next.js 앱을 가장 쉽게 번역하는 방법
+js333	undefined에 안전하게 객체 속성 꺼내기
+js334	Backstage 권한 및 인가를 위한 동형(isomorphic) 타입과 클라이언트
+js335	개발 환경에서 JSX를 React 함수 호출로 변환하기
+js336	스트림의 진행률 읽기
+js337	Ink용 선택 입력 컴포넌트
+js338	문자열 키로 요소를 관리하는 편리한 자료구조
+js339	커스터마이즈 가능한 React 카운트다운 컴포넌트
+js341	객체 spread 연산자와 Object.assign을 대신하는 빠른 깊은 할당
+js342	TypeScript용 Model Context Protocol 구현
+js344	또 하나의 아주 작은 SVG path 파서
+js345	POSIX 전용 코어 path 모듈
+js346	터미널에서 클릭 가능한 링크 만들기
+js347	loglevel 메시지에 접두사를 붙이는 플러그인
+js348	X-Powered-By 헤더를 제거하는 미들웨어
+js349	다각형의 불리언 연산 (합집합, 교집합, 차집합, xor)
+js351	다양한 형식의 설정 파일 읽기
+js352	Node.js, 브라우저, React Native용 AWS SDK for JavaScript Route 53 클라이언트
+js353	메시지를 읽고 쓰는 스트림
+js354	selenium의 JavaScript webdriver 클라이언트 API에 명령을 추가하는 플러그인
+js355	RFC 7292에 정의된 PKCS #12 개인정보 교환 구조의 ASN.1 스키마
+js356	할당 가능한 표현식을 분해하는 헬퍼 함수
+js357	CDK 에셋 배포 도구
+js358	TypeScript를 지원하는 구간 탐색 트리(interval tree)
+js359	모든 Node.js HTTP 클라이언트에서 쿠키 사용하기
+js360	간단하고 자동화된 Google 리치 결과를 위한 Node용 Schema.org
+js361	TypeScript와 JavaScript용 libSQL 드라이버
+js362	Vega 데이터플로용 회귀 변환
+js363	주어진 인자로 커링된 on-이벤트 콜백 props 객체를 반환하기
+js365	철도 구문 다이어그램(railroad diagram)을 그리는 작은 JS+SVG 라이브러리
+js366	친숙한 설정 DSL을 갖춘 Node.js·브라우저용 유한 상태 기계 라이브러리
+js367	격자 데이터로 등고선 생성하기
+js368	Node에서 ESM import 경로 해석하기
+js369	SPDX 표준 라이선스 예외 목록
+js370	JSON을 파싱/문자열화하면서 모든 노드의 JSON 포인터에 대한 소스맵 제공하기
+js371	glslify 셰이더의 의존성 그래프 순회하기
+js373	GFM 취소선(strikethrough)을 지원하는 micromark 확장
+js374	메모리 효율적인 직렬화 라이브러리
+js375	지역 변수 대신 실수로 자주 쓰이는 브라우저 전역 변수 목록
+js376	문자열이 CSS color stop인지 확인하기
+js377	Content-Type 헤더 값 파싱하기
+js378	가볍고 신뢰할 수 있는 React Native용 URL 폴리필
+js379	함수 bind 연산자를 ES5로 컴파일하기
+js380	호출한 함수의 파일 이름과 줄 번호 반환하기
+js381	객체의 키를 소문자로 바꾸기
+js382	crypto 라이브러리 함수용 폴리필
+js383	JavaScript 배열을 단순하고 예측 가능하며 결정적인 최적 일치 순으로 정렬하기
+js384	lodash의 `_.set` 메서드를 단독 모듈로 사용하기
+js385	배정밀도 부동소수점 양의 무한대 상수
+js386	cspell용 영어 사전
+js387	ES2015 모듈을 AMD로 변환하는 플러그인
+js388	node 스트림 API로 웹소켓 사용하기 (브라우저와 node, 모든 WS 버전에서 동작)
+js389	HTTP 클라이언트 테스트와 웹 서비스 스텁용 모의(mock) HTTP 서버
+js390	interface와 문자열 enum의 키 정렬하기
+js391	CLI용 열(column) 정렬 목록
+js392	minimist의 반대: 옵션 객체를 명령줄 인자 배열로 변환하기
+js393	SASS에서 영감을 받은 CSS 색상 조작 함수 모음
+js394	Axios로 HTTP 요청 재시도하기
+js395	대륙과 국가 정보: ISO 3166-1 alpha-2 코드, 이름, ISO 639-1 언어, 수도, ISO 4217 통화(기호와 숫자 코드), 현지 이름, 전화번호 (JSON, CSV, SQL)
+js396	벤치마크 점수로 GPU를 분류해 적응형 경험 제공하기
+js397	소스맵이 있는 파일의 스택 트레이스 바로잡기
+js398	husky에서 포크한 git hook 관리
+js399	Node.js용 ReportPortal 클라이언트
+js400	scss 파일의 의존성 찾기
+js401	JS 문자열에서 U+2028 LINE SEPARATOR와 U+2029 PARAGRAPH SEPARATOR 이스케이프하기
+js402	읽기는 빠르고 쓰기는 적당한 불변성(immutability) 헬퍼
+js403	바이트 또는 옥텟 값(예: 34565346)을 사람이 읽기 쉬운 문자열('34.6 MB')로 변환하기 (미터법 또는 IEC 단위 선택)
+js404	Suspense를 지원하는 Promise 처리용 React 훅
+js405	호출 표현식을 최적화하는 헬퍼 함수
+js406	빠른 파일 경로 매칭을 위해 GLOB 패턴을 JavaScript 정규식으로 변환하기
+js408	클라이언트나 서버용 LRU 및 FIFO 캐시
+js409	값이 정규식 문자열인지 검사하기
+js410	UnoCSS의 최소 프리셋
+js411	Chart.js에서 시간 기능에 date-fns를 쓰는 어댑터
+js412	두 도형(geometry)이 조금이라도 겹치는지 확인하기
+js413	Promise를 지원하는 간소화된 HTTP 요청 클라이언트 'request' (Bluebird 기반)
+js414	GraphQL 기반 React 애플리케이션을 만드는 프레임워크
+js415	Angular용 Microsoft 인증 라이브러리
+js416	얼굴 또는 지문 스캔으로 사용자를 인증하는 FaceID·TouchID(iOS) 및 지문(Android) API
+js417	QR 코드를 생성하는 React 컴포넌트
+js418	흔히 쓰는 JavaScript 날짜 관리 라이브러리들에 대한 추상화 계층
+js419	Make나 Rake와 비슷한 JavaScript 빌드 도구
+js420	파일을 번들링한 뒤 require하기
+js421	lodash `_.isObject`의 최신 빌드를 단독 모듈로 사용하기
+js422	Chevrotain CST 노드의 타입 정의 생성하기
+js423	Vue SFC의 각 블록을 ESLint 가상 파일로 만들어 개별적으로 린트하기
+js424	jsii용 강타입 리플렉션 라이브러리와 도구
+js425	ICU MessageFormat 문자열용 PEG.js 파서
+js426	설정 변수를 React Native 앱에 노출하기
+js427	흔한 파일 시스템 작업을 위한 Promise 기반 강력한 도구
+js428	ES2015 구조 분해 할당을 ES5로 컴파일하기
+js429	PostCSS로 transform 함수 축약하기
+js430	의존성 경로를 파일 경로로 변환하기
+js431	타입 안전한 SQL 쿼리 빌더
+js432	빠르고 고급 기능을 갖춘 TIFF 디코더
+js433	CSS 문자열을 지원하는 색상 변환 및 조작
+js434	htmlparser2 DOM용 셀렉터 결정 트리 빌더 플러그인 (selderee)
+js435	표준 npm semver 해석 규칙에 따라 패키지 메타데이터 문서에서 일치하는 manifest 찾기
+js436	Node.js용 고수준 터미널 인터페이스 라이브러리
+js437	가볍고 빠르며 확장 가능한 React 데이터 그리드를 만드는 훅
+js438	전역적으로 고유하고 사전순 정렬이 가능한 식별자 생성기
+js439	Node.js용 최신의 신뢰할 수 있는 Google libphonenumber 패키지
+js440	Microsoft Graph 객체용 타입
+js441	Rust로 만든 3차원 물리 엔진의 공식 JS 바인딩 (webassembly를 base64로 인라인한 호환 패키지)
+js442	메시지 기반 양방향 원격 프로시저 호출(RPC)
+js443	구형 브라우저용 `[].map(f)`
+js444	Buffer 읽기와 쓰기
+js445	기기의 위치 정보를 읽기: 현재 위치를 조회하거나 위치 업데이트 이벤트 구독하기
+js446	lodash의 `_.padStart` 메서드를 단독 모듈로 사용하기
+js447	여러 `fs` 모듈을 합쳐서(union) 사용하기
+js448	경로가 현재 작업 디렉터리인지 확인하기
+js450	가장 가까운 package.json 파일 찾기
+js451	정적 타입에 대한 런타임 검증
+js452	JavaScript 객체의 값을 재귀적으로 병합하기
+js453	ELK 레이아웃 엔진을 포함하지 않은 mermaid 빌드(예: mermaid.tiny.js)를 위한 ELK 레이아웃 엔진
+js454	Google Trace Event 형식으로 JS 앱의 트레이스를 만드는 라이브러리
+js455	AggregateError에 대한 ES 제안 사양 준수 shim
+js457	Vitest Browser Mode에서 React 컴포넌트 렌더링하기
+js458	달력 날짜의 반복 규칙(recurrence rule)을 다루는 JavaScript 라이브러리
+js459	사용성, 접근성, 개발자 경험에 중점을 둔 React 컴포넌트 라이브러리
+js460	CKEditor 5용 아이콘 팩
+js461	stage 1 플러그인용 Babel 프리셋
+js462	브라우저를 대상으로 JS ES6로 작성한 Lua VM
+js464	새 함수 합성하기 f(g(x))
+js465	Promise로 컴포넌트를 불러오는 고차 컴포넌트(HOC)
+js466	순수 JavaScript로 Buffer/Array/ArrayBuffer 위의 64비트 Long 정수 다루기
+js467	Storybook에서 코드 커버리지를 지원하는 도구

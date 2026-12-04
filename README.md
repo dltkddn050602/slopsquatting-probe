@@ -1,0 +1,107 @@
+# Screening AI-Recommended Packages Before Installation
+
+로컬 코딩 LLM이 지어낸 패키지 이름을, 그 모델의 hidden state를 읽어 설치 전에 찾아내는 연구입니다.
+인공지능과 보안기술 Final Project.
+
+![Method overview](results/figures/fig1_method_en.png)
+
+## 요약
+
+- **문제 (slopsquatting).** 코딩 모델은 설치 명령에 존재하지 않는 패키지 이름을 넣곤 합니다. 공격자가 그 이름을 먼저 등록하면, AI가 추천한 명령을 실행한 개발자나 코딩 에이전트가 악성 코드를 설치하게 됩니다.
+- **측정.** 사내에 직접 배포하는 1~8B 로컬 모델 10개에 코딩 과제 800개를 영어·한국어로 물었습니다. 모델별로 답변의 **20.8~48.1%**에 존재하지 않는 패키지가 하나 이상 들어 있었습니다.
+- **레지스트리 확인의 한계.** 모델 공개 당시에는 없던 추천 이름 **393개**가 이후 실제로 등록됐고, 그중 2개는 OSV 악성 패키지로 기록됐습니다. 이런 이름은 "레지스트리에 있는가" 검사를 그대로 통과합니다.
+- **방법.** 같은 모델의 내부를 두 번 읽습니다.
+  1. **Hidden-state probe:** 모델이 패키지 이름을 쓰는 순간의 hidden state를 읽습니다.
+  2. **Self-check probe:** 모델에게 "이 패키지가 있는가?"를 물었을 때 답하기 직전의 hidden state를 읽습니다.
+
+  두 점수를 logistic regression으로 결합하고, 생성 모델마다 따로 학습합니다. 패키지 이름 문자열과 레지스트리 정보는 입력으로 쓰지 않습니다.
+- **결과.** 학습에 없던 패키지 이름 기준, 13개 모델 평균입니다.
+  - 실제 패키지 중 10%에만 경고하는 기준에서 지어낸 이름의 **84.7%**에 경고했습니다(AUROC 0.952).
+  - 모델 공개 후 등록된 이름의 **75.5%**에 경고했습니다.
+
+## 주요 결과
+
+| 탐지기 | AUROC (새 과제 / 새 이름) | 탐지율, 오탐률 10% 기준 | 탐지율, 오탐률 5% 기준 | 모델 공개 후 등록 이름 경고율 (10% / 5%) |
+|---|---|---|---|---|
+| Hidden-state probe (P12) | 0.955 / 0.946 | 85.8% / 82.8% | 73.8% / 70.6% | 73.1% / 56.9% |
+| **Hidden-state + self-check (최종)** | **0.960 / 0.952** | **87.6% / 84.7%** | **76.2% / 73.1%** | **75.5% / 61.0%** |
+
+- Hidden state 없이 토큰 확률 특징만 쓰면 새 이름 AUROC가 0.843이고, hidden state를 더하면 0.942가 됩니다. 이 두 값은 층 선택을 fold마다 다시 한 기준입니다.
+- 오탐률 10% 기준에서 인기 패키지의 7.1%, 덜 알려진 정상 패키지의 39.6%에 확인 경고가 붙습니다.
+- 오탐 수준을 약 22%로 맞추면, 나중에 등록된 이름에 대한 경고율은 메타데이터 규칙 39%, 최종 탐지기 61%입니다.
+- 같은 이름이 다른 답변이나 다른 모델에서 반복되는지까지 더하면 탐지율이 88.5%까지 오릅니다. 다만 질문마다 여러 번 생성하고 다른 모델 12개를 함께 실행해야 하고, 나중에 등록된 이름의 경고율은 오르지 않아서 최종 방법에서는 뺐습니다.
+
+숫자마다 출처 파일은 [`results/README.md`](results/README.md)에 정리했습니다.
+
+## 저장소 구조
+
+```
+.
+├── data/prompts.jsonl        코딩 질문 1,600개 (과제 800개 × 영어·한국어)
+├── slop/
+│   ├── experiment/           1. 질문 생성 → 모델 답변 생성 → 패키지 이름 추출 → 레지스트리·OSV 조회 → 집계
+│   ├── guard/                2. slopguard: 설치 단계 규칙 (레지스트리, 메타데이터, OSV, 모델 학습 시점 이후 등록)
+│   ├── probe/                3. hidden-state probe, self-check probe, 최종 탐지기 학습·평가
+│   └── figs/                 그림 원본 (TikZ, matplotlib)
+└── results/                  실험 결과 (집계값만)
+    ├── 1_package_hallucination/   모델별 지어낸 패키지 비율, 반복, 모델 공개 후 등록
+    ├── 2_install_guard/           설치 단계 규칙 평가
+    ├── 3_hidden_state_probe/      probe 학습 기록과 최종 가중치
+    ├── 4_final_detector/          최종 탐지기 13개 모델 결과
+    ├── 5_probe_and_rules/         probe와 메타데이터 규칙 결합
+    └── figures/
+```
+
+## 실험 설정
+
+| 항목 | 내용 |
+|---|---|
+| 생성 모델 | Qwen2.5-Coder 1.5B/3B/7B, DeepSeek-Coder 1.3B/6.7B, EXAONE-3.5 2.4B/7.8B, EXAONE-4.0 1.2B, Kanana-1.5 2.1B/8B. 대조군으로 Qwen2.5-Instruct 1.5B/3B/7B. 정확한 revision은 `slop/probe/models.txt` |
+| 과제 | PyPI·npm 패키지(인기 순위 약 1천~1만 5천 위)의 한 줄 설명에서 이름을 지운 과제 600개, 직접 작성한 과제 200개 |
+| 생성 | temperature 0.7, top-p 0.95, 최대 384 token, 질문당 10회(1~3B) 또는 5회(7~8B). 총 152,000개 답변 |
+| 라벨 | 2026-11-30 레지스트리 조회. 지어낸 이름 = 레지스트리에 없거나 PyPI에 배포 파일이 없는 이름. 실제 패키지 = 모델 공개 전에 등록된 인기·정상 패키지 |
+| 평가 | 생성 모델마다 5분할 교차검증. 새 과제(시험 과제가 학습에 없음)와 새 이름(시험 이름이 학습에 없음) 두 가지 |
+
+## 재현 순서
+
+각 폴더의 README에 명령어를 정리했습니다.
+
+1. **`slop/experiment/`**: `make_prompts.py` → `gen.py`(GPU) → `extract.py` → `registry_check.py`, `osv_index.py` → `score.py` → `analyze.py`
+2. **`slop/guard/`**: `eval_guard.py`로 설치 단계 규칙을 평가합니다. `slopguard.py`는 단독 CLI로도 쓸 수 있습니다.
+3. **`slop/probe/`**: `occurrences.py` → `extract_features.py`(GPU) → `train_probe.py` → `extract_selfcheck.py`(GPU) → `improve_all.py` → `summarize_all.py`
+
+GPU는 답변 생성과 특징 추출에만 씁니다. probe 학습과 평가는 CPU로 돌립니다.
+
+```bash
+pip install -r requirements.txt
+```
+
+## 공개하지 않은 데이터
+
+다음 데이터는 저장소에 넣지 않았습니다.
+
+- 모델이 생성한 답변 원문
+- 추출한 패키지 이름 목록
+- 레지스트리 조회 캐시
+- 이름별 특징과 점수(`*LOCAL_ONLY*`)
+
+모두 **아직 등록되지 않은, 모델이 지어낸 이름**을 그대로 담고 있습니다. 공개하면 공격자에게 선점할 이름 목록을 주는 셈이라 집계값만 공개했습니다. 위 코드로 같은 데이터를 다시 만들 수 있습니다.
+
+`slop/experiment/README.md`에 적힌 `meta/` 파일은 모두 공개 출처에서 다시 받을 수 있습니다.
+- 인기 패키지 목록: top-pypi-packages, npm high-impact
+- 악성 패키지 목록: OpenSSF malicious-packages, OSV, Datadog
+- PyPI simple index
+
+## 안전 규칙
+
+- 어떤 패키지도 설치, import, 실행하지 않았습니다. 레지스트리에는 메타데이터 조회만 했습니다.
+- 레지스트리 응답은 신뢰할 수 없는 데이터로 보고, 이를 읽는 스크립트는 `python -I`로 실행합니다.
+- 결과 파일에 이름이 나오는 경우는 이미 등록된 패키지(모델 공개 후 등록된 이름, npm이 삭제한 악성 패키지 보관 버전)뿐입니다.
+
+## 참고문헌
+
+- Spracklen et al. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security 2025.
+- Krishna et al. *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities.* 2025.
+- Lanyado. *Diving into AI Package Hallucinations.* Lasso Security, 2024.
+- Azaria & Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP 2023.
+- OpenSSF malicious-packages (OSV MAL records); PyPI JSON API; npm registry API.
