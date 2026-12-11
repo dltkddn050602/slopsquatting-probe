@@ -38,11 +38,12 @@
 |---|---|
 | `summary.json` | **13개 모델 평균 최종 결과.** 아래 "키 읽는 법" 참고 |
 | `improve_all_<model>.json` | 모델별 원본 결과 |
+| `ablation.json` | 구성 요소별 기여. 토큰 확률만(P1), hidden state만(P2), 둘 다(P12), 출력 확률만 쓴 기준선(B1)은 `train_probe.py` 점수로, Yes/No 확률만(SC0), self-check probe(SC), 최종(P12+SC)은 `summary.json`에서 가져옴. 모델별 값 포함 |
 | `multi_question/` | self-check 질문을 4가지(존재 여부·인기 여부·용도·설치 방법)로 늘린 실험. 성능 향상 없음 |
 | `followup/improve_<model>.json` | 시간 기준 라벨, 학습 데이터 양(learning curve), 반복 신호 실험 |
 | `followup/repeat_stats.json` | 이름 종류별(지어낸 이름, 모델 공개 후 등록, 비인기 정상, 인기) 반복 비율 |
 
-만든 코드: `slop/probe/improve_all.py`, `improve_all2.py`, `improve.py`, `repeat_stats.py`, `summarize_all.py`
+만든 코드: `slop/probe/improve_all.py`, `improve_all2.py`, `improve.py`, `repeat_stats.py`, `summarize_all.py`, `ablation.py`
 
 **`summary.json` 키 읽는 법**
 - 1단계 키
@@ -76,19 +77,23 @@
 | `fig2_attack.png` | 지어낸 이름이 공급망 공격으로 이어지는 경로 |
 | `fig3_task_source.png` | 과제 작성 방식·프로그래밍 언어·질문 언어별 결과 |
 | `fig4_models.png` | 모델별 지어낸 패키지가 들어있는 답변 비율 |
+| `fig5_hidden_state_direction.png`, `fig5_hidden_state_pca.png` | Qwen2.5-Coder-7B 19번째 층 hidden state에서 실제 이름과 지어낸 이름의 분포. 방향 그림은 방향 학습에 쓰지 않은 이름만 표시(원본: `slop/figs/hidden_state_plot.py`) |
 
 ## 보고서 숫자와 파일 대응
 
 | 숫자 | 파일 · 위치 |
 |---|---|
 | 모델별 지어낸 패키지가 들어있는 답변 20.8~48.1% | `1_package_hallucination/tables.md` 6.2 |
+| 비교에 쓴 답변 80,000개(로컬 모델 10개 × 질문 1,600개 × 5회) | `tables.md` 맨 앞 "Answers" 줄 |
 | 지어낸 고유 이름 23,356개 중 2,368개가 2개 이상 모델에서 반복 | `tables.md` 6.3 |
 | 모델 공개 후 등록 이름 393개(표본 1,337건), OSV 악성 2개 | `tables.md` 6.4(로컬 모델 10개 기준 346개, OSV 악성 2개), 대조군 절 마지막 요약 표(13개 모델 기준 393개, 1,337건) |
 | 토큰 확률만 AUROC 0.843 → hidden state 추가 0.942(새 이름) | `3_hidden_state_probe/summary-13-models.json` |
 | 최종 탐지기 AUROC 0.960 / 0.952 | `summary.json` → `paper_A` / `paper_B` → `P12+SC` → `auroc` |
 | 탐지율(오탐률 10%) 87.6% / 84.7%, (5%) 76.2% / 73.1% | 같은 위치 `tpr_fpr10`, `tpr_fpr5` |
 | 모델 공개 후 등록 이름 경고율 75.5%(5% 기준 61.0%) | `paper_B` → `P12+SC` → `post_release_flag10`, `post_release_flag` |
-| 인기 패키지 오탐 7.1%, 비인기 정상 패키지 오탐 39.6% | `paper_B` → `P12+SC` → `popular_flag10`, `established_flag10` |
+| 인기 패키지 오탐 7.1%(경고 없이 통과 93%), 비인기 정상 패키지 오탐 39.6% | `paper_B` → `P12+SC` → `popular_flag10`, `established_flag10` |
+| Ablation: 토큰 확률만 52.7%, Yes/No 확률만 62.0%, + hidden state 82.8% / 81.0%, 최종 84.7% | `4_final_detector/ablation.json` → `train_probe_nested.P1`, `improve_all_fixed` |
+| Hidden state 그림: 학습에 안 쓴 이름 AUROC 0.933, PCA 첫 주성분 AUROC 0.79 | `slop/figs/hidden_state_plot.py` 실행 출력 |
 | 메타데이터 규칙과 오탐 수준을 맞춘 비교: 39% vs 61% | `5_probe_and_rules/combo_rules_summary.json`(규칙), `summary.json`의 `post_release_flag`(탐지기) |
 | 반복 신호를 더하면 88.5% / 78.4% | `paper_B` → `ALL` |
 | 시간 기준 라벨 AUROC 0.945, 탐지율 81.8% | `time_B` → `P12+SC` |

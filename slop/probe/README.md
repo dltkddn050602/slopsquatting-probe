@@ -29,6 +29,8 @@ Additional analyses:
 | `repeat_stats.py` | how often each kind of name repeats across samples and models |
 | `combine_rules.py` | probe flags x slopguard metadata rules (`slop/guard`) on registered, less-popular names |
 | `evaluate_probe.py` | bootstrap CIs, cross-model transfer and breakdowns for the train_probe.py detectors |
+| `ablation.py` | which signals the detector needs: token probabilities only, hidden state only, Yes/No probability only, ... (`results/4_final_detector/ablation.json`) |
+| `../figs/hidden_state_plot.py` | real vs made-up names in one model's hidden state (PCA and the learned direction; `results/figures/fig5_*`) |
 | `flag.py`, `demo.py` | score the names in a single answer with a saved P12 detector (`flag_names`); the self-check step is not wired in yet |
 
 `models.txt` lists the 13 generating models with the Hugging Face revisions used for generation.
@@ -84,6 +86,8 @@ python summarize_all.py out_all out_all/summary.json
 OUT=out_improve ./run_improve.sh
 MULTI=1 ./run_selfcheck.sh && OUT=out_all2 ./run_all2.sh && python summarize_all.py out_all2 out_all2/summary.json improve_all2
 python -I slop/probe/combine_rules.py                                           # from the repo root
+python -I ablation.py out $R/occ_LOCAL_ONLY.csv out_all/summary.json out_all/ablation.json
+python -I ../figs/hidden_state_plot.py feats/Qwen_Qwen2.5-Coder-7B-Instruct_LOCAL_ONLY.npz $R/occ_LOCAL_ONLY.csv 19 figs
 ```
 
 Files with `LOCAL_ONLY` in the name hold package-name strings, including unregistered ones. Keep them local.
