@@ -1,4 +1,4 @@
-# Files that list package names, including unregistered (made-up) ones. Never commit them.
+# Working copies under runs/. The released datasets are in data/ (see data/README.md).
 *LOCAL_ONLY*
 runs/
 __pycache__/

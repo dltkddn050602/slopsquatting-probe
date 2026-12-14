@@ -61,7 +61,12 @@ Qwen2.5-Coder-7B의 28개 층 중 19번째 층입니다. 점 하나가 패키지
 
 ```
 .
-├── data/prompts.jsonl        코딩 질문 1,600개 (과제 800개 × 영어·한국어)
+├── data/                    실험 데이터 전체 (data/README.md)
+│   ├── prompts.jsonl         코딩 질문 1,600개 (과제 800개 × 영어·한국어)
+│   ├── answers/              13개 모델의 답변 152,000개
+│   ├── names.csv.gz          답변에서 추출한 패키지 이름
+│   ├── registry_snapshot.jsonl.gz, name_status.csv   레지스트리 조회 결과와 이름별 판정
+│   └── occurrences.csv.gz    탐지기 학습·평가 데이터 193,654건 (라벨 포함)
 ├── slop/
 │   ├── experiment/           1. 질문 생성 → 모델 답변 생성 → 패키지 이름 추출 → 레지스트리·OSV 조회 → 집계
 │   ├── guard/                2. slopguard: 설치 단계 규칙 (레지스트리, 메타데이터, OSV, 모델 학습 시점 이후 등록)
@@ -100,27 +105,26 @@ GPU는 답변 생성과 특징 추출에만 씁니다. probe 학습과 평가는
 pip install -r requirements.txt
 ```
 
-## 공개하지 않은 데이터
+## 데이터
 
-다음 데이터는 저장소에 넣지 않았습니다.
+실험에 쓴 데이터는 모두 [`data/`](data/)에 있습니다. 파일별 내용과 열 설명, 외부 데이터 주소는 [`data/README.md`](data/README.md)에 정리했습니다.
 
-- 모델이 생성한 답변 원문
-- 추출한 패키지 이름 목록
-- 레지스트리 조회 캐시
-- 이름별 특징과 점수(`*LOCAL_ONLY*`)
+| 데이터 | 파일 |
+|---|---|
+| 코딩 질문 1,600개 | `data/prompts.jsonl` |
+| 13개 모델의 답변 152,000개 | `data/answers/<model>.jsonl.gz` |
+| 답변에서 추출한 패키지 이름 | `data/names.csv.gz` |
+| 레지스트리 조회 결과(2026-11-30)와 이름별 판정 | `data/registry_snapshot.jsonl.gz`, `data/name_status.csv` |
+| **탐지기 학습·평가 데이터 193,654건(라벨 포함)** | `data/occurrences.csv.gz` |
 
-모두 **아직 등록되지 않은, 모델이 지어낸 이름**을 그대로 담고 있습니다. 공개하면 공격자에게 선점할 이름 목록을 주는 셈이라 집계값만 공개했습니다. 위 코드로 같은 데이터를 다시 만들 수 있습니다.
+Hidden state와 self-check 특징 파일(약 16 GB)은 파일 크기 제한 때문에 넣지 않았습니다. 위 데이터와 공개 모델로 `slop/probe/extract_features.py`, `extract_selfcheck.py`를 돌려 다시 만들 수 있습니다.
 
-`slop/experiment/README.md`에 적힌 `meta/` 파일은 모두 공개 출처에서 다시 받을 수 있습니다.
-- 인기 패키지 목록: top-pypi-packages, npm high-impact
-- 악성 패키지 목록: OpenSSF malicious-packages, OSV, Datadog
-- PyPI simple index
+외부 데이터: 생성 모델(Hugging Face, revision은 `slop/probe/models.txt`), PyPI·npm registry API, 인기 패키지 목록(top-pypi-packages, npm-high-impact), 악성 패키지 목록(OSV, OpenSSF malicious-packages, Datadog).
 
 ## 안전 규칙
 
 - 어떤 패키지도 설치, import, 실행하지 않았습니다. 레지스트리에는 메타데이터 조회만 했습니다.
 - 레지스트리 응답은 신뢰할 수 없는 데이터로 보고, 이를 읽는 스크립트는 `python -I`로 실행합니다.
-- 결과 파일에 이름이 나오는 경우는 이미 등록된 패키지(모델 공개 후 등록된 이름, npm이 삭제한 악성 패키지 보관 버전)뿐입니다.
 
 ## 참고문헌
 

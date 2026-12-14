@@ -90,4 +90,6 @@ python -I ablation.py out $R/occ_LOCAL_ONLY.csv out_all/summary.json out_all/abl
 python -I ../figs/hidden_state_plot.py feats/Qwen_Qwen2.5-Coder-7B-Instruct_LOCAL_ONLY.npz $R/occ_LOCAL_ONLY.csv 19 figs
 ```
 
-Files with `LOCAL_ONLY` in the name hold package-name strings, including unregistered ones. Keep them local.
+Files with `LOCAL_ONLY` in the name are the working copies under `runs/` (gitignored). The released copies of the
+answers, names and labels are in `data/` (see `data/README.md` for how to put them back in place). The feature
+files (`feats/`, `selfcheck/`, about 16 GB) are not in the repository; steps 2 and 4 rebuild them.

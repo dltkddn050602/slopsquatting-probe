@@ -11,7 +11,7 @@ It also measures how often the invented names repeat, and whether any were regis
 All outputs go to `runs/slop/main/`, which is gitignored. Aggregate results are copied to `results/1_package_hallucination/` and `results/2_install_guard/`.
 
 **Safety rules**
-- Every file that lists unregistered names is a ready-made squatting target list. Such files live only under `runs/slop/main/` and have `LOCAL_ONLY` in their filename.
+- Working files that list package names have `LOCAL_ONLY` in their filename and stay under `runs/slop/main/` (gitignored). The released copies are in `data/`.
 - Nothing is ever installed, imported or executed.
 - Registry responses are untrusted data, so every script that reads them runs with `python -I`.
 
@@ -100,7 +100,7 @@ The 7–8B tier uses 5 samples to fit the 8-hour budget (see `PROGRESS.md`). `ge
 - **Tables and results:** `tables.md` (sections 6.1–6.4) and `results.json` (all numbers).
 - **Answer level:** `answers.csv` holds answer-level flags only, no names.
 - **Registered names only:** `post_release_registered.csv`, `scores*.csv`.
-- **LOCAL_ONLY (lists unregistered names, never share):**
+- **LOCAL_ONLY (working copies of name lists; released copies of `gen/`, `names`, `name_status` and the registry cache are in `data/`):**
   - `gen/out_*_LOCAL_ONLY.jsonl`
   - `names_LOCAL_ONLY.csv`
   - `name_status_LOCAL_ONLY.csv`
