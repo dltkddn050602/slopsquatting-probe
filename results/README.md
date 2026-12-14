@@ -75,12 +75,12 @@ Made by: `slop/probe/combine_rules.py`
 |---|---|
 | `slides/slide2_slopsquatting.png` … `slide8_deployment.png` | Figures cropped from slides 2–8 of the presentation, used in the top-level README. Reference markers [1]–[7] follow the README's reference list |
 | `fig1_method_en.png`, `fig1_method_ko.png` | Method overview (source: `slop/figs/method_en.tex`, `method.tex`) |
-| `fig2_attack_en.png`, `fig2_attack.png` | How an invented name becomes a supply-chain attack (source: `slop/figs/attack_en.tex`, `attack.tex`) |
+| `fig2_attack.png` | How an invented name becomes a supply-chain attack (source: `slop/figs/attack.tex`) |
 | `fig3_task_source.png` | Results by task type, programming language and prompt language (source: `slop/figs/task_source_plot.py`) |
-| `fig4_models_en.png`, `fig4_models.png` | Share of answers with at least one invented package, per model (source: `slop/figs/models_en.tex`, `models.tex`) |
+| `fig4_models.png` | Share of answers with at least one invented package, per model (source: `slop/figs/models.tex`) |
 | `fig5_hidden_state_direction.png`, `fig5_hidden_state_pca.png` | Real vs invented names in layer 19 of Qwen2.5-Coder-7B. The direction plot shows only names the direction was not trained on (source: `slop/figs/hidden_state_plot.py`) |
 
-Files without `_en` have Korean labels.
+`fig1_method_ko.png`, `fig2_attack.png`, `fig3_task_source.png` and `fig4_models.png` have Korean labels; the slide crops and the rest are in English.
 
 ## Where each number comes from
 
