@@ -16,7 +16,7 @@ AI and Security Technology · Final Project · December 2026
 
 </div>
 
-<p align="center"><img src="results/figures/fig1_method_en.png" width="900" alt="Method overview: the same model's hidden states are read while it writes the package name and when it is asked whether the package exists; two logistic-regression probes are combined into one score."></p>
+<p align="center"><img src="results/figures/slides/slide6_method.png" width="900" alt="Example: for a flake8 complexity task, 10 of 13 models answer pip install flake8-complexity, a package that does not exist. Method overview: the same model's hidden states are read while it writes the package name and when it is asked whether the package exists; two logistic-regression probes are combined by a stage-2 logistic regression, and names scoring above the 10%-false-warning threshold get a warning."></p>
 
 <div align="center">
 
@@ -38,26 +38,24 @@ AI and Security Technology · Final Project · December 2026
 
 ## The problem: slopsquatting
 
-<p align="center"><img src="results/figures/fig2_attack_en.png" width="900" alt="Attack path: a coding LLM recommends a package that does not exist; an attacker who asked the same question registers the repeated name on npm or PyPI; the developer's install command fetches the attacker's package and its install script runs."></p>
+<p align="center"><img src="results/figures/slides/slide2_slopsquatting.png" width="900" alt="Attack path in four steps: the AI writes an install command; the name does not exist; an attacker registers it; the developer installs malware. Real case: huggingface-cli, a name AI models kept recommending, was registered by a researcher as an empty package and downloaded more than 15,000 times in three months."></p>
 
-Anyone can publish a new name on PyPI or npm for free, and install scripts run with the user's permissions. When a security researcher registered `huggingface-cli`, a name AI models kept recommending, as an empty package, it was downloaded more than 15,000 times in three months. Depending on their settings, coding agents run `pip install` and `npm install` themselves, without a human reading the command first.
+Anyone can publish a new name on PyPI or npm for free, and install scripts run with the user's permissions. Depending on their settings, coding agents run `pip install` and `npm install` themselves, without a human reading the command first.
 
 ## Local LLMs invent packages more often
 
-<p align="center"><img src="results/figures/fig4_models_en.png" width="640" alt="Bar chart: share of answers with at least one invented package for 10 local models, from 20.8% (Qwen2.5-Coder-7B) to 48.1% (EXAONE-3.5-2.4B)."></p>
+<p align="center"><img src="results/figures/slides/slide3_local_models.png" width="900" alt="21–48% of answers include at least one package that does not exist. Bar chart per model, from 48.1% (EXAONE-3.5-2.4B) to 20.8% (Qwen2.5-Coder-7B); 10 local models, 800 coding tasks in English and Korean, 80,000 answers."></p>
 
-Companies that cannot send code to an external API deploy open models on their own servers, and those models are small. We asked 10 local models 800 coding tasks in English and Korean (80,000 answers, 5 per prompt per model).
+Companies that cannot send code to an external API deploy open models on their own servers, and those models are small. We asked 10 local models 800 coding tasks in English and Korean (5 answers per prompt per model).
 
-- **20.8–48.1%** of answers recommended at least one package that does not exist.
 - General-purpose Qwen2.5-Instruct models of the same sizes (control) scored 26.0–31.8%. Code specialization lowers the rate by 5.3–6.6 points but does not remove it.
-- Prior work found open models invent about 4× as many package names as commercial ones (21.7% vs 5.2%).
 - The task set leans on less-known packages (popularity rank about 1,000–15,000) and Korea-specific tasks, so everyday rates are likely lower.
 
 ## A registry check is not enough
 
-A registry lookup blocks names that do not exist, but passes a name once an attacker has registered it. **393** recommended names that did not exist when the recommending model was released were registered later (1,337 recommendations across the 13 models); 2 of them are now OSV malicious records. Package metadata such as the README, version history, file count and upload date can all be faked by the attacker.
+<p align="center"><img src="results/figures/slides/slide4_registry_check.png" width="900" alt="Three checks compared. Registry lookup: passes once an attacker registers the name. Package metadata: an attacker can fake all of it. What the model knows: whether the model saw this name in training, which an attacker cannot change."></p>
 
-What the attacker cannot change is **whether the model saw the name during training**. That is the signal we read.
+The 393 later-registered names account for 1,337 recommendations across the 13 models. What the attacker cannot change is **whether the model saw the name during training**. That is the signal we read.
 
 ## Method: read the model twice
 
@@ -73,6 +71,8 @@ What the attacker cannot change is **whether the model saw the name during train
 **Per model.** Hidden states differ across models (1,536–4,096 dimensions), so every generating model gets its own probes. Labels come from registry lookups automatically, and training both probes and the combiner, cross-validation included, takes about 3–21 minutes per model on CPU.
 
 ## Results
+
+<p align="center"><img src="results/figures/slides/slide7_results.png" width="900" alt="Known to the model, install: 93% of popular packages pass with no warning. Unknown to the model, verify: 85% of invented names get a warning; 75% of 1,337 recommendations with later-registered names get a warning. Invented names flagged by signal: while writing, output only 53%, plus hidden state 83%; self-check, output only 62%, plus hidden state 81%; both combined 85%."></p>
 
 Average over 13 models, 5-fold cross-validation per model. *New task*: test prompts never seen in training. *New name*: test package names never seen in training (stricter; the headline numbers).
 
@@ -101,17 +101,19 @@ The token-probability row re-selects layer and regularization inside every fold 
 
 ### Do real and invented names separate in the hidden state?
 
-<p align="center"><img src="results/figures/fig5_hidden_state_direction.png" width="560" alt="Scatter plot of held-out package names along the direction a logistic regression learned in layer 19 of Qwen2.5-Coder-7B: real names on the left, invented names on the right, with a dashed warning threshold."></p>
+<p align="center"><img src="results/figures/slides/slide5_hidden_state.png" width="900" alt="Left, schematic: known names such as requests and numpy point one way in the hidden state, invented names such as flake8-complexity another, with a logistic-regression boundary between them. Right, our data: held-out package names of one model along the direction learned by logistic regression, real names on the left and invented names on the right of the warning threshold."></p>
 
-Qwen2.5-Coder-7B, layer 19 of 28. Each dot is one package name the direction was not trained on (a sample is drawn).
+Right panel: Qwen2.5-Coder-7B, layer 19 of 28. Each dot is one package name the direction was not trained on (a sample is drawn).
 
 - On all 742 held-out names, AUROC is 0.933. At the dashed threshold (10% of real training names warned), 8.0% of real names and 75.2% of invented names get a warning.
 - Even unsupervised, the first principal component alone gives AUROC 0.79 ([`fig5_hidden_state_pca.png`](results/figures/fig5_hidden_state_pca.png)).
-- This matches prior work: Ferrando et al. (ICLR 2025) found directions in the hidden state that separate entities a model knows from ones it does not.
+- This matches prior work [6, 7]: the hidden state separates what a model knows from what it does not, including entities it has never seen.
 
 The figure uses a simplified one-model, per-name probe, so its numbers differ from the tables above. Every number in this README is mapped to its source file in [`results/README.md`](results/README.md).
 
 ## Where the detector fits
+
+<p align="center"><img src="results/figures/slides/slide8_deployment.png" width="900" alt="Four steps: 01 the local LLM writes an answer with an install command; 02 the detector scores each name on the same model, with no external API; 03 an unknown name stops and asks; 04 existing install-time checks (registry, OSV). If an attacker pre-registers flake8-complexity, step 04 lets it through, but step 03 has already stopped it."></p>
 
 1. **Local LLM** writes an answer with an install command.
 2. **Detector** scores every package name with the same model, on the same server and GPU. No external API is called.
@@ -181,10 +183,15 @@ The GPU is needed only for generation and feature extraction; probes are trained
 
 ## References
 
-- Spracklen et al. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security 2025.
-- Krishna et al. *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities.* 2025.
-- Lanyado. *Diving into AI Package Hallucinations.* Lasso Security, 2024. Download count reported by The Register, 2024-03-28.
-- Gooding. *The Rise of Slopsquatting: How AI Hallucinations Are Fueling a New Class of Supply Chain Attacks.* Socket, 2025.
-- Azaria & Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP 2023.
-- Ferrando, Obeso, Rajamanoharan & Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR 2025.
-- OpenSSF malicious-packages (OSV MAL records); PyPI JSON API; npm registry API.
+Numbers [1]–[7] match the markers in the figures and the slides.
+
+1. Gooding, S. (2025). *The Rise of Slopsquatting: How AI Hallucinations Are Fueling a New Class of Supply Chain Attacks.* Socket.
+2. Lanyado, B. (2024). *Diving into AI Package Hallucinations.* Lasso Security.
+3. The Register (2024, March 28). *AI bots hallucinate software packages and devs download them.*
+4. Spracklen, J. et al. (2025). *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security.
+5. OpenSSF. *malicious-packages: OSV records of malicious open-source packages.* https://github.com/ossf/malicious-packages
+6. Azaria, A., & Mitchell, T. (2023). *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP.
+7. Ferrando, J., Obeso, O., Rajamanoharan, S., & Nanda, N. (2025). *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR.
+8. Krishna et al. (2025). *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities.*
+
+Registry data comes from the PyPI JSON API and the npm registry API; [`data/README.md`](data/README.md) lists every external source.
