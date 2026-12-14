@@ -1,135 +1,190 @@
+<div align="center">
+
 # Screening AI-Recommended Packages Before Installation
 
-로컬 코딩 LLM이 지어낸 패키지 이름을, 그 모델의 hidden state를 읽어 설치 전에 찾아내는 연구입니다.
-인공지능과 보안기술 Final Project.
+**Detecting invented package names from a local LLM's hidden states**
 
-![Method overview](results/figures/fig1_method_en.png)
+*Trust what the model knows. Verify what it doesn't.*
 
-## 요약
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.4%2B-EE4C2C?logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-5.x-FFD21E?logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-logistic%20regression-F7931E?logo=scikitlearn&logoColor=white)
+![Data](https://img.shields.io/badge/data-152k%20answers%20%C2%B7%20194k%20labels-2A78D6)
 
-- **문제 (slopsquatting).** 코딩 모델은 설치 명령에 존재하지 않는 패키지 이름을 넣곤 합니다. 공격자가 그 이름을 먼저 등록하면, AI가 추천한 명령을 실행한 개발자나 코딩 에이전트가 악성 코드를 설치하게 됩니다.
-- **측정.** 사내에 직접 배포하는 1~8B 로컬 모델 10개에 코딩 과제 800개를 영어·한국어로 물었습니다. 모델별로 답변의 **20.8~48.1%**에 존재하지 않는 패키지가 하나 이상 들어 있었습니다.
-- **레지스트리 확인의 한계.** 모델 공개 당시에는 없던 추천 이름 **393개**가 이후 실제로 등록됐고, 그중 2개는 OSV 악성 패키지로 기록됐습니다. 이런 이름은 "레지스트리에 있는가" 검사를 그대로 통과합니다.
-- **방법.** 같은 모델의 내부를 두 번 읽습니다.
-  1. **Hidden-state probe:** 모델이 패키지 이름을 쓰는 순간의 hidden state를 읽습니다.
-  2. **Self-check probe:** 모델에게 "이 패키지가 있는가?"를 물었을 때 답하기 직전의 hidden state를 읽습니다.
+AI and Security Technology · Final Project · December 2026
 
-  두 점수를 logistic regression으로 결합하고, 생성 모델마다 따로 학습합니다. 패키지 이름 문자열과 레지스트리 정보는 입력으로 쓰지 않습니다.
-- **결과.** 학습에 없던 패키지 이름 기준, 13개 모델 평균입니다.
-  - 실제 패키지 중 10%에만 경고하는 기준에서 지어낸 이름의 **84.7%**에 경고했습니다(AUROC 0.952).
-  - 모델 공개 후 등록된 이름의 **75.5%**에 경고했습니다.
+</div>
 
-## 주요 결과
+<p align="center"><img src="results/figures/fig1_method_en.png" width="900" alt="Method overview: the same model's hidden states are read while it writes the package name and when it is asked whether the package exists; two logistic-regression probes are combined into one score."></p>
 
-| 탐지기 | AUROC (새 과제 / 새 이름) | 탐지율, 오탐률 10% 기준 | 탐지율, 오탐률 5% 기준 | 모델 공개 후 등록 이름 경고율 (10% / 5%) |
-|---|---|---|---|---|
-| Hidden-state probe (P12) | 0.955 / 0.946 | 85.8% / 82.8% | 73.8% / 70.6% | 73.1% / 56.9% |
-| **Hidden-state + self-check (최종)** | **0.960 / 0.952** | **87.6% / 84.7%** | **76.2% / 73.1%** | **75.5% / 61.0%** |
+<div align="center">
 
-- 오탐률 10% 기준에서 인기 패키지의 7.1%, 덜 알려진 정상 패키지의 39.6%에 확인 경고가 붙습니다.
-- 오탐 수준을 약 22%로 맞추면, 나중에 등록된 이름에 대한 경고율은 메타데이터 규칙 39%, 최종 탐지기 61%입니다.
-- 같은 이름이 다른 답변이나 다른 모델에서 반복되는지까지 더하면 탐지율이 88.5%까지 오릅니다. 다만 질문마다 여러 번 생성하고 다른 모델 12개를 함께 실행해야 하고, 나중에 등록된 이름의 경고율은 오르지 않아서 최종 방법에서는 뺐습니다.
+| **93%** | **85%** | **75%** |
+|:---:|:---:|:---:|
+| of popular packages pass with no warning | of invented package names get a warning | of recommendations with later-registered names get a warning |
 
-### 구성 요소별 기여 (ablation)
+<sub>Package names never seen in training · average over 13 models · threshold set so that 10% of real packages get a warning</sub>
 
-새 이름 기준, 실제 패키지 오탐률 10%에서의 탐지율이고, 13개 모델 평균입니다. 모델이 겉으로 내놓는 확률만 쓰면 53~62%에 그치고, hidden state를 읽으면 80% 이상으로 오릅니다.
+</div>
 
-| 구성 | 탐지율 (오탐률 10%) | AUROC |
+## TL;DR
+
+- **Problem.** Coding LLMs put packages that do not exist into install commands. An attacker who registers such a name first gets their code run by every developer or coding agent that follows the AI's command (*slopsquatting*).
+- **Local LLMs do it more.** Ten 1–8B models that companies can deploy in-house put a nonexistent package into **20.8–48.1%** of their answers.
+- **Registry checks miss it.** **393** names the models recommended did not exist at the model's release and were registered later; 2 are now flagged as malicious. Such names pass any "does it exist?" check.
+- **Our detector reads the model, not the registry.** It reads the same model's hidden states twice, while it writes the name and when it is asked whether the package exists, and combines the two probe scores. The package-name string and registry data are not inputs.
+- **Result.** On names unseen in training it flags **84.7%** of invented names (AUROC 0.952) and **75.5%** of later-registered names, while **93%** of popular packages pass.
+
+## The problem: slopsquatting
+
+<p align="center"><img src="results/figures/fig2_attack_en.png" width="900" alt="Attack path: a coding LLM recommends a package that does not exist; an attacker who asked the same question registers the repeated name on npm or PyPI; the developer's install command fetches the attacker's package and its install script runs."></p>
+
+Anyone can publish a new name on PyPI or npm for free, and install scripts run with the user's permissions. When a security researcher registered `huggingface-cli`, a name AI models kept recommending, as an empty package, it was downloaded more than 15,000 times in three months. Depending on their settings, coding agents run `pip install` and `npm install` themselves, without a human reading the command first.
+
+## Local LLMs invent packages more often
+
+<p align="center"><img src="results/figures/fig4_models_en.png" width="640" alt="Bar chart: share of answers with at least one invented package for 10 local models, from 20.8% (Qwen2.5-Coder-7B) to 48.1% (EXAONE-3.5-2.4B)."></p>
+
+Companies that cannot send code to an external API deploy open models on their own servers, and those models are small. We asked 10 local models 800 coding tasks in English and Korean (80,000 answers, 5 per prompt per model).
+
+- **20.8–48.1%** of answers recommended at least one package that does not exist.
+- General-purpose Qwen2.5-Instruct models of the same sizes (control) scored 26.0–31.8%. Code specialization lowers the rate by 5.3–6.6 points but does not remove it.
+- Prior work found open models invent about 4× as many package names as commercial ones (21.7% vs 5.2%).
+- The task set leans on less-known packages (popularity rank about 1,000–15,000) and Korea-specific tasks, so everyday rates are likely lower.
+
+## A registry check is not enough
+
+A registry lookup blocks names that do not exist, but passes a name once an attacker has registered it. **393** recommended names that did not exist when the recommending model was released were registered later (1,337 recommendations across the 13 models); 2 of them are now OSV malicious records. Package metadata such as the README, version history, file count and upload date can all be faked by the attacker.
+
+What the attacker cannot change is **whether the model saw the name during training**. That is the signal we read.
+
+## Method: read the model twice
+
+| | ① While writing the name | ② When asked about the name (self-check) |
 |---|---|---|
-| ① 이름을 쓸 때: 토큰 확률 특징만 | 52.7% | 0.843 |
-| ① 이름을 쓸 때: + hidden state (hidden-state probe) | 82.8% | 0.946 |
-| ② 다시 물어볼 때: Yes/No 확률만 (학습 없음) | 62.0% | 0.879 |
-| ② 다시 물어볼 때: + hidden state (self-check probe) | 81.0% | 0.942 |
-| **①+② (최종)** | **84.7%** | **0.952** |
+| **Input** | The model's own answer, cut right after the package name | `Is there a package named X on PyPI? Answer with Yes or No only.` |
+| **Features** | Hidden state of one middle layer at the name tokens + 32 token-probability features (log-prob, entropy, rank of the name tokens and their neighbours) | Hidden state of the same layer at the answer position + Δ = log P(Yes) − log P(No) |
+| **Probe** | Logistic regression (strong L2) → score s₁ | Logistic regression → score s₂ |
+| **Extra cost** | None: the states are computed while the answer is generated | One forward pass per unique name, no generation |
 
-토큰 확률 특징만 쓴 행은 층과 규제 강도를 fold마다 다시 고른 `train_probe.py` 결과입니다. 같은 기준에서 hidden state만 쓰면 80.4%, hidden-state probe는 81.9%입니다. 전체 표는 [`results/4_final_detector/ablation.json`](results/4_final_detector/ablation.json)에 있습니다.
+**Combination (stacking).** A stage-2 logistic regression learns s = a·s₁ + b·s₂ + c. Its training scores are inner 3-fold out-of-fold scores, so the weights are not pulled toward a probe that overfits. A name gets a warning when s ≥ τ, the 90th percentile of real-package scores (10% false warnings). It is a prompt to verify, not a block.
 
-### Hidden state에서 진짜 이름과 지어낸 이름이 갈라지는가
+**Per model.** Hidden states differ across models (1,536–4,096 dimensions), so every generating model gets its own probes. Labels come from registry lookups automatically, and training both probes and the combiner, cross-validation included, takes about 3–21 minutes per model on CPU.
 
-<img src="results/figures/fig5_hidden_state_direction.png" width="520" alt="Hidden-state direction">
+## Results
 
-Qwen2.5-Coder-7B의 28개 층 중 19번째 층입니다. 점 하나가 패키지 이름 하나이고, 방향을 학습할 때 쓰지 않은 이름 중 일부만 찍었습니다.
-- 학습에 쓰지 않은 이름 742개 전체에서 AUROC는 0.933입니다.
-- 점선은 학습 이름 기준으로 실제 이름의 10%에 경고가 붙는 위치입니다. 이 점선에서 실제 이름의 8.0%, 지어낸 이름의 75.2%에 경고가 붙습니다.
-- 라벨 없이 PCA만 해도 첫 번째 주성분 하나로 AUROC 0.79입니다([`fig5_hidden_state_pca.png`](results/figures/fig5_hidden_state_pca.png)).
+Average over 13 models, 5-fold cross-validation per model. *New task*: test prompts never seen in training. *New name*: test package names never seen in training (stricter; the headline numbers).
 
-이 그림은 모델 하나, 이름 단위로 단순화한 probe라서 위 결과 표의 숫자와 다릅니다.
+| Detector | AUROC (new task / new name) | Detection at 10% false warnings | Detection at 5% false warnings | Later-registered names warned (10% / 5%) |
+|---|---|---|---|---|
+| Hidden-state probe ① | 0.955 / 0.946 | 85.8% / 82.8% | 73.8% / 70.6% | 73.1% / 56.9% |
+| **① + self-check ② (final)** | **0.960 / 0.952** | **87.6% / 84.7%** | **76.2% / 73.1%** | **75.5% / 61.0%** |
 
-숫자마다 출처 파일은 [`results/README.md`](results/README.md)에 정리했습니다.
+- **Where the false warnings go.** At 10% overall, popular packages get a warning 7.1% of the time and less-known real packages 39.6%. That is intended: if the model barely knows a package, checking it once before installing is reasonable.
+- **Against metadata rules.** At a matched false-warning level of about 22% on less-known packages (19,359 recommendations), metadata rules warn on 39% of later-registered names and the final detector on 61%.
+- **Dropped: repetition signals.** Adding whether the same name recurs across samples and models raises detection to 88.5%, but needs many generations and 12 other models per prompt, and does not raise the warning rate on later-registered names.
 
-## 저장소 구조
+### What each part contributes (ablation)
+
+Detection at 10% false warnings, new-name split, 13 models. Output probabilities alone catch about half of the invented names; reading the hidden state takes each signal above 80%.
+
+| Signal | Detection | AUROC |
+|---|---|---|
+| ① token probabilities only | 52.7% | 0.843 |
+| ① + hidden state (hidden-state probe) | 82.8% | 0.946 |
+| ② raw Yes/No probability (untrained) | 62.0% | 0.879 |
+| ② + hidden state (self-check probe) | 81.0% | 0.942 |
+| **① + ② (final)** | **84.7%** | **0.952** |
+
+The token-probability row re-selects layer and regularization inside every fold (`train_probe.py`); under the same protocol, hidden state alone gives 80.4% and ① gives 81.9%. Full table: [`results/4_final_detector/ablation.json`](results/4_final_detector/ablation.json).
+
+### Do real and invented names separate in the hidden state?
+
+<p align="center"><img src="results/figures/fig5_hidden_state_direction.png" width="560" alt="Scatter plot of held-out package names along the direction a logistic regression learned in layer 19 of Qwen2.5-Coder-7B: real names on the left, invented names on the right, with a dashed warning threshold."></p>
+
+Qwen2.5-Coder-7B, layer 19 of 28. Each dot is one package name the direction was not trained on (a sample is drawn).
+
+- On all 742 held-out names, AUROC is 0.933. At the dashed threshold (10% of real training names warned), 8.0% of real names and 75.2% of invented names get a warning.
+- Even unsupervised, the first principal component alone gives AUROC 0.79 ([`fig5_hidden_state_pca.png`](results/figures/fig5_hidden_state_pca.png)).
+- This matches prior work: Ferrando et al. (ICLR 2025) found directions in the hidden state that separate entities a model knows from ones it does not.
+
+The figure uses a simplified one-model, per-name probe, so its numbers differ from the tables above. Every number in this README is mapped to its source file in [`results/README.md`](results/README.md).
+
+## Where the detector fits
+
+1. **Local LLM** writes an answer with an install command.
+2. **Detector** scores every package name with the same model, on the same server and GPU. No external API is called.
+3. **Known names install as usual.** For an unknown name, the agent pauses and asks the developer to verify it.
+4. **Existing install-time checks** (registry lookup, OSV malicious records) still run and handle the cases the model already knows, such as a hijacked popular package.
+
+If an attacker pre-registers an invented name, step 4 lets it through; step 3 has already warned on 75% of such recommendations. The self-check pass is cheap: extracting it took 1.4–11.3 ms per name on one RTX 4090 (batches of 64, model loading included), and scores can be cached per name.
+
+## Data
+
+Everything the experiments used is in [`data/`](data/). [`data/README.md`](data/README.md) documents every file and column and lists the external datasets.
+
+| Dataset | File |
+|---|---|
+| 1,600 coding prompts (800 tasks × English/Korean) | `data/prompts.jsonl` |
+| 152,000 answers from the 13 models | `data/answers/<model>.jsonl.gz` |
+| Package names extracted from the answers | `data/names.csv.gz` |
+| PyPI/npm registry snapshot (2026-11-30) and per-name status | `data/registry_snapshot.jsonl.gz`, `data/name_status.csv` |
+| **193,654 labeled rows the detectors were trained and evaluated on** | `data/occurrences.csv.gz` |
+
+The hidden-state and self-check feature files (about 16 GB) exceed GitHub's file size limit; `slop/probe/extract_features.py` and `extract_selfcheck.py` rebuild them from the data above and the public models.
+
+## Repository layout
 
 ```
 .
-├── data/                    실험 데이터 전체 (data/README.md)
-│   ├── prompts.jsonl         코딩 질문 1,600개 (과제 800개 × 영어·한국어)
-│   ├── answers/              13개 모델의 답변 152,000개
-│   ├── names.csv.gz          답변에서 추출한 패키지 이름
-│   ├── registry_snapshot.jsonl.gz, name_status.csv   레지스트리 조회 결과와 이름별 판정
-│   └── occurrences.csv.gz    탐지기 학습·평가 데이터 193,654건 (라벨 포함)
+├── data/                       all datasets (see data/README.md)
 ├── slop/
-│   ├── experiment/           1. 질문 생성 → 모델 답변 생성 → 패키지 이름 추출 → 레지스트리·OSV 조회 → 집계
-│   ├── guard/                2. slopguard: 설치 단계 규칙 (레지스트리, 메타데이터, OSV, 모델 학습 시점 이후 등록)
-│   ├── probe/                3. hidden-state probe, self-check probe, 최종 탐지기 학습·평가
-│   └── figs/                 그림 원본 (TikZ, matplotlib)
-└── results/                  실험 결과 (집계값만)
-    ├── 1_package_hallucination/   모델별 지어낸 패키지 비율, 반복, 모델 공개 후 등록
-    ├── 2_install_guard/           설치 단계 규칙 평가
-    ├── 3_hidden_state_probe/      probe 학습 기록과 최종 가중치
-    ├── 4_final_detector/          최종 탐지기 13개 모델 결과
-    ├── 5_probe_and_rules/         probe와 메타데이터 규칙 결합
+│   ├── experiment/             1. prompts → generation → name extraction → registry and OSV lookups → analysis
+│   ├── guard/                  2. slopguard: install-time rules (registry, metadata, OSV, registered after the model)
+│   ├── probe/                  3. hidden-state probe, self-check probe, final detector: training and evaluation
+│   └── figs/                   figure sources (TikZ, matplotlib)
+└── results/                    aggregate results
+    ├── 1_package_hallucination/    how often each model invents packages, repetition, later registrations
+    ├── 2_install_guard/            install-time rules
+    ├── 3_hidden_state_probe/       probe training logs and final weights
+    ├── 4_final_detector/           final detector, 13 models
+    ├── 5_probe_and_rules/          probe combined with metadata rules
     └── figures/
 ```
 
-## 실험 설정
+## Setup and reproduction
 
-| 항목 | 내용 |
+| | |
 |---|---|
-| 생성 모델 | Qwen2.5-Coder 1.5B/3B/7B, DeepSeek-Coder 1.3B/6.7B, EXAONE-3.5 2.4B/7.8B, EXAONE-4.0 1.2B, Kanana-1.5 2.1B/8B. 대조군으로 Qwen2.5-Instruct 1.5B/3B/7B. 정확한 revision은 `slop/probe/models.txt` |
-| 과제 | PyPI·npm 패키지(인기 순위 약 1천~1만 5천 위)의 한 줄 설명에서 이름을 지운 과제 600개, 직접 작성한 과제 200개 |
-| 생성 | temperature 0.7, top-p 0.95, 최대 384 token, 질문당 10회(1~3B) 또는 5회(7~8B). 총 152,000개 답변. 모델별 비율은 모든 모델에서 5회분만 써서 비교(로컬 모델 10개 기준 80,000개) |
-| 라벨 | 2026-11-30 레지스트리 조회. 지어낸 이름 = 레지스트리에 없거나 PyPI에 배포 파일이 없는 이름. 실제 패키지 = 모델 공개 전에 등록된 인기·정상 패키지 |
-| 평가 | 생성 모델마다 5분할 교차검증. 새 과제(시험 과제가 학습에 없음)와 새 이름(시험 이름이 학습에 없음) 두 가지 |
-
-## 재현 순서
-
-각 폴더의 README에 명령어를 정리했습니다.
-
-1. **`slop/experiment/`**: `make_prompts.py` → `gen.py`(GPU) → `extract.py` → `registry_check.py`, `osv_index.py` → `score.py` → `analyze.py`
-2. **`slop/guard/`**: `eval_guard.py`로 설치 단계 규칙을 평가합니다. `slopguard.py`는 단독 CLI로도 쓸 수 있습니다.
-3. **`slop/probe/`**: `occurrences.py` → `extract_features.py`(GPU) → `train_probe.py` → `extract_selfcheck.py`(GPU) → `improve_all.py` → `summarize_all.py`
-
-GPU는 답변 생성과 특징 추출에만 씁니다. probe 학습과 평가는 CPU로 돌립니다.
+| **Generating models** | Qwen2.5-Coder 1.5B/3B/7B, DeepSeek-Coder 1.3B/6.7B, EXAONE-3.5 2.4B/7.8B, EXAONE-4.0 1.2B, Kanana-1.5 2.1B/8B; control: Qwen2.5-Instruct 1.5B/3B/7B. Exact revisions in `slop/probe/models.txt` |
+| **Tasks** | 600 tasks from the one-line descriptions of PyPI/npm packages (popularity rank about 1,000–15,000) with the name removed, and 200 hand-written tasks |
+| **Generation** | Temperature 0.7, top-p 0.95, up to 384 tokens; 10 samples per prompt (1–3B) or 5 (7–8B and control); 152,000 answers |
+| **Labels** | Registry lookups on 2026-11-30. Invented = not on the registry, or a PyPI name with no files. Real = popular, or registered before the model's release with no suspicious traits |
+| **Evaluation** | 5-fold cross-validation per generating model, grouped by task (new task) or by name (new name) |
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 데이터
+1. **`slop/experiment/`**: `make_prompts.py` → `gen.py` (GPU) → `extract.py` → `registry_check.py`, `osv_index.py` → `score.py` → `analyze.py`
+2. **`slop/guard/`**: `eval_guard.py` evaluates the install-time rules; `slopguard.py` also works as a standalone CLI.
+3. **`slop/probe/`**: `occurrences.py` → `extract_features.py` (GPU) → `train_probe.py` → `extract_selfcheck.py` (GPU) → `improve_all.py` → `summarize_all.py`
 
-실험에 쓴 데이터는 모두 [`data/`](data/)에 있습니다. 파일별 내용과 열 설명, 외부 데이터 주소는 [`data/README.md`](data/README.md)에 정리했습니다.
+The GPU is needed only for generation and feature extraction; probes are trained and evaluated on CPU. Each folder's README has the exact commands, and `data/README.md` shows how to put the released data back into the pipeline.
 
-| 데이터 | 파일 |
-|---|---|
-| 코딩 질문 1,600개 | `data/prompts.jsonl` |
-| 13개 모델의 답변 152,000개 | `data/answers/<model>.jsonl.gz` |
-| 답변에서 추출한 패키지 이름 | `data/names.csv.gz` |
-| 레지스트리 조회 결과(2026-11-30)와 이름별 판정 | `data/registry_snapshot.jsonl.gz`, `data/name_status.csv` |
-| **탐지기 학습·평가 데이터 193,654건(라벨 포함)** | `data/occurrences.csv.gz` |
+## Safety
 
-Hidden state와 self-check 특징 파일(약 16 GB)은 파일 크기 제한 때문에 넣지 않았습니다. 위 데이터와 공개 모델로 `slop/probe/extract_features.py`, `extract_selfcheck.py`를 돌려 다시 만들 수 있습니다.
+- No package was installed, imported or executed. Registries were only queried for metadata.
+- Registry responses are untrusted data; every script that reads them runs with `python -I`.
+- The datasets list package names that models invented, and many are still unregistered. Do not install or register them.
 
-외부 데이터: 생성 모델(Hugging Face, revision은 `slop/probe/models.txt`), PyPI·npm registry API, 인기 패키지 목록(top-pypi-packages, npm-high-impact), 악성 패키지 목록(OSV, OpenSSF malicious-packages, Datadog).
-
-## 안전 규칙
-
-- 어떤 패키지도 설치, import, 실행하지 않았습니다. 레지스트리에는 메타데이터 조회만 했습니다.
-- 레지스트리 응답은 신뢰할 수 없는 데이터로 보고, 이를 읽는 스크립트는 `python -I`로 실행합니다.
-
-## 참고문헌
+## References
 
 - Spracklen et al. *We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs.* USENIX Security 2025.
 - Krishna et al. *Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities.* 2025.
-- Lanyado. *Diving into AI Package Hallucinations.* Lasso Security, 2024.
+- Lanyado. *Diving into AI Package Hallucinations.* Lasso Security, 2024. Download count reported by The Register, 2024-03-28.
+- Gooding. *The Rise of Slopsquatting: How AI Hallucinations Are Fueling a New Class of Supply Chain Attacks.* Socket, 2025.
 - Azaria & Mitchell. *The Internal State of an LLM Knows When It's Lying.* Findings of EMNLP 2023.
+- Ferrando, Obeso, Rajamanoharan & Nanda. *Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models.* ICLR 2025.
 - OpenSSF malicious-packages (OSV MAL records); PyPI JSON API; npm registry API.
